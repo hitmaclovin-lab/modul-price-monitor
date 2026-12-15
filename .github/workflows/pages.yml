@@ -1,0 +1,216 @@
+name: Цены и публикация
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: Проверить цены перед публикацией
+        type: boolean
+        default: false
+concurrency:
+  group: prices-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Проверить открытые цены
+        if: github.event_name == 'schedule' || inputs.refresh
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures as futures
+          import json
+          import re
+          import urllib.request
+          from datetime import datetime
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          
+          class Text(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.parts = []
+                  self.hidden = None
+          
+              def handle_starttag(self, tag, attrs):
+                  if not self.hidden and tag in {'script', 'style', 'template', 's', 'del'}:
+                      self.hidden = tag
+          
+              def handle_endtag(self, tag):
+                  if self.hidden == tag:
+                      self.hidden = None
+          
+              def handle_data(self, data):
+                  if not self.hidden:
+                      self.parts.append(data)
+          
+          def normalize(s):
+              s = s.lower().replace('ё', 'е')
+              s = re.sub(r'(?<=\d)\s*[×xх]\s*(?=\d)', ' × ', s)
+              return ' '.join(s.split())
+          
+          def fetch(url):
+              headers = {'User-Agent': 'ModulPriceMonitor/1.0'}
+              request = urllib.request.Request('https://' + url, headers=headers)
+              with urllib.request.urlopen(request, timeout=16) as response:
+                  raw = response.read(4_000_001)
+                  if len(raw) > 4_000_000:
+                      raise ValueError('page too large')
+                  page = Text()
+                  page.feed(raw.decode(response.headers.get_content_charset() or 'utf-8', errors='replace'))
+              return normalize(' '.join(page.parts))
+          
+          ALIASES = {
+              'Остекленная терраса': 'Остекленная терраса 4 × 6 м',
+              'Терраса с настилом ДПК': 'Терраса с настилом ДПК 3 × 4 м',
+              'Крытая терраса': 'Крытая терраса 4 × 6 м',
+              'С навесом и кровлей': 'Терраса с навесом и кровлей',
+              'Настил из лиственницы': 'Открытая терраса с настилом из лиственницы',
+              'Без кровли, настил из хвои': 'Открытая терраса без кровли, настил хвоя',
+              'Открытая деревянная веранда': 'Открытая веранда из дерева',
+              'Каркасная терраса': 'Пристройка каркасной террасы',
+              'Терраса из бруса': 'Пристройка террасы из бруса',
+              'Летняя открытая пристройка': 'Цена от',
+              'Парная, мойка и предбанник': 'Парная + мойка + предбанник',
+              'Баня с террасой': 'Парная + мойка + КО + терраса',
+              'Баня с панорамными окнами': 'Закаленное стекло, вид на участок',
+              'Модульная баня заводской готовности': 'Собраны на заводе целиком',
+          }
+          AREAS = {'Остекленная терраса': 24, 'Крытая терраса': 24,
+                   'Терраса с металлической кровлей': 24, 'Терраса с настилом ДПК': 12}
+          AMOUNT = r'(?<![\d.,])([1-9]\d{0,7}(?: \d{3})*)(?![\d.,])'
+          RUBLES = r'\s*(?:₽|руб(?:\.|лей)?)'
+          
+          def quote(text, supplier, model, reference):
+              parts = model.replace('ё', 'е').split(' · ')
+              label = parts[0]
+              anchor = ALIASES.get(label, label)
+              gap = 140
+              currency = RUBLES
+              if supplier == 'FL Haus':
+                  anchor = 'Модульный дом ' + label
+                  gap = 280
+              if supplier == 'NordBox':
+                  anchor = 'Модульная баня NordBox ' + label
+                  gap = 240
+              if supplier == 'ДЮНА ИНВЕСТ':
+                  anchor = ', '.join(parts).replace('Скандинавия угловая', 'Скандинавия Угловая')
+              if supplier == 'ДубльДом':
+                  gap = 220
+              if supplier == 'СтройПрофи':
+                  gap = 18
+                  currency = ''
+              if supplier == 'еЖИВИка':
+                  gap = 240
+              anchor = r'(?<!\w)' + re.escape(normalize(anchor)) + r'(?!\w)'
+              amount = AMOUNT + currency
+              if supplier == 'POLARSPA':
+                  pattern = amount + r'\s*модульная баня\s+' + anchor
+              else:
+                  pattern = anchor + r'.{0,' + str(gap) + r'}?' + amount
+              area = AREAS.get(label, 1)
+              values = {int(m.replace(' ','')) / area for m in re.findall(pattern, text)}
+              if len(values) != 1:
+                  return None
+              value = values.pop()
+              if not 0.6 * reference <= value <= 1.6 * reference:
+                  return None
+              return value
+          
+          index = Path('index.html').read_text(encoding='utf-8')
+          raw = re.search(r'<script type="application/json" id="snapshot">(.*?)</script>', index, re.S)
+          seed = json.loads(raw.group(1))
+          path = Path('prices.json')
+          report = json.loads(path.read_text(encoding='utf-8')) if path.exists() else seed
+          baseline = {(title, supplier, model): price for title, _, groups in seed['categories']
+                      for supplier, _, models in groups for model, price, *_ in models}
+          checks = 0
+          today = datetime.now(ZoneInfo('Europe/Moscow')).date().isoformat()
+          with futures.ThreadPoolExecutor(max_workers=6) as pool:
+              visited = {url: pool.submit(fetch, url) for url in {url for _, _, groups in report['categories'] for _, url, _ in groups}}
+              for title, _, groups in report['categories']:
+                  for supplier, url, models in groups:
+                      try:
+                          page = visited[url].result()
+                      except (OSError, ValueError) as error:
+                          print(f'{supplier}: {error}')
+                          continue
+                      for i, lot in enumerate(models):
+                          model, last, *flags = lot
+                          reference = last or baseline.get((title, supplier, model))
+                          value = quote(page, supplier, model, reference) if reference else None
+                          if value is None:
+                              print(f'{supplier} / {model}: цена не подтверждена')
+                              continue
+                          models[i] = [model, value, flags[0] if flags else 0, today]
+                          checks += 1
+          if not checks:
+              raise SystemExit('No prices confirmed; leaving the published snapshot in place.')
+          report['date'] = today
+          path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          print(f'Confirmed offers: {checks}')
+          PY
+          git add prices.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Обновить цены'
+            git push
+          fi
+      - uses: actions/configure-pages@v5
+      - name: Собрать страницу
+        run: |
+          mkdir _site
+          cp index.html _site/
+          if [ -f prices.json ]; then cp prices.json _site/; fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deploy
+# This is a basic workflow to help you get started with Actions
+
+name: CI
+
+# Controls when the workflow will run
+on:
+  # Triggers the workflow on push or pull request events but only for the "main" branch
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+# A workflow run is made up of one or more jobs that can run sequentially or in parallel
+jobs:
+  # This workflow contains a single job called "build"
+  build:
+    # The type of runner that the job will run on
+    runs-on: ubuntu-latest
+
+    # Steps represent a sequence of tasks that will be executed as part of the job
+    steps:
+      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
+      - uses: actions/checkout@v4
+
+      # Runs a single command using the runners shell
+      - name: Run a one-line script
+        run: echo Hello, world!
+
+      # Runs a set of commands using the runners shell
+      - name: Run a multi-line script
+        run: |
+          echo Add other actions to build,
+          echo test, and deploy your project.
