@@ -88,7 +88,7 @@ jobs:
               'Баня с панорамными окнами': 'Закаленное стекло, вид на участок',
               'Модульная баня заводской готовности': 'Собраны на заводе целиком',
           }
-          AREAS = {'Остекленная терраса': 24, 'Крытая терраса': 24,
+          AREAS = {'Cozy Loft': 32, 'Остекленная терраса': 24, 'Крытая терраса': 24,
                    'Терраса с металлической кровлей': 24, 'Терраса с настилом ДПК': 12}
           AMOUNT = r'(?<![\d.,])([1-9]\d{0,7}(?: \d{3})*)(?![\d.,])'
           RUBLES = r'\s*(?:₽|руб(?:\.|лей)?)'
@@ -105,6 +105,14 @@ jobs:
               if supplier == 'NordBox':
                   anchor = 'Модульная баня NordBox ' + label
                   gap = 240
+              if supplier == 'Prefabia':
+                  anchor = 'Дом ' + label
+              if supplier == 'Модуль Групп':
+                  anchor = label.split(',')[0].replace('–', '-')
+              if supplier == 'Кононов Ремонт' and label == 'Закрытая веранда с окнами ПВХ':
+                  anchor = 'Закрытая веранда'
+              if supplier == 'Реконструкция 24' and label == 'Открытая деревянная веранда':
+                  gap, currency = 18, ''
               if supplier == 'ДЮНА ИНВЕСТ':
                   anchor = ', '.join(parts).replace('Скандинавия угловая', 'Скандинавия Угловая')
               if supplier == 'ДубльДом':
@@ -133,7 +141,13 @@ jobs:
           raw = re.search(r'<script type="application/json" id="snapshot">(.*?)</script>', index, re.S)
           seed = json.loads(raw.group(1))
           path = Path('prices.json')
-          report = json.loads(path.read_text(encoding='utf-8')) if path.exists() else seed
+          previous = json.loads(path.read_text(encoding='utf-8')) if path.exists() else seed
+          history = {(title, supplier, lot[0]): lot for title, _, groups in previous['categories']
+                     for supplier, _, models in groups for lot in models}
+          report = seed
+          for title, _, groups in report['categories']:
+              for supplier, _, models in groups:
+                  models[:] = [history.get((title, supplier, lot[0]), lot) for lot in models]
           baseline = {(title, supplier, model): price for title, _, groups in seed['categories']
                       for supplier, _, models in groups for model, price, *_ in models}
           checks = 0
