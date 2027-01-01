@@ -4,6 +4,7 @@ on:
     branches: [main]
   schedule:
     - cron: '17 6 * * *'
+    - cron: '17 0,12,18 * * *'
   workflow_dispatch:
     inputs:
       refresh:
@@ -26,7 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Проверить открытые цены
-        if: github.event_name == 'schedule' || inputs.refresh
+        if: (github.event_name == 'schedule' && github.event.schedule == '17 6 * * *') || inputs.refresh
         run: |
           python3 - <<'PY'
           import concurrent.futures as futures
@@ -181,10 +182,18 @@ jobs:
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Обновить цены'
             git push
           fi
+      - name: Обновить фиды ДРЕВО
+        run: |
+          node feeds.mjs --refresh
+          git add lenkarkas.json lenkarkas.xml
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Синхронизировать цены Ленкаркаса'
+            git push
+          fi
       - uses: actions/configure-pages@v5
       - name: Собрать страницу
         run: |
-          mkdir _site
+          mkdir -p _site
           cp index.html _site/
           if [ -f prices.json ]; then cp prices.json _site/; fi
       - uses: actions/upload-pages-artifact@v3
@@ -192,3 +201,4 @@ jobs:
           path: _site
       - uses: actions/deploy-pages@v4
         id: deploy
+
