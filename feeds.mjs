@@ -60,30 +60,26 @@ for(const [id,s] of Object.entries(suppliers)){
  const dir='_site/feeds/'+id+'/'
  const link='Фиды от '+(id==='lenkarkas'?'Ленкаркаса':s.name)
  links+='<h2><a href="'+id+'/">'+link+'</a></h2>'
- const header='<header><strong>ДРЕВО</strong><a href="../">Все бани</a></header>'
  let xml='<?xml version="1.0" encoding="UTF-8"?>\n<catalog supplier="'+id+'" currency="RUB">\n'
- let cards='',rows=''
+ let rows=''
  for(const m of items){
    const date=m.checked||db.checked
    if(m.price!==Math.min(...m.variants.map(v=>v[2]))||!m.price)throw Error(m.id)
    const price=money(retail(m.price))
-   const photo='<img loading="lazy" src="'+esc(m.photo)+'" alt="'+esc(m.title)+'">'
    xml+='<offer id="'+m.id+'" category="'+m.group+'" checked="'+date+'"><name>'+esc(m.title)+'</name><sourceName>'+esc(m.source)+'</sourceName><url>'+esc(m.url)+'</url><picture>'+esc(m.photo)+'</picture><description>'+esc(m.description)+'</description><priceFrom>'+retail(m.price)+'</priceFrom>'
-   let table=''
+
+   let options=''
    for(const [code,label,p] of m.variants){
+     options+='<div>'+esc(code)+' · '+esc(label)+' — '+money(retail(p))+'</div>'
      xml+='<variant code="'+esc(code)+'" name="'+esc(label)+'"><sourcePrice>'+p+'</sourcePrice><price>'+retail(p)+'</price></variant>'
-     table+='<tr><td>'+esc(code)+'</td><td>'+esc(label)+'</td><td>'+money(retail(p))+'</td></tr>'
    }
    xml+='</offer>\n'
-   cards+='<a data-type="'+m.group+'" href="'+m.id+'/">'+photo+'<h2>'+esc(m.title)+'</h2><b>от '+price+'</b></a>'
-   rows+='<tr><td><a href="bani/'+m.id+'/">'+esc(m.title)+'</a><br><small><a href="'+m.url+'">'+esc(m.source)+'</a> · '+date+'</small></td><td>от '+price+'</td></tr>'
-   write(dir+'bani/'+m.id+'/index.html',page(m.title+' — от '+price+' в СПб',header+'<main><div>'+photo+'<small>Фото <a href="'+m.url+'">'+s.name+'</a></small></div><div><h1>'+esc(m.title)+'</h1><b>от '+price+'</b><p>'+esc(m.description[0].toUpperCase()+m.description.slice(1))+'</p><h2>Планировки и цены</h2><table>'+table+'</table></div></main>',m.title+'. Варианты комплектации от '+price+'. Доставка по Санкт-Петербургу и Ленинградской области.'))
+   rows+='<tr><td><a href="https://drevo-catalog-spb.softwalnut128.chatgpt.site/project/'+m.id+'/">'+esc(m.title)+'</a><br><small><a href="'+m.url+'">'+esc(m.source)+'</a> · '+date+'</small><details><summary style="cursor:pointer">Комплектации и цены ('+m.variants.length+')</summary>'+options+'</details></td><td>от '+price+'</td></tr>'
  }
  xml+='</catalog>\n'
  write(id+'.xml',xml)
  write(dir+id+'.xml',xml)
- write(dir+'index.html',page(link,'<a href="../">Фиды</a><h1>'+link+'</h1><nav><a href="bani/">Открыть витрину ДРЕВО</a><a href="'+id+'.xml">XML</a></nav><p>'+items.length+' моделей. Под названием указаны оригинал и дата проверки.</p><table>'+rows+'</table>'))
- write(dir+'bani/index.html',page('Мобильные бани и бани-бочки в СПб','<header><strong>ДРЕВО</strong>Санкт-Петербург и Ленобласть</header><h1>Бани</h1><nav><a href="#all">Все бани</a><a href="#mobile">Мобильные и модульные</a><a href="#barrel">Бани-бочки</a></nav><main>'+cards+'</main><small>Фото <a href="'+items[0].url+'">'+s.name+'</a></small><script>function show(){for(const a of document.querySelectorAll("main a"))a.hidden=["#mobile","#barrel"].includes(location.hash)&&location.hash!=="#"+a.dataset.type}onhashchange=show;show()</script>'))
+ write(dir+'index.html',page(link,'<a href="../../">Цены конкурентов</a> · <a href="../">Фиды</a><h1>'+link+'</h1><nav><a href="'+id+'.xml">Открыть XML-фид</a><a href="'+id+'.xml" download>Скачать XML</a></nav><p>'+items.length+' моделей. Под названием указаны оригинал и дата проверки.</p><table>'+rows+'</table>'))
 }
 write('_site/feeds/index.html',page('Фиды','<a href="../">Мониторинг цен</a><h1>Фиды</h1>'+links))
 
