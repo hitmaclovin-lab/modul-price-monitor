@@ -1,0 +1,804 @@
+{
+  "checked": "2027-01-01",
+  "items": [
+    {
+      "id": "lk-barnoptima",
+      "group": "mobile",
+      "title": "Мобильная каркасная баня «Ладога» 6 м",
+      "source": "Мобильная баня Барн Оптима",
+      "url": "https://lenkarkas.ru/catalog/mobilnaya-banya-barn-optima.html",
+      "photo": "https://lenkarkas.ru/img/barnoptima/1_sm.jpg",
+      "description": "длина 6 метров, три секции",
+      "variants": [
+        [
+          "Б660",
+          "Стандарт",
+          1462000
+        ],
+        [
+          "Б660",
+          "Премиум",
+          1923000
+        ]
+      ],
+      "price": 1462000
+    },
+    {
+      "id": "lk-barnsmart",
+      "group": "mobile",
+      "title": "Мобильная каркасная баня «Сосна» 4,5 м",
+      "source": "Мобильная баня Барн Смарт",
+      "url": "https://lenkarkas.ru/catalog/mobilnaya-banya-barn-smart.html",
+      "photo": "https://lenkarkas.ru/img/barnsmart/1_sm.jpg",
+      "description": "длина 4,5 метров, две секции",
+      "variants": [
+        [
+          "Б450",
+          "Стандарт",
+          953000
+        ],
+        [
+          "Б450",
+          "Премиум",
+          1253000
+        ]
+      ],
+      "price": 953000
+    },
+    {
+      "id": "lk-korundsmart",
+      "group": "mobile",
+      "title": "Мобильная каркасная баня «Роща» 4,5 м",
+      "source": "Мобильная баня Корунд Смарт",
+      "url": "https://lenkarkas.ru/catalog/mobilnaya-banya-korund-smart.html",
+      "photo": "https://lenkarkas.ru/img/korundsmart/1_sm.jpg",
+      "description": "длина 4,5 метра, две секции",
+      "variants": [
+        [
+          "К450",
+          "Базовая",
+          984000
+        ],
+        [
+          "К450",
+          "Премиум",
+          1290000
+        ]
+      ],
+      "price": 984000
+    },
+    {
+      "id": "lk-korundoptima",
+      "group": "mobile",
+      "title": "Мобильная каркасная баня «Свирь» 6,3–7,3 м",
+      "source": "Мобильная баня Корунд Оптима",
+      "url": "https://lenkarkas.ru/catalog/mobilnaya-banya-korund-optima.html",
+      "photo": "https://lenkarkas.ru/img/korundoptima/1_sm.jpg",
+      "description": "длина от 6,3 до 7,3 метров, три или четыре секции",
+      "variants": [
+        [
+          "К630",
+          "Базовая",
+          1407000
+        ],
+        [
+          "К630",
+          "Премиум",
+          1850000
+        ]
+      ],
+      "price": 1407000
+    },
+    {
+      "id": "lk-barnbasis",
+      "group": "mobile",
+      "title": "Мобильная каркасная баня «Вуокса» 8 м",
+      "source": "Мобильная баня Барн Базис",
+      "url": "https://lenkarkas.ru/catalog/mobilnaya-banya-barn-bazis.html",
+      "photo": "https://lenkarkas.ru/img/barnbasis/1_sm.jpg",
+      "description": "длина 8 метров, четыре секции",
+      "variants": [
+        [
+          "ББ800",
+          "Стандарт",
+          2328000
+        ],
+        [
+          "ББ800",
+          "Премиум",
+          3062000
+        ]
+      ],
+      "price": 2328000
+    },
+    {
+      "id": "lk-korundclassik",
+      "group": "mobile",
+      "title": "Мобильная каркасная баня «Ольха» с предбанником",
+      "source": "Мобильная баня Корунд Классик",
+      "url": "https://lenkarkas.ru/catalog/mobilnaya-banya-korund-klassik.html",
+      "photo": "https://lenkarkas.ru/img/korundclassik/1_sm.jpg",
+      "description": "две секции - парная и предбанник",
+      "variants": [
+        [
+          "К450",
+          "Базовая",
+          969000
+        ],
+        [
+          "К450",
+          "Премиум",
+          1275000
+        ]
+      ],
+      "price": 969000
+    },
+    {
+      "id": "lk-korundclassikplus",
+      "group": "mobile",
+      "title": "Мобильная каркасная баня «Липа» с моечной",
+      "source": "Мобильная баня Корунд Классик Плюс",
+      "url": "https://lenkarkas.ru/catalog/mobilnaya-banya-korund-klassik-plyus.html",
+      "photo": "https://lenkarkas.ru/img/korundclassikplus/1_sm.jpg",
+      "description": "три секции - парная, помывочная и комната отдыха",
+      "variants": [
+        [
+          "К620",
+          "Базовая",
+          1329000
+        ],
+        [
+          "К620",
+          "Премиум",
+          1748000
+        ]
+      ],
+      "price": 1329000
+    },
+    {
+      "id": "lk-korundmodul",
+      "group": "mobile",
+      "title": "Модульная баня «Онега» с крытой верандой",
+      "source": "Модульная баня Корунд Модуль",
+      "url": "https://lenkarkas.ru/catalog/modulnaya-banya-korund-modul.html",
+      "photo": "https://lenkarkas.ru/img/korundmodul/1_sm.jpg",
+      "description": "просторное решение с крытой верандой",
+      "variants": [
+        [
+          "КБ01",
+          "Базовая",
+          3397000
+        ],
+        [
+          "КБ01",
+          "Премиум",
+          4468000
+        ]
+      ],
+      "price": 3397000
+    },
+    {
+      "id": "lk-korundbasis",
+      "group": "mobile",
+      "title": "Мобильная каркасная баня «Валаам» с панорамным остеклением",
+      "source": "Мобильная баня Корунд Базис",
+      "url": "https://lenkarkas.ru/catalog/mobilnaya-banya-korund-bazis.html",
+      "photo": "https://lenkarkas.ru/img/korundbasis/1_sm.jpg",
+      "description": "две или три секции с панорамным остеклением",
+      "variants": [
+        [
+          "КБ01",
+          "Базовая",
+          1857000
+        ],
+        [
+          "КБ01",
+          "Премиум",
+          2442000
+        ]
+      ],
+      "price": 1857000
+    },
+    {
+      "id": "lk-bochka2ko",
+      "group": "barrel",
+      "title": "Баня-бочка «Капля» 2,5 или 3 м с козырьком",
+      "source": "Баня-бочка 2+ с козырьком",
+      "url": "https://lenkarkas.ru/catalog/banya-bochka-2-plus-s-kozirkom.html",
+      "photo": "https://lenkarkas.ru/img/bochka2ko/1_sm.jpg",
+      "description": "длина 2,5 или 3 м, одна секция",
+      "variants": [
+        [
+          "Б250КО",
+          "Стандарт",
+          229500
+        ],
+        [
+          "Б250КО",
+          "Стандарт Плюс",
+          235800
+        ],
+        [
+          "Б300КО",
+          "Стандарт",
+          254200
+        ],
+        [
+          "Б300КО",
+          "Стандарт Плюс",
+          260700
+        ]
+      ],
+      "price": 229500
+    },
+    {
+      "id": "lk-bochka2k",
+      "group": "barrel",
+      "title": "Баня-бочка «Иней» 2,5 или 3 м с крыльцом",
+      "source": "Баня-бочка 2+ с крыльцом",
+      "url": "https://lenkarkas.ru/catalog/banya-bochka-2-s-kryilczom.html",
+      "photo": "https://lenkarkas.ru/img/bochka2k/1_sm.jpg",
+      "description": "длина 2,5 или 3 м, одна секция",
+      "variants": [
+        [
+          "Б250К",
+          "Стандарт",
+          265600
+        ],
+        [
+          "Б250К",
+          "Стандарт Плюс",
+          269200
+        ],
+        [
+          "Б300К",
+          "Стандарт",
+          290700
+        ],
+        [
+          "Б300К",
+          "Стандарт Плюс",
+          294200
+        ]
+      ],
+      "price": 265600
+    },
+    {
+      "id": "lk-bochka3ko",
+      "group": "barrel",
+      "title": "Баня-бочка «Луч» 3,5 или 4 м с козырьком",
+      "source": "Баня-бочка 3+ с козырьком",
+      "url": "https://lenkarkas.ru/catalog/banya-bochka-3-s-kozyirkom.html",
+      "photo": "https://lenkarkas.ru/img/bochka3ko/1_sm.jpg",
+      "description": "длина 3,5 или 4 м, две секции",
+      "variants": [
+        [
+          "Б350КО",
+          "Стандарт",
+          294800
+        ],
+        [
+          "Б350КО",
+          "Стандарт Плюс",
+          304200
+        ],
+        [
+          "Б400КО",
+          "Стандарт",
+          304900
+        ],
+        [
+          "Б400КО",
+          "Стандарт Плюс",
+          314600
+        ]
+      ],
+      "price": 294800
+    },
+    {
+      "id": "lk-quadro3k",
+      "group": "barrel",
+      "title": "Квадро-баня «Пихта» 3,5 или 4 м с крыльцом",
+      "source": "Квадро-баня 3+ с крыльцом",
+      "url": "https://lenkarkas.ru/catalog/kvadro-banya-3-s-kryilczom.html",
+      "photo": "https://lenkarkas.ru/img/quadro3k/1_sm.jpg",
+      "description": "длина 3,5 или 4 м, две секции",
+      "variants": [
+        [
+          "К350К",
+          "Стандарт",
+          352900
+        ],
+        [
+          "К350К",
+          "Стандарт Плюс",
+          358100
+        ],
+        [
+          "К400К",
+          "Стандарт",
+          363600
+        ],
+        [
+          "К400К",
+          "Стандарт Плюс",
+          369100
+        ]
+      ],
+      "price": 352900
+    },
+    {
+      "id": "lk-quadro3ko",
+      "group": "barrel",
+      "title": "Квадро-баня «Грань» 3,5 или 4 м с козырьком",
+      "source": "Квадро-баня 3+ с козырьком",
+      "url": "https://lenkarkas.ru/catalog/kvadro-banya-3-s-kozyirkom.html",
+      "photo": "https://lenkarkas.ru/img/quadro3ko/1_sm.jpg",
+      "description": "длина 3,5 или 4 м, две секции",
+      "variants": [
+        [
+          "К350КО",
+          "Стандарт",
+          313100
+        ],
+        [
+          "К350КО",
+          "Стандарт Плюс",
+          323200
+        ],
+        [
+          "К400КО",
+          "Стандарт",
+          324500
+        ],
+        [
+          "К400КО",
+          "Стандарт Плюс",
+          334800
+        ]
+      ],
+      "price": 313100
+    },
+    {
+      "id": "lk-quadrooval2ko",
+      "group": "barrel",
+      "title": "Баня-бочка квадро-овал «Простор» 2,5 или 3 м с козырьком",
+      "source": "Баня-бочка Квадро-Овал 2+ с козырьком",
+      "url": "https://lenkarkas.ru/catalog/banya-bochka-quadro-oval-2-s-kozyirkom.html",
+      "photo": "https://lenkarkas.ru/img/quadrooval2ko/1_sm.jpg",
+      "description": "ширина 4 м, длина 2,5 или 3 м, две секции",
+      "variants": [
+        [
+          "C250КО",
+          "Стандарт",
+          383400
+        ]
+      ],
+      "price": 383400
+    },
+    {
+      "id": "lk-quadro4ko",
+      "group": "barrel",
+      "title": "Квадро-баня «Мох» 4,5 или 5 м с козырьком",
+      "source": "Квадро-баня 4+ с козырьком",
+      "url": "https://lenkarkas.ru/catalog/kvadro-banya-4-s-kozyirkom.html",
+      "photo": "https://lenkarkas.ru/img/quadro4ko/1_sm.jpg",
+      "description": "длина 4,5 или 5 м, две и три секции",
+      "variants": [
+        [
+          "К450КО",
+          "Стандарт",
+          341500
+        ],
+        [
+          "К450КО",
+          "Стандарт Плюс",
+          352400
+        ],
+        [
+          "К500КО",
+          "Стандарт",
+          368800
+        ],
+        [
+          "К500КО",
+          "Стандарт Плюс",
+          380200
+        ],
+        [
+          "К500КО3",
+          "Стандарт",
+          400200
+        ],
+        [
+          "К500КО3",
+          "Стандарт Плюс",
+          413100
+        ]
+      ],
+      "price": 341500
+    },
+    {
+      "id": "lk-bochka3k",
+      "group": "barrel",
+      "title": "Баня-бочка «Заря» 3,5 или 4 м с крыльцом",
+      "source": "Баня-бочка 3+ с крыльцом",
+      "url": "https://lenkarkas.ru/catalog/banya-bochka-3-s-kryilczom.html",
+      "photo": "https://lenkarkas.ru/img/bochka3k/1_sm.jpg",
+      "description": "длина 3,5 или 4 м, две секции",
+      "variants": [
+        [
+          "Б350К",
+          "Стандарт",
+          332900
+        ],
+        [
+          "Б350К",
+          "Стандарт Плюс",
+          337700
+        ],
+        [
+          "Б400К",
+          "Стандарт",
+          342200
+        ],
+        [
+          "Б400К",
+          "Стандарт Плюс",
+          347400
+        ]
+      ],
+      "price": 332900
+    },
+    {
+      "id": "lk-quadro4k",
+      "group": "barrel",
+      "title": "Квадро-баня «Ветла» 4,5 или 5 м с крыльцом",
+      "source": "Квадро-баня 4+ с крыльцом",
+      "url": "https://lenkarkas.ru/catalog/kvadro-banya-4-s-kryilczom.html",
+      "photo": "https://lenkarkas.ru/img/quadro4k/1_sm.jpg",
+      "description": "длина 4,5 или 5 м, две и три секции",
+      "variants": [
+        [
+          "К450К",
+          "Стандарт",
+          381200
+        ],
+        [
+          "К450К",
+          "Стандарт Плюс",
+          387100
+        ],
+        [
+          "К500К",
+          "Стандарт",
+          408600
+        ],
+        [
+          "К500К",
+          "Стандарт Плюс",
+          415100
+        ],
+        [
+          "К500К3",
+          "Стандарт",
+          441500
+        ],
+        [
+          "К500К3",
+          "Стандарт Плюс",
+          448000
+        ]
+      ],
+      "price": 381200
+    },
+    {
+      "id": "lk-quadro4b",
+      "group": "barrel",
+      "title": "Квадро-баня «Орешек» 4 или 4,5 м с боковым входом",
+      "source": "Квадро-баня 4+ с боковым входом",
+      "url": "https://lenkarkas.ru/catalog/kvadro-banya-4-s-bokovyim-vxodom.html",
+      "photo": "https://lenkarkas.ru/img/quadro4b/1_sm.jpg",
+      "description": "длина 4 или 4,5 м, две секции",
+      "variants": [
+        [
+          "К400Б",
+          "Стандарт",
+          418600
+        ],
+        [
+          "К400Б",
+          "Стандарт Плюс",
+          424000
+        ],
+        [
+          "К450Б",
+          "Стандарт",
+          435700
+        ],
+        [
+          "К450Б",
+          "Стандарт Плюс",
+          441400
+        ]
+      ],
+      "price": 418600
+    },
+    {
+      "id": "lk-bochka4ko",
+      "group": "barrel",
+      "title": "Баня-бочка «Ручей» 4,5 или 5 м с козырьком",
+      "source": "Баня-бочка 4+ с козырьком",
+      "url": "https://lenkarkas.ru/catalog/banya-bochka-4-s-kozyirkom.html",
+      "photo": "https://lenkarkas.ru/img/bochka4ko/1_sm.jpg",
+      "description": "длина 4,5 или 5 м, две и три секции",
+      "variants": [
+        [
+          "Б450КО",
+          "Стандарт",
+          320400
+        ],
+        [
+          "Б450КО",
+          "Стандарт Плюс",
+          330600
+        ],
+        [
+          "Б500КО",
+          "Стандарт",
+          346000
+        ],
+        [
+          "Б500КО",
+          "Стандарт Плюс",
+          356500
+        ],
+        [
+          "Б500КО3",
+          "Стандарт",
+          375800
+        ],
+        [
+          "Б500КО3",
+          "Стандарт Плюс",
+          387900
+        ]
+      ],
+      "price": 320400
+    },
+    {
+      "id": "lk-quadro5ko",
+      "group": "barrel",
+      "title": "Квадро-баня «Берег» 5,5 или 6 м с козырьком",
+      "source": "Квадро-баня 5+ с козырьком",
+      "url": "https://lenkarkas.ru/catalog/kvadro-banya-5-s-kozyirkom.html",
+      "photo": "https://lenkarkas.ru/img/quadro5ko/1_sm.jpg",
+      "description": "длина 5,5 или 6 м, три секции",
+      "variants": [
+        [
+          "К550КО",
+          "Стандарт",
+          412200
+        ],
+        [
+          "К550КО",
+          "Стандарт Плюс",
+          425500
+        ],
+        [
+          "К600КО",
+          "Стандарт",
+          424300
+        ],
+        [
+          "К600КО",
+          "Стандарт Плюс",
+          438000
+        ]
+      ],
+      "price": 412200
+    },
+    {
+      "id": "lk-quadro5b",
+      "group": "barrel",
+      "title": "Квадро-баня «Луга» 5 или 5,5 м с боковым входом",
+      "source": "Квадро-баня 5+ с боковым входом",
+      "url": "https://lenkarkas.ru/catalog/kvadro-banya-5-s-bokovyim-vxodom.html",
+      "photo": "https://lenkarkas.ru/img/quadro5b/1_sm.jpg",
+      "description": "длина 5 или 5,5 м, две и три секции",
+      "variants": [
+        [
+          "К500Б",
+          "Стандарт",
+          463700
+        ],
+        [
+          "К500Б",
+          "Стандарт Плюс",
+          469800
+        ],
+        [
+          "К550Б",
+          "Стандарт",
+          494200
+        ],
+        [
+          "К550Б",
+          "Стандарт Плюс",
+          499700
+        ],
+        [
+          "К550Б3",
+          "Стандарт",
+          506000
+        ],
+        [
+          "К550Б3",
+          "Стандарт Плюс",
+          512600
+        ]
+      ],
+      "price": 463700
+    },
+    {
+      "id": "lk-bochka4k",
+      "group": "barrel",
+      "title": "Баня-бочка «Вереск» 4,5 или 5 м с крыльцом",
+      "source": "Баня-бочка 4+ с крыльцом",
+      "url": "https://lenkarkas.ru/catalog/banya-bochka-4-s-kryilczom.html",
+      "photo": "https://lenkarkas.ru/img/bochka4k/1_sm.jpg",
+      "description": "длина 4,5 или 5 м, две и три секции",
+      "variants": [
+        [
+          "Б450К",
+          "Стандарт",
+          358600
+        ],
+        [
+          "Б450К",
+          "Стандарт Плюс",
+          364000
+        ],
+        [
+          "Б500К",
+          "Стандарт",
+          384100
+        ],
+        [
+          "Б500К",
+          "Стандарт Плюс",
+          389800
+        ],
+        [
+          "Б500К3",
+          "Стандарт",
+          415500
+        ],
+        [
+          "Б500К3",
+          "Стандарт Плюс",
+          421400
+        ]
+      ],
+      "price": 358600
+    },
+    {
+      "id": "lk-quadro5k",
+      "group": "barrel",
+      "title": "Квадро-баня «Поляна» 5,5 или 6 м с крыльцом",
+      "source": "Квадро-баня 5+ с крыльцом",
+      "url": "https://lenkarkas.ru/catalog/kvadro-banya-5-s-kryilczom.html",
+      "photo": "https://lenkarkas.ru/img/quadro5k/1_sm.jpg",
+      "description": "длина 5,5 или 6 м, три секции",
+      "variants": [
+        [
+          "К550К",
+          "Стандарт",
+          453700
+        ],
+        [
+          "К550К",
+          "Стандарт Плюс",
+          460500
+        ],
+        [
+          "К600К",
+          "Стандарт",
+          465700
+        ],
+        [
+          "К600К",
+          "Стандарт Плюс",
+          472700
+        ]
+      ],
+      "price": 453700
+    },
+    {
+      "id": "lk-bochka5ko",
+      "group": "barrel",
+      "title": "Баня-бочка «Сосновка» 5,5 или 6 м с козырьком",
+      "source": "Баня-бочка 5+ с козырьком",
+      "url": "https://lenkarkas.ru/catalog/banya-bochka-5-s-kozyirkom.html",
+      "photo": "https://lenkarkas.ru/img/bochka5ko/1_sm.jpg",
+      "description": "длина 5,5 или 6 м, три секции",
+      "variants": [
+        [
+          "Б550КО",
+          "Стандарт",
+          386900
+        ],
+        [
+          "Б550КО",
+          "Стандарт Плюс",
+          399100
+        ],
+        [
+          "Б600КО",
+          "Стандарт",
+          397900
+        ],
+        [
+          "Б600КО",
+          "Стандарт Плюс",
+          410700
+        ]
+      ],
+      "price": 386900
+    },
+    {
+      "id": "lk-bochka5k",
+      "group": "barrel",
+      "title": "Баня-бочка «Осина» 5,5 или 6 м с крыльцом",
+      "source": "Баня-бочка 5+ с крыльцом",
+      "url": "https://lenkarkas.ru/catalog/banya-bochka-5-s-kryilczom.html",
+      "photo": "https://lenkarkas.ru/img/bochka5k/1_sm.jpg",
+      "description": "длина 5,5 или 6 м, три секции",
+      "variants": [
+        [
+          "Б550К",
+          "Стандарт",
+          426300
+        ],
+        [
+          "Б550К",
+          "Стандарт Плюс",
+          432600
+        ],
+        [
+          "Б600К",
+          "Стандарт",
+          437500
+        ],
+        [
+          "Б600К",
+          "Стандарт Плюс",
+          444000
+        ]
+      ],
+      "price": 426300
+    },
+    {
+      "id": "lk-quadro6b",
+      "group": "barrel",
+      "title": "Квадро-баня «Карелия» 6 м с боковым входом",
+      "source": "Квадро-баня 6 с боковым входом",
+      "url": "https://lenkarkas.ru/catalog/kvadro-banya-6-s-bokovyim-vxodom.html",
+      "photo": "https://lenkarkas.ru/img/quadro6b/1_sm.jpg",
+      "description": "длина 6 метров, три секции",
+      "variants": [
+        [
+          "К600Б",
+          "Стандарт",
+          517800
+        ],
+        [
+          "К600Б",
+          "Стандарт Плюс",
+          524800
+        ]
+      ],
+      "price": 517800
+    }
+  ]
+}
