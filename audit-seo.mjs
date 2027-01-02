@@ -80,7 +80,18 @@ for(const path of pages){
   }
  }else if(path.startsWith('/catalog/'))assert.equal(cards.length,0,path)
  if(path==='/catalog/doma/')assert.deepEqual([...doc.matchAll(/data-group="(\w+)"/g)].map(m=>m[1]),['type','price','area','style','season'])
- if(path.startsWith('/project/'))assert.equal(graph.find(e=>e['@type']==='Product').sku,path.split('/')[2])
+ if(path.startsWith('/project/')){
+  const id=path.split('/')[2],m=models.find(m=>m.id===id)
+  assert.equal(graph.find(e=>e['@type']==='Product').sku,id)
+  assert.ok(doc.includes('class="productIntro"')&&doc.includes('class="deliveryCard"'),path)
+  assert.doesNotMatch(doc,/class="plans"|Фото · /,path)
+  const planCount=(m.plans||[]).filter(Boolean).length
+  assert.equal((doc.match(/class="planTile"/g)||[]).length,planCount,path)
+  if(planCount){
+   assert.ok(doc.indexOf('class="hero')<doc.indexOf('class="productPlans'),path)
+   assert.ok(doc.indexOf('class="productPlans')<doc.indexOf('class="productBody"'),path)
+  }
+ }
 }
 assert.equal([...counts.values()].reduce((a,b)=>a+b),models.length)
 assert.equal(redirects['/catalog/doma/page/3/'],'/catalog/doma/')

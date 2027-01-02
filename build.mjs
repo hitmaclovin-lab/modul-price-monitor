@@ -293,14 +293,32 @@ function render(e){
   const m=e.m, included=m.tags.includes('turnkey')
   const near=models.filter(x=>x.id!==m.id&&x.cat===m.cat).sort((a,b)=>Number(b.type===m.type)-Number(a.type===m.type)||Math.abs(m.price-a.price)-Math.abs(m.price-b.price)).slice(0,3)
   const other=pages.filter(p=>p.cat===m.cat&&!p.type&&Object.keys(p.filter).length>1&&select(p.filter).includes(m)).sort((a,b)=>Number(!!b.filter.style||!!b.filter.season)-Number(!!a.filter.style||!!a.filter.season))
-  html=`<section class="product"><div class="hero">${picture(m.pic,name(m),'full','high')}</div>
+  const plans=(m.plans||[]).filter(Boolean)
+  const productPrice=m.price?(m.title?'от ':'')+money(m.price):'Цена по запросу'
+  const summary=m.title?m.description
+   .replace(/Для расчёта выберите тёплый контур без внутренней отделки или один из двух вариантов под ключ\./,'')
+   .replace(/Для расчёта укажите комплектацию и место строительства\./,'')
+   .replace(/Для расчёта доставки укажите адрес участка и ширину въезда\./,'')
+   .trim():m.description
+  const deliveryText=m.title?'Стоимость доставки и монтажа рассчитаем с учётом адреса участка.':included?'Монтаж включён в стоимость. Доставку рассчитаем отдельно.':'Доставку и монтаж рассчитаем отдельно.'
+  const kitTitle=m.title?(m.price?'Комплектации и цены':'Варианты комплектации'):'Базовая комплектация'
+  const variants=m.title?m.kit.map(x=>{
+   const [label,...parts]=x.split(' — ')
+   const value=parts.join(' — ')
+   return `<li><span>${esc(label)}</span>${value?'<strong>'+esc(value)+'</strong>':''}</li>`
+  }).join(''):m.kit.map(x=>`<li>${icon('check')}${esc(x)}</li>`).join('')
+  html=`<section class="product">
+  <div class="productIntro"><h1>${name(m)}</h1><p class="dims">${dimensions(m)}${m.title||m.type==='tub'?'':' · '+num(m.area)+' м² по габаритам'}${m.cat==='doma'?(m.tags.includes('winter')?' · С утеплением':m.tags.includes('summer')?' · Летний дом':''):''}</p><div class="buy"><b>${productPrice}</b></div></div>
+  <div class="productGallery">
+    <div class="hero${m.title?' supplierHero':''}">${picture(m.pic,name(m),'full','high')}</div>
+    ${plans.length?`<div class="productPlans${plans.length===1?' singlePlan':''}" aria-label="Планировки">${plans.map((pic,i)=>`<button type="button" class="planTile" aria-haspopup="dialog" aria-label="Увеличить планировку ${i+1}" data-plan><img loading="lazy" decoding="async" src="${esc(pic)}" alt="Планировка ${esc(name(m))} — ${i+1}"><span class="planZoom" aria-hidden="true">${icon('search')}</span></button>`).join('')}</div>`:''}
+  </div>
   <div class="productBody">
-  <h1>${name(m)}</h1><p class="dims">${dimensions(m)}${m.title||m.type==='tub'?'':' · '+num(m.area)+' м² по габаритам'}${m.cat==='doma'?(m.tags.includes('winter')?' · С утеплением':m.tags.includes('summer')?' · Летний дом':''):''}</p>
-  <p>${m.description}</p><div class="buy"><b>${m.price?(m.title?"от ":"")+money(m.price):"Цена по запросу"}</b></div>${lead}
-  <p class="quiet">${m.title?'Условия доставки и монтажа уточняются по адресу участка.':included?'Монтаж включён. Доставку рассчитает отдел продаж.':'Доставку и монтаж отдельно рассчитает отдел продаж.'}</p>
-  ${m.kit.length?'<h2>'+(m.title?(m.price?'Комплектации и цены':'Варианты комплектации'):'Базовая комплектация')+'</h2>':''}<ul class="kit">${m.kit.map(x=>`<li>${icon('check')}${x}</li>`).join('')}</ul>
-  ${m.plans?.length?'<details class="plans"><summary>Планировки</summary>'+m.plans.map((pic,i)=>'<img loading="lazy" src="'+esc(pic)+'" alt="Планировка '+esc(name(m))+' — '+(i+1)+'">').join('')+'</details>':''}
-  ${m.title?'<p class="quiet">Фото · <a href="'+m.sourceUrl+'">Ленкаркас</a></p>':""}${m.tags.includes('piles')?'<p class="quiet">Возможна установка на сваи после оценки участка. Основание в базовую стоимость не входит.</p>':''}${nav(delivery,'Условия доставки и монтажа '+icon('arrow'),'more')}</div></section>
+    ${summary?`<p class="productDescription">${esc(summary)}</p>`:''}
+    ${lead}
+    ${m.kit.length?`<section class="productSpecs"><h2>${kitTitle}</h2><ul class="${m.title?'productOptions':'kit'}">${variants}</ul></section>`:''}
+    ${nav(delivery,`<div class="deliveryCopy"><strong>Доставка и монтаж</strong><p>${deliveryText}</p>${m.tags.includes('piles')?'<p>Возможна установка на сваи после оценки участка. Основание в базовую стоимость не входит.</p>':''}</div><span class="deliveryArrow">${icon('arrow')}</span>`,'deliveryCard')}
+  </div></section>
   <section class="similar"><h2>Похожие проекты</h2>${grid(near)}${row([productType(m),...other.slice(0,4),...short(across[m.cat]).slice(0,1)])}</section>`
  }
  if(e.mode==='map')html=`<h1>Карта сайта</h1><p>${nav(delivery)} · ${nav(guide)}</p>

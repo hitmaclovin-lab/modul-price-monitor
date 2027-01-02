@@ -127,6 +127,11 @@ document.addEventListener('click',e=>{
  const node=e.target.closest('button')
  if(!node)return
  const d=node.dataset
+ if('plan' in d){
+  const img=$('img',node)
+  show('plan','Планировка','<img class="planFull" src="'+esc(img.getAttribute('src'))+'" alt="'+esc(img.alt)+'">')
+  return
+ }
  if(d.open==='search'){menu.open=false;$('summary',menu).focus({preventScroll:true});search()}
  if('close' in d)panel.close()
 })
