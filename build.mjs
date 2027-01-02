@@ -157,7 +157,7 @@ function structured(e,crumbs){
  if(e.mode==='list'||e.mode==='hub')graph.push({'@type':'CollectionPage',url:here,name:e.h1||e.label,inLanguage:'ru-RU',description:e.desc,mainEntity:{'@type':'ItemList',numberOfItems:(e.links||e.slice).length,itemListElement:(e.links||e.slice).map((m,i)=>({'@type':'ListItem',position:i+1,name:m.label||name(m),url:origin+m.path}))}})
  if(e.m){
   const m=e.m
-  graph.push({'@type':'Product',name:name(m),sku:m.id,category:kind(m).label,additionalProperty:[{'@type':'PropertyValue',name:'Монтаж',value:m.title?'По согласованию':m.tags.includes('turnkey')?'Включён':'Оплачивается отдельно'},{'@type':'PropertyValue',name:'Базовая комплектация',value:m.kit.join(', ')}],description:m.description,
+  graph.push({'@type':'Product',name:name(m),sku:m.id,category:kind(m).label,additionalProperty:[{'@type':'PropertyValue',name:'Монтаж',value:m.title?'По согласованию':m.tags.includes('turnkey')?'Включён':'Оплачивается отдельно'},{'@type':'PropertyValue',name:m.title?'Варианты комплектации':'Базовая комплектация',value:m.kit.join(', ')||m.packageNote}],description:m.description,
     image:[m.title?m.pic:origin+'/assets/pics/'+m.pic+'-'+large(m.pic)+'.webp'],size:dimensions(m),url:here,
     offers:m.price?{'@type':'Offer',price:m.price,priceCurrency:'RUB',url:here}:undefined})
  }
@@ -302,11 +302,22 @@ function render(e){
    .trim():m.description
   const deliveryText=m.title?'Стоимость доставки и монтажа рассчитаем с учётом адреса участка.':included?'Монтаж включён в стоимость. Доставку рассчитаем отдельно.':'Доставку и монтаж рассчитаем отдельно.'
   const kitTitle=m.title?(m.price?'Комплектации и цены':'Варианты комплектации'):'Базовая комплектация'
-  const variants=m.title?m.kit.map(x=>{
-   const [label,...parts]=x.split(' — ')
-   const value=parts.join(' — ')
-   return `<li><span>${esc(label)}</span>${value?'<strong>'+esc(value)+'</strong>':''}</li>`
-  }).join(''):m.kit.map(x=>`<li>${icon('check')}${esc(x)}</li>`).join('')
+  const variants=m.title?(m.packages.length?'<div class="productOptions">'+m.packages.map(kit=>{
+   const label=esc(kit.label.replace('Теплый','Тёплый').replace('Премиум +','Премиум Плюс'))
+   const values=kit.options.map(o=>o.price).filter(n=>n>0)
+   const multiple=kit.options.length>1
+   const shown=values.length?(multiple?'от ':'')+money(Math.min(...values)):m.price?'По запросу':''
+   const options=multiple&&m.price?`<p>Цены по планировкам</p><dl class="planPrices">${kit.options.map(o=>`<div><dt>${esc(o.code)}</dt><dd>${o.price?money(o.price):'По запросу'}</dd></div>`).join('')}</dl>`:''
+   return `<details class="packageRow">
+    <summary><span>${label}</span>${shown?'<strong>'+shown+'</strong>':''}<i aria-hidden="true"></i></summary>
+    <div class="packageBody">
+     ${kit.included.length?'<ul>'+kit.included.map(line=>'<li>'+esc(line)+'</li>').join('')+'</ul>':''}
+     ${kit.excluded?'<p>Не входит в стоимость</p><div>'+esc(kit.excluded)+'</div>':''}
+     ${m.packageNote?'<div>'+esc(m.packageNote)+'</div>':''}
+     ${options}
+    </div>
+   </details>`
+  }).join('')+'</div>':'<p class="productDescription">'+esc(m.packageNote)+'</p>'):`<ul class="kit">${m.kit.map(x=>`<li>${icon('check')}${esc(x)}</li>`).join('')}</ul>`
   html=`<section class="product">
   <div class="productIntro"><h1>${name(m)}</h1><p class="dims">${dimensions(m)}${m.title||m.type==='tub'?'':' · '+num(m.area)+' м² по габаритам'}${m.cat==='doma'?(m.tags.includes('winter')?' · С утеплением':m.tags.includes('summer')?' · Летний дом':''):''}</p><div class="buy"><b>${productPrice}</b></div></div>
   <div class="productGallery">
@@ -316,7 +327,7 @@ function render(e){
   <div class="productBody">
     ${summary?`<p class="productDescription">${esc(summary)}</p>`:''}
     ${lead}
-    ${m.kit.length?`<section class="productSpecs"><h2>${kitTitle}</h2><ul class="${m.title?'productOptions':'kit'}">${variants}</ul></section>`:''}
+    ${variants?`<section class="productSpecs"><h2>${kitTitle}</h2>${variants}</section>`:''}
     ${nav(delivery,`<div class="deliveryCopy"><strong>Доставка и монтаж</strong><p>${deliveryText}</p>${m.tags.includes('piles')?'<p>Возможна установка на сваи после оценки участка. Основание в базовую стоимость не входит.</p>':''}</div><span class="deliveryArrow">${icon('arrow')}</span>`,'deliveryCard')}
   </div></section>
   <section class="similar"><h2>Похожие проекты</h2>${grid(near)}${row([productType(m),...other.slice(0,4),...short(across[m.cat]).slice(0,1)])}</section>`
@@ -441,7 +452,7 @@ AddType image/webp .webp
 const css=read('src/style.css')+'\n'+read('src/catalog.css')
 const client=read('src/client.js').replace('/* listing */',()=>read('src/listing.js'))
 write('assets/site.css',css.replace(/\s+/g,' '))
-write('assets/site.js',`(()=>{"use strict";const DATA=${JSON.stringify({...data,models:models.map(({description,...m})=>m),pages:pages.map(({path,label,h1,filter})=>({path,label,h1,filter}))})};\n${facets.toString()}\n${ui.toString()}\n${client}\n})();`)
+write('assets/site.js',`(()=>{"use strict";const DATA=${JSON.stringify({...data,models:models.map(({description,packages,packageNote,...m})=>m),pages:pages.map(({path,label,h1,filter})=>({path,label,h1,filter}))})};\n${facets.toString()}\n${ui.toString()}\n${client}\n})();`)
 write('assets/icon.svg','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#204332"/><path d="M7 25h3V8h20v17h3v7h-5v-3H12v3H7zm9 0h8V13h-8z" fill="#fff" fill-rule="evenodd"/></svg>')
 if(online){
  fs.copyFileSync(path.join(dir,'assets/logo.svg'),path.join(out,'assets/logo.svg'))

@@ -86,6 +86,6 @@ for(const r of supplier.items){
  r.group==='stationary'?(r.id==='lk-215'?'Баня и гостевой дом под одной крышей. На плане показаны первый этаж и антресоль.':'Стационарная баня для сборки на участке. Для расчёта укажите комплектацию и место строительства.'):
  type==='barrel'?(r.title.includes('боковым')?'Боковой вход позволяет расположить баню вдоль дорожки и оставить торцы свободными.':r.title.includes('крыльцом')?'Перед входом есть крыльцо. При выборе места оставьте свободный проход к ступеням.':'Козырёк закрывает вход от осадков. При выборе места учтите выступ крыши над дверью.'):'Для расчёта доставки укажите адрес участка и ширину въезда.'
  models.push({id:r.id,type,title:r.title,name:r.title.match(/«([^»]+)»/)[1],size:size?size[1]+'x'+size[2]:'',area:r.area,plans:r.plans,
- lengths:[...length.matchAll(/\d+(?:,\d+)?/g)].map(x=>Number(x[0].replace(',','.'))),fact,price:r.price,pic:r.photo,tags,description,kit:r.price?kit:labels.map(x=>x.replace('Теплый','Тёплый')),sourceUrl:r.url})
+ lengths:[...length.matchAll(/\d+(?:,\d+)?/g)].map(x=>Number(x[0].replace(',','.'))),fact,price:r.price,pic:r.photo,tags,description,kit:r.price?kit:labels.map(x=>x.replace('Теплый','Тёплый')),sourceUrl:r.url,packages:r.packages,packageNote:r.packageNote})
 }
 models.push(...other)

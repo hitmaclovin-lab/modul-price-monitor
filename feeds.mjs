@@ -1,3 +1,4 @@
+import {packageFor,specMatches} from './packages.mjs'
 import fs from 'node:fs'
 import path from 'node:path'
 import {setTimeout as delay} from 'node:timers/promises'
@@ -69,12 +70,12 @@ async function scanCatalog(items){
 function report(db){
  const section=(title,rows)=>rows?.length?'<h2>'+title+'</h2><ul>'+rows.map(r=>'<li>'+(r.url?.startsWith('https://lenkarkas.ru/catalog/')?'<a href="'+esc(r.url)+'">'+esc(r.name)+'</a>':esc(r.name))+'</li>').join('')+'</ul>':''
  return (db.scan?'<p>Сверка 5 разделов поставщика · '+esc(db.scan.date)+'</p>'+section('Новые у поставщика, ещё не опубликованы',db.scan.added)+section('Нет в каталоге поставщика, проверьте наличие',db.scan.missing):'')+
- (db.scanFailed?'<p>Не удалось сверить весь каталог. Сохранены результаты предыдущей проверки.</p>':'')+section('Не удалось обновить, сохранены предыдущие цены',db.failed)
+ (db.scanFailed?'<p>Не удалось сверить весь каталог. Сохранены результаты предыдущей проверки.</p>':'')+section('Не удалось обновить, сохранены предыдущие цены',db.failed)+section('Изменился состав комплектаций. Нужна проверка',db.items.filter(m=>m.reviewKit).map(m=>({name:m.source,url:m.url})))
 }
 // Safari does not provide Chromium's XML tree. A self-contained, script-free
 // stylesheet keeps field names visible also when opened as a downloaded file.
 function formatFeed(xml) {
- const fields=['name','sourceName','url','siteUrl','picture','description','area','tag','plan','priceFrom','sourcePrice','price']
+ const fields=['name','sourceName','url','siteUrl','picture','description','area','tag','plan','priceFrom','sourcePrice','price','included','excluded','packageNote']
  const style=`
  catalog {display:block;margin:20px auto;padding:0 16px;max-width:1180px;background:#fff;color:#172f28;font:14px/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
  offer,variant,offer>*,variant>* {display:block}
@@ -133,7 +134,15 @@ for(const [id,s] of Object.entries(suppliers)){
     while(index<items.length){
      const m=items[index++]
      try{
-       m.variants=s.parse(await readSource(m.url),m)
+       const html=await readSource(m.url)
+       const variants=s.parse(html,m)
+       if(!m.listingOnly){
+        if(!specMatches(m,html)||variants.some(([,label])=>!packageFor(m,label))){
+         m.reviewKit=true
+         console.warn('::warning::'+m.id+' — проверить изменения в комплектации')
+        }else delete m.reviewKit
+       }
+       m.variants=variants
        m.price=minimum(m.variants)
        m.checked=today()
        ok++
@@ -168,12 +177,20 @@ for(const [id,s] of Object.entries(suppliers)){
      for(const plan of m.plans||[])xml+=tag('plan',plan)
      if(m.listingOnly)xml+='<listingOnly/>'
      xml+=m.price==null?'<priceOnRequest/>':tag('priceFrom',retail(m.price))
+     const note=m.listingOnly?'В проекте есть веранда и терраса. Состав комплектации уточняется при расчёте.':m.reviewKit?'Состав комплектации уточняется при расчёте.':''
+     if(note)xml+=tag('packageNote',note)
+     const packages=new Map()
      let options=''
      for(const [code,label,p] of m.variants){
        if(p!==null&&(!Number.isSafeInteger(p)||p<=0))throw Error(m.id)
+       const spec=!note&&packageFor(m,label)
+       if(!spec&&!note)throw Error('Не указан состав: '+m.id+' '+label)
+       const contents=spec?spec.included.map(x=>tag('included',x)).join('')+(spec.excluded?tag('excluded',spec.excluded):''):''
+       if(spec&&!packages.has(label))packages.set(label,'<p><b>'+esc(label)+'</b></p><ul>'+spec.included.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'+(spec.excluded?'<p>Отдельно — '+esc(spec.excluded)+'</p>':''))
        options+='<div>'+esc(code)+' · '+esc(label)+' — '+money(retail(p))+'</div>'
-       xml+='<variant code="'+esc(code)+'" name="'+esc(label)+'">'+(p===null?'<priceOnRequest/>':tag('sourcePrice',p)+tag('price',retail(p)))+'</variant>'
+       xml+='<variant code="'+esc(code)+'" name="'+esc(label)+'">'+(p===null?'<priceOnRequest/>':tag('sourcePrice',p)+tag('price',retail(p)))+contents+'</variant>'
      }
+     options+=note?'<p>'+esc(note)+'</p>':[...packages.values()].join('')
      xml+='</offer>\n'
      rows+='<tr data-id="'+m.id+'"><td><a href="'+href+'">'+esc(m.title)+'</a><br><small><a href="'+esc(m.url)+'">'+esc(m.source)+'</a> · '+date+'</small>'+(m.listingOnly?'<br><small>Только в списке поставщика. Фото совпадает с 500+, комплектацию уточнить.</small>':'')+(options?'<details><summary style="cursor:pointer">Комплектации и цены ('+m.variants.length+')</summary>'+options+'</details>':'')+'</td><td>'+(m.price?'от ':'')+money(retail(m.price))+'</td></tr>'
    }

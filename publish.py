@@ -23,13 +23,24 @@ for e in feed.findall('offer'):
     uid=e.attrib['id']
     require(re.fullmatch('lk-[a-z0-9-]+',uid),uid)
     v=[[q.attrib['code'],q.attrib['name'],value(q,'price')] for q in e.findall('variant')]
+    note=e.findtext('packageNote','')
+    kits={}
+    for q,(code,label,amount) in zip(e.findall('variant'),v):
+        lines=[x.text for x in q.findall('included')]
+        extra=q.findtext('excluded','')
+        require(note or (len(lines)>=3 and all(lines)),uid+' '+label)
+        entry=kits.setdefault(label,dict(label=label,included=lines,excluded=extra,options=[]))
+        require(entry['included']==lines and entry['excluded']==extra,uid+' inconsistent package')
+        require(all(o['code']!=code for o in entry['options']),uid+' duplicate variant')
+        entry['options'].append(dict(code=code,price=amount))
+    require(kits or note,uid+' missing packages')
     p=value(e,'priceFrom')
     require(min((t[2] for t in v if t[2]),default=None)==p,uid)
     tags=[q.text for q in e.findall('tag')]
     plans=[q.text for q in e.findall('plan')]
     row=dict(id=uid,title=e.findtext('name'),description=e.findtext('description'),group=e.attrib['category'],
         source=e.findtext('sourceName'),url=e.findtext('url'),photo=e.findtext('picture'),area=int(e.findtext('area','0')),
-        tags=tags,plans=plans,variants=v,price=p,listingOnly=e.find('listingOnly') is not None)
+        tags=tags,plans=plans,variants=v,packages=list(kits.values()),packageNote=note,price=p,listingOnly=e.find('listingOnly') is not None)
     require(row['group'] in ('house','guest','stationary','mobile','barrel'),uid)
     require(row['url'].startswith('https://lenkarkas.ru/catalog/'),uid)
     require(all(re.fullmatch(r'https://lenkarkas\.ru/img/[a-zA-Z0-9_./-]+',pic) for pic in plans+[row['photo']]),uid)
@@ -60,6 +71,11 @@ with tempfile.TemporaryDirectory() as temp:
     for m in items:
         page=(out/'project'/m['id']/'index.html').read_text()
         require(m['title'] in page and 'https://drevo.spb.ru/project/'+m['id']+'/' in page,m['id'])
+        require(page.count('<details class="packageRow"')==len(m['packages']),m['id'])
+        for kit in m['packages']:
+            require(all(line in page for line in kit['included']),m['id']+' missing content')
+            if kit['excluded']:require(kit['excluded'] in page,m['id'])
+        if m['packageNote']:require(m['packageNote'] in page,m['id'])
         if m['price'] is None:require('Цена по запросу' in page and '"price":null' not in page,m['id'])
     # Retire replaced demo cards and old selections without deleting host files.
     for category,paths in legacy.items():
