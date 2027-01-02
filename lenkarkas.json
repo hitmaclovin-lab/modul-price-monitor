@@ -1,6 +1,571 @@
 {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "items": [
+    {
+      "id": "lk-273",
+      "group": "house",
+      "title": "Каркасный дом «Линдулово» 54 м²",
+      "source": "Дом Ясень 54",
+      "url": "https://lenkarkas.ru/catalog/seriya-yasen/dom-yasen-54.html",
+      "photo": "https://lenkarkas.ru/img/yasen01/1_sm.jpg",
+      "description": "размеры застройки 11 × 12 м, тёплая площадь 54 м²",
+      "tags": [
+        "winter",
+        "guest"
+      ],
+      "area": 54,
+      "plans": [
+        "https://lenkarkas.ru/img/yasen01/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/yasen01/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "Я54",
+          "Теплый контур",
+          null
+        ],
+        [
+          "Я54",
+          "Под ключ",
+          null
+        ],
+        [
+          "Я54",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-274",
+      "group": "house",
+      "title": "Каркасный дом «Рощино» 77 м²",
+      "source": "Дом Ясень 77",
+      "url": "https://lenkarkas.ru/catalog/seriya-yasen/dom-yasen-77.html",
+      "photo": "https://lenkarkas.ru/img/yasen02/1_sm.jpg",
+      "description": "размеры застройки 12 × 14 м, тёплая площадь 77 м²",
+      "tags": [
+        "winter"
+      ],
+      "area": 77,
+      "plans": [
+        "https://lenkarkas.ru/img/yasen02/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/yasen02/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "Я77",
+          "Теплый контур",
+          null
+        ],
+        [
+          "Я77",
+          "Под ключ",
+          null
+        ],
+        [
+          "Я77",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-275",
+      "group": "house",
+      "title": "Каркасный дом «Каменка» 92 м²",
+      "source": "Дом Ясень 92",
+      "url": "https://lenkarkas.ru/catalog/seriya-yasen/dom-yasen-92.html",
+      "photo": "https://lenkarkas.ru/img/yasen03/1_sm.jpg",
+      "description": "размеры застройки 12 × 16 м, тёплая площадь 92 м²",
+      "tags": [
+        "winter"
+      ],
+      "area": 92,
+      "plans": [
+        "https://lenkarkas.ru/img/yasen03/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/yasen03/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "Я92",
+          "Теплый контур",
+          null
+        ],
+        [
+          "Я92",
+          "Под ключ",
+          null
+        ],
+        [
+          "Я92",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-282",
+      "group": "house",
+      "title": "Каркасный дом «Лосево» 57 м²",
+      "source": "Дом Чехов 57",
+      "url": "https://lenkarkas.ru/catalog/seriya-chexov/dom-chexov-57.html",
+      "photo": "https://lenkarkas.ru/img/chehov01/1_sm.jpg",
+      "description": "размеры застройки 11 × 12 м, тёплая площадь 57 м²",
+      "tags": [
+        "winter",
+        "guest"
+      ],
+      "area": 57,
+      "plans": [
+        "https://lenkarkas.ru/img/chehov01/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/chehov01/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "Ч57",
+          "Теплый контур",
+          null
+        ],
+        [
+          "Ч57",
+          "Под ключ",
+          null
+        ],
+        [
+          "Ч57",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-283",
+      "group": "house",
+      "title": "Каркасный дом «Коробицыно» 78 м²",
+      "source": "Дом Чехов 78",
+      "url": "https://lenkarkas.ru/catalog/seriya-chexov/dom-chexov-78.html",
+      "photo": "https://lenkarkas.ru/img/chehov02/1_sm.jpg",
+      "description": "размеры застройки 13 × 12 м, тёплая площадь 78 м²",
+      "tags": [
+        "winter"
+      ],
+      "area": 78,
+      "plans": [
+        "https://lenkarkas.ru/img/chehov02/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/chehov02/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "Ч78",
+          "Теплый контур",
+          null
+        ],
+        [
+          "Ч78",
+          "Под ключ",
+          null
+        ],
+        [
+          "Ч78",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-284",
+      "group": "house",
+      "title": "Каркасный дом «Приозерск» 102 м²",
+      "source": "Дом Чехов 102",
+      "url": "https://lenkarkas.ru/catalog/seriya-chexov/dom-chexov-102.html",
+      "photo": "https://lenkarkas.ru/img/chehov03/1_sm.jpg",
+      "description": "размеры застройки 13 × 16 м, тёплая площадь 102 м²",
+      "tags": [
+        "winter"
+      ],
+      "area": 102,
+      "plans": [
+        "https://lenkarkas.ru/img/chehov03/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/chehov03/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "Ч102",
+          "Теплый контур",
+          null
+        ],
+        [
+          "Ч102",
+          "Под ключ",
+          null
+        ],
+        [
+          "Ч102",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-214",
+      "group": "house",
+      "title": "Барнхаус «Мыс» 74 или 84 м²",
+      "source": "Янтарный 74-Т",
+      "url": "https://lenkarkas.ru/catalog/seriya-yantarnyij/yantarnyij-74-t.html",
+      "photo": "https://lenkarkas.ru/img/yantarniy74t/1_sm.jpg",
+      "description": "размеры 10 × 12 м, тёплая площадь 74 или 84 м²",
+      "tags": [
+        "winter",
+        "barn"
+      ],
+      "area": 74,
+      "plans": [
+        "https://lenkarkas.ru/img/yantarniy74t/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/yantarniy74t/p1-2_sm.jpg",
+        "https://lenkarkas.ru/img/yantarniy74t/p2-1_sm.jpg",
+        "https://lenkarkas.ru/img/yantarniy74t/p2-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "Ян74-Т",
+          "Теплый контур",
+          null
+        ],
+        [
+          "Ян74-Т",
+          "Под ключ",
+          null
+        ],
+        [
+          "Ян74-Т",
+          "Под ключ Плюс",
+          null
+        ],
+        [
+          "Ян84-Т",
+          "Теплый контур",
+          null
+        ],
+        [
+          "Ян84-Т",
+          "Под ключ",
+          null
+        ],
+        [
+          "Ян84-Т",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-222",
+      "group": "house",
+      "title": "Каркасный дом «Суходолье» 83 м²",
+      "source": "Дом Август 83",
+      "url": "https://lenkarkas.ru/catalog/seriya-avgust/dom-avgust-83.html",
+      "photo": "https://lenkarkas.ru/img/august83/1_sm.jpg",
+      "description": "размеры застройки 13 × 12 м, тёплая площадь 83 м²",
+      "tags": [
+        "winter"
+      ],
+      "area": 83,
+      "plans": [
+        "https://lenkarkas.ru/img/august83/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/august83/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "А83",
+          "Теплый контур",
+          null
+        ],
+        [
+          "А83",
+          "Под ключ",
+          null
+        ],
+        [
+          "А83",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-254",
+      "group": "house",
+      "title": "Каркасный дом «Токсово» 65 м²",
+      "source": "Дом Март 65",
+      "url": "https://lenkarkas.ru/catalog/seriya-mart/dom-mart-65.html",
+      "photo": "https://lenkarkas.ru/img/mart65/1_sm.jpg",
+      "description": "размеры 9 × 11 м, тёплая площадь 65 м²",
+      "tags": [
+        "winter",
+        "guest"
+      ],
+      "area": 65,
+      "plans": [
+        "https://lenkarkas.ru/img/mart65/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/mart65/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "М65",
+          "Теплый контур",
+          null
+        ],
+        [
+          "М65",
+          "Под ключ",
+          null
+        ],
+        [
+          "М65",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-260",
+      "group": "guest",
+      "title": "Дачный каркасный дом «Орехово» 35 м²",
+      "source": "Дачный дом Август 35-0",
+      "url": "https://lenkarkas.ru/catalog/dachnyij-dom-avgust-35-0.html",
+      "photo": "https://lenkarkas.ru/img/august35-0/1_sm.jpg",
+      "description": "мини-дом, жилая площадь 35 м²",
+      "tags": [
+        "guest"
+      ],
+      "area": 35,
+      "plans": [
+        "https://lenkarkas.ru/img/august35-0/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/august35-0/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "А35",
+          "Теплый контур",
+          null
+        ],
+        [
+          "А35",
+          "Под ключ",
+          null
+        ],
+        [
+          "А35",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-263",
+      "group": "guest",
+      "title": "Двухэтажный А-фрейм «Склон» 43 м²",
+      "source": "А-фрейм 43-54",
+      "url": "https://lenkarkas.ru/catalog/a-frejm-43-54.html",
+      "photo": "https://lenkarkas.ru/img/aframe43-54/1_sm.jpg",
+      "description": "размеры застройки 6 × 9 м, тёплая площадь 43 м²",
+      "tags": [
+        "guest",
+        "aframe"
+      ],
+      "area": 43,
+      "plans": [
+        "https://lenkarkas.ru/img/aframe43-54/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/aframe43-54/p1-2_sm.jpg",
+        "https://lenkarkas.ru/img/aframe43-54/p1-3_sm.jpg",
+        "https://lenkarkas.ru/img/aframe43-54/p1-4_sm.jpg"
+      ],
+      "variants": [
+        [
+          "АF43-54",
+          "Теплый контур",
+          null
+        ],
+        [
+          "АF43-54",
+          "Под ключ",
+          null
+        ],
+        [
+          "АF43-54",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-87",
+      "group": "guest",
+      "title": "Дачный барнхаус «Сиверский» 33 м²",
+      "source": "Барнхаус Янтарный 33",
+      "url": "https://lenkarkas.ru/catalog/seriya-yantarnyij/barnxaus-yantarnyij-6x9.html",
+      "photo": "https://lenkarkas.ru/img/yantarniy33-49/1_sm.jpg",
+      "description": "размер 6 × 9 м, тёплая площадь 33 м²",
+      "tags": [
+        "guest",
+        "barn"
+      ],
+      "area": 33,
+      "plans": [
+        "https://lenkarkas.ru/img/yantarniy33-49/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/yantarniy33-49/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "ЯК33-69",
+          "Теплый контур",
+          null
+        ],
+        [
+          "ЯК33-69",
+          "Под ключ",
+          null
+        ],
+        [
+          "ЯК33-69",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-261",
+      "group": "guest",
+      "title": "Гостевой каркасный дом «Курорт» 42 м²",
+      "source": "Дачный дом Август 42-57",
+      "url": "https://lenkarkas.ru/catalog/dachnyij-dom-avgust-42-57.html",
+      "photo": "https://lenkarkas.ru/img/august42-57/1_sm.jpg",
+      "description": "мини-дом, жилая площадь 42 м²",
+      "tags": [
+        "guest"
+      ],
+      "area": 42,
+      "plans": [
+        "https://lenkarkas.ru/img/august42-57/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/august42-57/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "А35",
+          "Теплый контур",
+          null
+        ],
+        [
+          "А35",
+          "Под ключ",
+          null
+        ],
+        [
+          "А35",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-259",
+      "group": "guest",
+      "title": "Дачный мини-дом «Брусника» 26 м²",
+      "source": "Дачный дом Август 26-0",
+      "url": "https://lenkarkas.ru/catalog/dachnyij-dom-avgust-26-0.html",
+      "photo": "https://lenkarkas.ru/img/august26-0/1_sm.jpg",
+      "description": "мини-дом, жилая площадь 26 м²",
+      "tags": [
+        "guest"
+      ],
+      "area": 26,
+      "plans": [
+        "https://lenkarkas.ru/img/august26-0/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/august26-0/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "А35",
+          "Теплый контур",
+          null
+        ],
+        [
+          "А35",
+          "Под ключ",
+          null
+        ],
+        [
+          "А35",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-262",
+      "group": "guest",
+      "title": "Каркасный мини-дом «Черника» 12 м²",
+      "source": "Дачный мини-дом Ятарный 12-0",
+      "url": "https://lenkarkas.ru/catalog/seriya-yantarnyij/dachnyij-mini-dom-barn-12-0.html",
+      "photo": "https://lenkarkas.ru/img/yantarniy12-0/1_sm.jpg",
+      "description": "мини-дом, жилая площадь 12 м²",
+      "tags": [
+        "guest"
+      ],
+      "area": 12,
+      "plans": [
+        "https://lenkarkas.ru/img/yantarniy12-0/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/yantarniy12-0/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "А35",
+          "Теплый контур",
+          null
+        ],
+        [
+          "А35",
+          "Под ключ",
+          null
+        ],
+        [
+          "А35",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
     {
       "id": "lk-barnoptima",
       "group": "mobile",
@@ -19,6 +584,26 @@
           "Б660",
           "Премиум",
           1923000
+        ],
+        [
+          "Б660",
+          "Премиум +",
+          null
+        ],
+        [
+          "Б760",
+          "Стандарт",
+          1682000
+        ],
+        [
+          "Б760",
+          "Премиум",
+          2213000
+        ],
+        [
+          "Б760",
+          "Премиум +",
+          null
         ]
       ],
       "price": 1462000,
@@ -42,6 +627,11 @@
           "Б450",
           "Премиум",
           1253000
+        ],
+        [
+          "Б450",
+          "Премиум +",
+          null
         ]
       ],
       "price": 953000,
@@ -65,6 +655,11 @@
           "К450",
           "Премиум",
           1290000
+        ],
+        [
+          "К450",
+          "Премиум +",
+          null
         ]
       ],
       "price": 984000,
@@ -88,6 +683,26 @@
           "К630",
           "Премиум",
           1850000
+        ],
+        [
+          "К630",
+          "Премиум +",
+          null
+        ],
+        [
+          "К730",
+          "Базовая",
+          1627000
+        ],
+        [
+          "К730",
+          "Премиум",
+          2140000
+        ],
+        [
+          "К730",
+          "Премиум +",
+          null
         ]
       ],
       "price": 1407000,
@@ -111,6 +726,11 @@
           "ББ800",
           "Премиум",
           3062000
+        ],
+        [
+          "ББ800",
+          "Премиум +",
+          null
         ]
       ],
       "price": 2328000,
@@ -134,6 +754,26 @@
           "К450",
           "Премиум",
           1275000
+        ],
+        [
+          "К450",
+          "Премиум +",
+          null
+        ],
+        [
+          "К550",
+          "Базовая",
+          1181000
+        ],
+        [
+          "К550",
+          "Премиум",
+          1553000
+        ],
+        [
+          "К550",
+          "Премиум +",
+          null
         ]
       ],
       "price": 969000,
@@ -157,6 +797,26 @@
           "К620",
           "Премиум",
           1748000
+        ],
+        [
+          "К620",
+          "Премиум +",
+          null
+        ],
+        [
+          "К700",
+          "Базовая",
+          1499000
+        ],
+        [
+          "К700",
+          "Премиум",
+          1971000
+        ],
+        [
+          "К700",
+          "Премиум +",
+          null
         ]
       ],
       "price": 1329000,
@@ -180,6 +840,26 @@
           "КБ01",
           "Премиум",
           4468000
+        ],
+        [
+          "КБ01",
+          "Премиум +",
+          null
+        ],
+        [
+          "КБ02",
+          "Базовая",
+          4230000
+        ],
+        [
+          "КБ02",
+          "Премиум",
+          5563000
+        ],
+        [
+          "КБ02",
+          "Премиум +",
+          null
         ]
       ],
       "price": 3397000,
@@ -203,6 +883,41 @@
           "КБ01",
           "Премиум",
           2442000
+        ],
+        [
+          "КБ01",
+          "Премиум +",
+          null
+        ],
+        [
+          "КБ02",
+          "Базовая",
+          1872000
+        ],
+        [
+          "КБ02",
+          "Премиум",
+          2457000
+        ],
+        [
+          "КБ02",
+          "Премиум +",
+          null
+        ],
+        [
+          "КБ03",
+          "Базовая",
+          2206000
+        ],
+        [
+          "КБ03",
+          "Премиум",
+          2902000
+        ],
+        [
+          "КБ03",
+          "Премиум +",
+          null
         ]
       ],
       "price": 1857000,
@@ -294,6 +1009,16 @@
           304200
         ],
         [
+          "Б350КО2",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б350КО2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "Б400КО",
           "Стандарт",
           304900
@@ -302,6 +1027,16 @@
           "Б400КО",
           "Стандарт Плюс",
           314600
+        ],
+        [
+          "Б400КО2",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б400КО2",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 294800,
@@ -327,6 +1062,16 @@
           358100
         ],
         [
+          "К350К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К350К2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "К400К",
           "Стандарт",
           363600
@@ -335,6 +1080,16 @@
           "К400К",
           "Стандарт Плюс",
           369100
+        ],
+        [
+          "К400К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К400К2",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 352900,
@@ -360,6 +1115,16 @@
           323200
         ],
         [
+          "К350КО2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К350КО2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "К400КО",
           "Стандарт",
           324500
@@ -368,6 +1133,16 @@
           "К400КО",
           "Стандарт Плюс",
           334800
+        ],
+        [
+          "К400КО2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К400КО2",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 313100,
@@ -386,6 +1161,21 @@
           "C250КО",
           "Стандарт",
           383400
+        ],
+        [
+          "C250КО2",
+          "Стандарт",
+          null
+        ],
+        [
+          "C300КО",
+          "Стандарт",
+          null
+        ],
+        [
+          "C300КО2",
+          "Стандарт",
+          null
         ]
       ],
       "price": 383400,
@@ -411,6 +1201,16 @@
           352400
         ],
         [
+          "К450КО2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К450КО2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "К500КО",
           "Стандарт",
           368800
@@ -421,6 +1221,16 @@
           380200
         ],
         [
+          "К500КО2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К500КО2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "К500КО3",
           "Стандарт",
           400200
@@ -429,6 +1239,16 @@
           "К500КО3",
           "Стандарт Плюс",
           413100
+        ],
+        [
+          "К500КО4",
+          "Стандарт",
+          null
+        ],
+        [
+          "К500КО4",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 341500,
@@ -454,6 +1274,16 @@
           337700
         ],
         [
+          "Б350К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б350К2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "Б400К",
           "Стандарт",
           342200
@@ -462,6 +1292,16 @@
           "Б400К",
           "Стандарт Плюс",
           347400
+        ],
+        [
+          "Б400К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б400К2",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 332900,
@@ -487,6 +1327,16 @@
           387100
         ],
         [
+          "К450К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К450К2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "К500К",
           "Стандарт",
           408600
@@ -497,6 +1347,16 @@
           415100
         ],
         [
+          "К500К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К500К2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "К500К3",
           "Стандарт",
           441500
@@ -505,6 +1365,16 @@
           "К500К3",
           "Стандарт Плюс",
           448000
+        ],
+        [
+          "К500К4",
+          "Стандарт",
+          null
+        ],
+        [
+          "К500К4",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 381200,
@@ -530,6 +1400,16 @@
           424000
         ],
         [
+          "К400Б2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К400Б2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "К450Б",
           "Стандарт",
           435700
@@ -538,6 +1418,16 @@
           "К450Б",
           "Стандарт Плюс",
           441400
+        ],
+        [
+          "К450Б2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К450Б2",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 418600,
@@ -563,6 +1453,16 @@
           330600
         ],
         [
+          "Б450КО2",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б450КО2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "Б500КО",
           "Стандарт",
           346000
@@ -573,6 +1473,16 @@
           356500
         ],
         [
+          "Б500КО2",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б500КО2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "Б500КО3",
           "Стандарт",
           375800
@@ -581,6 +1491,16 @@
           "Б500КО3",
           "Стандарт Плюс",
           387900
+        ],
+        [
+          "Б500КО4",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б500КО4",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 320400,
@@ -606,6 +1526,16 @@
           425500
         ],
         [
+          "К550КО2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К550КО2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "К600КО",
           "Стандарт",
           424300
@@ -614,6 +1544,16 @@
           "К600КО",
           "Стандарт Плюс",
           438000
+        ],
+        [
+          "К600КО2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К600КО2",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 412200,
@@ -639,6 +1579,16 @@
           469800
         ],
         [
+          "К500Б2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К500Б2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "К550Б",
           "Стандарт",
           494200
@@ -649,6 +1599,16 @@
           499700
         ],
         [
+          "К550Б2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К550Б2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "К550Б3",
           "Стандарт",
           506000
@@ -657,6 +1617,16 @@
           "К550Б3",
           "Стандарт Плюс",
           512600
+        ],
+        [
+          "К550Б4",
+          "Стандарт",
+          null
+        ],
+        [
+          "К550Б4",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 463700,
@@ -682,6 +1652,16 @@
           364000
         ],
         [
+          "Б450К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б450К2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "Б500К",
           "Стандарт",
           384100
@@ -692,6 +1672,16 @@
           389800
         ],
         [
+          "Б500К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б500К2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "Б500К3",
           "Стандарт",
           415500
@@ -700,6 +1690,16 @@
           "Б500К3",
           "Стандарт Плюс",
           421400
+        ],
+        [
+          "Б500К4",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б500К4",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 358600,
@@ -725,6 +1725,16 @@
           460500
         ],
         [
+          "К550К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К550К2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "К600К",
           "Стандарт",
           465700
@@ -733,6 +1743,16 @@
           "К600К",
           "Стандарт Плюс",
           472700
+        ],
+        [
+          "К600К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К600К2",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 453700,
@@ -766,6 +1786,26 @@
           "Б600КО",
           "Стандарт Плюс",
           410700
+        ],
+        [
+          "Б550КО2",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б550КО2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
+          "Б600КО2",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б600КО2",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 386900,
@@ -791,6 +1831,16 @@
           432600
         ],
         [
+          "Б550К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б550К2",
+          "Стандарт Плюс",
+          null
+        ],
+        [
           "Б600К",
           "Стандарт",
           437500
@@ -799,6 +1849,16 @@
           "Б600К",
           "Стандарт Плюс",
           444000
+        ],
+        [
+          "Б600К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "Б600К2",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 426300,
@@ -822,9 +1882,590 @@
           "К600Б",
           "Стандарт Плюс",
           524800
+        ],
+        [
+          "К600Б2",
+          "Стандарт",
+          null
+        ],
+        [
+          "К600Б2",
+          "Стандарт Плюс",
+          null
         ]
       ],
       "price": 517800,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-215",
+      "group": "stationary",
+      "title": "Дом-баня «Кедровый» 47 м² с антресолью",
+      "source": "Янтарный 47 - Баня-дом",
+      "url": "https://lenkarkas.ru/catalog/seriya-yantarnyij/yantarnyij-47-banya-dom.html",
+      "photo": "https://lenkarkas.ru/img/yantarniy47banya/1_sm.jpg",
+      "description": "размеры 6 × 9 м, тёплая площадь 47 м²",
+      "tags": [
+        "guest",
+        "barn"
+      ],
+      "area": 47,
+      "plans": [
+        "https://lenkarkas.ru/img/yantarniy47banya/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/yantarniy47banya/p1-2_sm.jpg",
+        "https://lenkarkas.ru/img/yantarniy47banya/p1-3_sm.jpg",
+        "https://lenkarkas.ru/img/yantarniy47banya/p1-4_sm.jpg"
+      ],
+      "variants": [
+        [
+          "Ян47Б",
+          "Теплый контур",
+          null
+        ],
+        [
+          "Ян47Б",
+          "Под ключ",
+          null
+        ],
+        [
+          "Ян47Б",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-268",
+      "group": "stationary",
+      "title": "Каркасная баня «Плесо» 19 м² с крыльцом",
+      "source": "Баня Соната 400",
+      "url": "https://lenkarkas.ru/catalog/banya-sonata-400.html",
+      "photo": "https://lenkarkas.ru/img/sonata400/1_sm.jpg",
+      "description": "с крыльцом площадью 6 м², тёплая площадь 19 м2",
+      "tags": [],
+      "area": 19,
+      "plans": [
+        "https://lenkarkas.ru/img/sonata400/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/sonata400/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "А35",
+          "Теплый контур",
+          null
+        ],
+        [
+          "А35",
+          "Под ключ",
+          null
+        ],
+        [
+          "А35",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-266",
+      "group": "stationary",
+      "title": "Каркасная баня «Плесо» 19 м² с верандой",
+      "source": "Баня Соната 400+",
+      "url": "https://lenkarkas.ru/catalog/banya-sonata-400-plus.html",
+      "photo": "https://lenkarkas.ru/img/sonata400v/1_sm.jpg",
+      "description": "с верандой 11 м², тёплая площадь 19 м2",
+      "tags": [],
+      "area": 19,
+      "plans": [],
+      "variants": [
+        [
+          "С400В",
+          "Теплый контур",
+          null
+        ],
+        [
+          "С400В",
+          "Под ключ",
+          null
+        ],
+        [
+          "С400В",
+          "Под ключ Плюс",
+          null
+        ],
+        [
+          "С400В2",
+          "Теплый контур",
+          null
+        ],
+        [
+          "С400В2",
+          "Под ключ",
+          null
+        ],
+        [
+          "С400В2",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-267",
+      "group": "stationary",
+      "title": "Каркасная баня «Запрудье» 23 м² с крыльцом и террасой",
+      "source": "Баня Соната 500",
+      "url": "https://lenkarkas.ru/catalog/banya-sonata-500.html",
+      "photo": "https://lenkarkas.ru/img/sonata500/1_sm.jpg",
+      "description": "с крыльцом и террасой, тёплая площадь 23 м²",
+      "tags": [
+        "terrace"
+      ],
+      "area": 23,
+      "plans": [
+        "https://lenkarkas.ru/img/sonata500/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/sonata500/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "А45",
+          "Теплый контур",
+          null
+        ],
+        [
+          "А45",
+          "Под ключ",
+          null
+        ],
+        [
+          "А45",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-269",
+      "group": "stationary",
+      "title": "Каркасная баня «Запрудье» 23 м² с верандой и террасой",
+      "source": "Баня Соната 500+",
+      "url": "https://lenkarkas.ru/catalog/banya-sonata-500-plus.html",
+      "photo": "https://lenkarkas.ru/img/sonata500v/1_sm.jpg",
+      "description": "с верандой и террасой, тёплая площадь 23 м²",
+      "tags": [
+        "terrace"
+      ],
+      "area": 23,
+      "plans": [
+        "https://lenkarkas.ru/img/sonata500v/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/sonata500v/p1-2_sm.jpg",
+        "https://lenkarkas.ru/img/sonata500v/p2-1_sm.jpg",
+        "https://lenkarkas.ru/img/sonata500v/p2-2_sm.jpg",
+        "https://lenkarkas.ru/img/sonata500v/p3-1_sm.jpg",
+        "https://lenkarkas.ru/img/sonata500v/p3-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "С500",
+          "Теплый контур",
+          null
+        ],
+        [
+          "С500",
+          "Под ключ",
+          null
+        ],
+        [
+          "С500",
+          "Под ключ Плюс",
+          null
+        ],
+        [
+          "С5002",
+          "Теплый контур",
+          null
+        ],
+        [
+          "С5002",
+          "Под ключ",
+          null
+        ],
+        [
+          "С5002",
+          "Под ключ Плюс",
+          null
+        ],
+        [
+          "С5003",
+          "Теплый контур",
+          null
+        ],
+        [
+          "С5003",
+          "Под ключ",
+          null
+        ],
+        [
+          "С5003",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-270",
+      "group": "stationary",
+      "title": "Каркасная баня «Кивиниеми» 43 м² с террасой",
+      "source": "Баня Соната 650",
+      "url": "https://lenkarkas.ru/catalog/banya-sonata-650.html",
+      "photo": "https://lenkarkas.ru/img/sonata650/1_sm.jpg",
+      "description": "с крыльцом и террасой, тёплая площадь 43 м²",
+      "tags": [
+        "terrace"
+      ],
+      "area": 43,
+      "plans": [
+        "https://lenkarkas.ru/img/sonata650/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/sonata650/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "С650",
+          "Теплый контур",
+          null
+        ],
+        [
+          "С650",
+          "Под ключ",
+          null
+        ],
+        [
+          "С650",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-201",
+      "group": "stationary",
+      "title": "Баня-барнхаус «Остров» 27 м²",
+      "source": "Янтарный 27 - Баня",
+      "url": "https://lenkarkas.ru/catalog/seriya-yantarnyij/banya-yantarnaya-5x9.html",
+      "photo": "https://lenkarkas.ru/img/yantarniy27banya/1_sm.jpg",
+      "description": "размеры 5 × 9 м, тёплая площадь 27 м²",
+      "tags": [
+        "barn"
+      ],
+      "area": 27,
+      "plans": [
+        "https://lenkarkas.ru/img/yantarniy27banya/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/yantarniy27banya/p1-2_sm.jpg"
+      ],
+      "variants": [
+        [
+          "Ян27Б",
+          "Теплый контур",
+          null
+        ],
+        [
+          "Ян27Б",
+          "Под ключ",
+          null
+        ],
+        [
+          "Ян27Б",
+          "Под ключ Плюс",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-140",
+      "group": "barrel",
+      "title": "Баня-бочка «Ладья» 3,5 или 4 м с крыльцом",
+      "source": "Баня Викинг 3+ с крыльцом",
+      "url": "https://lenkarkas.ru/catalog/banya-viking-3-s-kryilczom.html",
+      "photo": "https://lenkarkas.ru/img/viking3k/1_sm.jpg",
+      "description": "длина 3,5 или 4 м, две секции",
+      "tags": [],
+      "area": null,
+      "plans": [
+        "https://lenkarkas.ru/img/viking3k/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking3k/p2-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking3k/p3-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking3k/p4-1_sm.jpg"
+      ],
+      "variants": [
+        [
+          "В350К",
+          "Стандарт",
+          null
+        ],
+        [
+          "В350К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "В400К",
+          "Стандарт",
+          null
+        ],
+        [
+          "В400К2",
+          "Стандарт",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-142",
+      "group": "barrel",
+      "title": "Баня-бочка «Ладья» 4,5 или 5 м с крыльцом",
+      "source": "Баня Викинг 4+ с крыльцом",
+      "url": "https://lenkarkas.ru/catalog/banya-viking-4-s-kryilczom.html",
+      "photo": "https://lenkarkas.ru/img/viking4k/1_sm.jpg",
+      "description": "длина 4,5 или 5 м, две и три секции",
+      "tags": [],
+      "area": null,
+      "plans": [
+        "https://lenkarkas.ru/img/viking4k/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking4k/p2-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking4k/p3-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking4k/p4-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking4k/p5-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking4k/p6-1_sm.jpg"
+      ],
+      "variants": [
+        [
+          "В450К",
+          "Стандарт",
+          null
+        ],
+        [
+          "В450К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "В500К",
+          "Стандарт",
+          null
+        ],
+        [
+          "В500К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "В500К3",
+          "Стандарт",
+          null
+        ],
+        [
+          "В500К4",
+          "Стандарт",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-145",
+      "group": "barrel",
+      "title": "Баня-бочка «Ладья» 4 или 4,5 м с боковым входом",
+      "source": "Баня Викинг 4+ с боковым входом",
+      "url": "https://lenkarkas.ru/catalog/banya-viking-4-s-bokovyim-vxodom.html",
+      "photo": "https://lenkarkas.ru/img/viking4b/1_sm.jpg",
+      "description": "длина 4 или 4,5 м, две секции",
+      "tags": [],
+      "area": null,
+      "plans": [
+        "https://lenkarkas.ru/img/viking4b/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking4b/p2-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking4b/p3-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking4b/p4-1_sm.jpg"
+      ],
+      "variants": [
+        [
+          "В400Б",
+          "Стандарт",
+          null
+        ],
+        [
+          "В400Б2",
+          "Стандарт",
+          null
+        ],
+        [
+          "В450Б",
+          "Стандарт",
+          null
+        ],
+        [
+          "В450Б2",
+          "Стандарт",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-146",
+      "group": "barrel",
+      "title": "Баня-бочка «Ладья» 5 или 5,5 м с боковым входом",
+      "source": "Баня Викинг 5+ с боковым входом",
+      "url": "https://lenkarkas.ru/catalog/banya-viking-5-s-bokovyim-vxodom.html",
+      "photo": "https://lenkarkas.ru/img/viking5b/1_sm.jpg",
+      "description": "длина 5 или 5,5 м, две и три секции",
+      "tags": [],
+      "area": null,
+      "plans": [
+        "https://lenkarkas.ru/img/viking5b/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking5b/p2-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking5b/p3-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking5b/p4-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking5b/p5-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking5b/p6-1_sm.jpg"
+      ],
+      "variants": [
+        [
+          "В500Б",
+          "Стандарт",
+          null
+        ],
+        [
+          "В500Б2",
+          "Стандарт",
+          null
+        ],
+        [
+          "В550Б",
+          "Стандарт",
+          null
+        ],
+        [
+          "В550Б2",
+          "Стандарт",
+          null
+        ],
+        [
+          "В550Б3",
+          "Стандарт",
+          null
+        ],
+        [
+          "В550Б4",
+          "Стандарт",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-144",
+      "group": "barrel",
+      "title": "Баня-бочка «Ладья» 5,5 или 6 м с крыльцом",
+      "source": "Баня Викинг 5+ с крыльцом",
+      "url": "https://lenkarkas.ru/catalog/banya-viking-5-s-kryilczom.html",
+      "photo": "https://lenkarkas.ru/img/viking5k/1_sm.jpg",
+      "description": "длина 5,5 или 6 м, три секции",
+      "tags": [],
+      "area": null,
+      "plans": [
+        "https://lenkarkas.ru/img/viking5k/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking5k/p2-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking5k/p3-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking5k/p4-1_sm.jpg"
+      ],
+      "variants": [
+        [
+          "В550К",
+          "Стандарт",
+          null
+        ],
+        [
+          "В550К2",
+          "Стандарт",
+          null
+        ],
+        [
+          "В600К",
+          "Стандарт",
+          null
+        ],
+        [
+          "В600К2",
+          "Стандарт",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-147",
+      "group": "barrel",
+      "title": "Баня-бочка «Ладья» 6 м с боковым входом",
+      "source": "Баня Викинг 6 с боковым входом",
+      "url": "https://lenkarkas.ru/catalog/banya-viking-6-s-bokovyim-vxodom.html",
+      "photo": "https://lenkarkas.ru/img/viking6b/1_sm.jpg",
+      "description": "длина 6 метров, три секции",
+      "tags": [],
+      "area": null,
+      "plans": [
+        "https://lenkarkas.ru/img/viking6b/p1-1_sm.jpg",
+        "https://lenkarkas.ru/img/viking6b/p2-1_sm.jpg"
+      ],
+      "variants": [
+        [
+          "В600Б",
+          "Стандарт",
+          null
+        ],
+        [
+          "В600Б2",
+          "Стандарт",
+          null
+        ]
+      ],
+      "price": null,
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "lk-271",
+      "group": "stationary",
+      "title": "Каркасная баня «Шхеры» с верандой и террасой",
+      "source": "Баня Соната 650+",
+      "url": "https://lenkarkas.ru/catalog/karkasnie-bani/",
+      "photo": "https://lenkarkas.ru/img/sonata500v/1_sm.jpg",
+      "description": "веранда и терраса",
+      "tags": [
+        "terrace"
+      ],
+      "listingOnly": true,
+      "variants": [],
+      "price": null,
       "checked": "2027-01-02"
     }
   ]
