@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/css" href="data:text/css;charset=utf-8;base64,Y2F0YWxvZyB7ZGlzcGxheTpibG9jazttYXJnaW46MjBweCBhdXRvO3BhZGRpbmc6MCAxNnB4O21heC13aWR0aDoxMTgwcHg7YmFja2dyb3VuZDojZmZmO2NvbG9yOiMxNzJmMjg7Zm9udDoxNHB4LzEuNiB1aS1tb25vc3BhY2UsTWVubG8sbW9ub3NwYWNlO292ZXJmbG93LXdyYXA6YW55d2hlcmU7LXdlYmtpdC10ZXh0LXNpemUtYWRqdXN0OjEwMCV9CiBvZmZlcix2YXJpYW50LG9mZmVyPiosdmFyaWFudD4qIHtkaXNwbGF5OmJsb2NrfQogb2ZmZXIge2JvcmRlci1sZWZ0OjJweCBzb2xpZCAjZDZlMmRjO3BhZGRpbmctbGVmdDoxNnB4O21hcmdpbjoxOHB4IDB9CiB2YXJpYW50IHtib3JkZXItbGVmdDoxcHggc29saWQgI2Q2ZTJkYztwYWRkaW5nLWxlZnQ6MTZweDttYXJnaW46NnB4IDB9CiBvZmZlcj4qLHZhcmlhbnQ+KiB7bWFyZ2luLWxlZnQ6MThweH0KIDo6YmVmb3JlLDo6YWZ0ZXIge2NvbG9yOiM3NTU0OGM7Zm9udC13ZWlnaHQ6NDAwfQogY2F0YWxvZzo6YmVmb3JlLG9mZmVyOjpiZWZvcmUsdmFyaWFudDo6YmVmb3JlLGNhdGFsb2c6OmFmdGVyLG9mZmVyOjphZnRlcix2YXJpYW50OjphZnRlciB7ZGlzcGxheTpibG9jaztjb2xvcjojMTc1YjQ5O2ZvbnQtd2VpZ2h0OjYwMH0KIGNhdGFsb2c6OmJlZm9yZSB7Y29udGVudDonPGNhdGFsb2cgc3VwcGxpZXI9IicgYXR0cihzdXBwbGllcikgJyIgY3VycmVuY3k9IicgYXR0cihjdXJyZW5jeSkgJyI+J30KIGNhdGFsb2c6OmFmdGVyIHtjb250ZW50Oic8L2NhdGFsb2c+J30KIG9mZmVyOjpiZWZvcmUge2NvbnRlbnQ6JzxvZmZlciBpZD0iJyBhdHRyKGlkKSAnIiBjYXRlZ29yeT0iJyBhdHRyKGNhdGVnb3J5KSAnIiBjaGVja2VkPSInIGF0dHIoY2hlY2tlZCkgJyI+J30KIG9mZmVyOjphZnRlciB7Y29udGVudDonPC9vZmZlcj4nfQogdmFyaWFudDo6YmVmb3JlIHtjb250ZW50Oic8dmFyaWFudCBjb2RlPSInIGF0dHIoY29kZSkgJyIgbmFtZT0iJyBhdHRyKG5hbWUpICciPid9CiB2YXJpYW50OjphZnRlciB7Y29udGVudDonPC92YXJpYW50Pid9CiBuYW1lLHByaWNlLHByaWNlRnJvbSB7Zm9udC13ZWlnaHQ6NzAwfQogdXJsLHNpdGVVcmwscGljdHVyZSxwbGFuIHtjb2xvcjojMTE1YTljfQogcHJpY2VPblJlcXVlc3Q6OmJlZm9yZSB7Y29udGVudDonPHByaWNlT25SZXF1ZXN0Lz4nO2NvbG9yOiM5NjUwMGN9CiBsaXN0aW5nT25seTo6YmVmb3JlIHtjb250ZW50Oic8bGlzdGluZ09ubHkvPid9CiBuYW1lOjpiZWZvcmV7Y29udGVudDoiPG5hbWU+In1uYW1lOjphZnRlcntjb250ZW50OiI8L25hbWU+In1zb3VyY2VOYW1lOjpiZWZvcmV7Y29udGVudDoiPHNvdXJjZU5hbWU+In1zb3VyY2VOYW1lOjphZnRlcntjb250ZW50OiI8L3NvdXJjZU5hbWU+In11cmw6OmJlZm9yZXtjb250ZW50OiI8dXJsPiJ9dXJsOjphZnRlcntjb250ZW50OiI8L3VybD4ifXNpdGVVcmw6OmJlZm9yZXtjb250ZW50OiI8c2l0ZVVybD4ifXNpdGVVcmw6OmFmdGVye2NvbnRlbnQ6Ijwvc2l0ZVVybD4ifXBpY3R1cmU6OmJlZm9yZXtjb250ZW50OiI8cGljdHVyZT4ifXBpY3R1cmU6OmFmdGVye2NvbnRlbnQ6IjwvcGljdHVyZT4ifWRlc2NyaXB0aW9uOjpiZWZvcmV7Y29udGVudDoiPGRlc2NyaXB0aW9uPiJ9ZGVzY3JpcHRpb246OmFmdGVye2NvbnRlbnQ6IjwvZGVzY3JpcHRpb24+In1hcmVhOjpiZWZvcmV7Y29udGVudDoiPGFyZWE+In1hcmVhOjphZnRlcntjb250ZW50OiI8L2FyZWE+In10YWc6OmJlZm9yZXtjb250ZW50OiI8dGFnPiJ9dGFnOjphZnRlcntjb250ZW50OiI8L3RhZz4ifXBsYW46OmJlZm9yZXtjb250ZW50OiI8cGxhbj4ifXBsYW46OmFmdGVye2NvbnRlbnQ6IjwvcGxhbj4ifXByaWNlRnJvbTo6YmVmb3Jle2NvbnRlbnQ6IjxwcmljZUZyb20+In1wcmljZUZyb206OmFmdGVye2NvbnRlbnQ6IjwvcHJpY2VGcm9tPiJ9c291cmNlUHJpY2U6OmJlZm9yZXtjb250ZW50OiI8c291cmNlUHJpY2U+In1zb3VyY2VQcmljZTo6YWZ0ZXJ7Y29udGVudDoiPC9zb3VyY2VQcmljZT4ifXByaWNlOjpiZWZvcmV7Y29udGVudDoiPHByaWNlPiJ9cHJpY2U6OmFmdGVye2NvbnRlbnQ6IjwvcHJpY2U+In0KIEBtZWRpYShtYXgtd2lkdGg6NjUwcHgpe2NhdGFsb2d7Zm9udC1zaXplOjEycHg7cGFkZGluZzowIDhweH1vZmZlcix2YXJpYW50e3BhZGRpbmctbGVmdDo2cHh9b2ZmZXI+Kix2YXJpYW50Pip7bWFyZ2luLWxlZnQ6NnB4fX0="?>
+<?xml-stylesheet type="text/css" href="data:text/css;charset=utf-8;base64,Y2F0YWxvZyB7ZGlzcGxheTpibG9jazttYXJnaW46MjBweCBhdXRvO3BhZGRpbmc6MCAxNnB4O21heC13aWR0aDoxMTgwcHg7YmFja2dyb3VuZDojZmZmO2NvbG9yOiMxNzJmMjg7Zm9udDoxNHB4LzEuNiB1aS1tb25vc3BhY2UsTWVubG8sbW9ub3NwYWNlO292ZXJmbG93LXdyYXA6YW55d2hlcmU7LXdlYmtpdC10ZXh0LXNpemUtYWRqdXN0OjEwMCV9CiBvZmZlcix2YXJpYW50LG9mZmVyPiosdmFyaWFudD4qIHtkaXNwbGF5OmJsb2NrfQogb2ZmZXIge2JvcmRlci1sZWZ0OjJweCBzb2xpZCAjZDZlMmRjO3BhZGRpbmctbGVmdDoxNnB4O21hcmdpbjoxOHB4IDB9CiB2YXJpYW50IHtib3JkZXItbGVmdDoxcHggc29saWQgI2Q2ZTJkYztwYWRkaW5nLWxlZnQ6MTZweDttYXJnaW46NnB4IDB9CiBvZmZlcj4qLHZhcmlhbnQ+KiB7bWFyZ2luLWxlZnQ6MThweH0KIDo6YmVmb3JlLDo6YWZ0ZXIge2NvbG9yOiM3NTU0OGM7Zm9udC13ZWlnaHQ6NDAwfQogY2F0YWxvZzo6YmVmb3JlLG9mZmVyOjpiZWZvcmUsdmFyaWFudDo6YmVmb3JlLGNhdGFsb2c6OmFmdGVyLG9mZmVyOjphZnRlcix2YXJpYW50OjphZnRlciB7ZGlzcGxheTpibG9jaztjb2xvcjojMTc1YjQ5O2ZvbnQtd2VpZ2h0OjYwMH0KIGNhdGFsb2c6OmJlZm9yZSB7Y29udGVudDonPGNhdGFsb2cgc3VwcGxpZXI9IicgYXR0cihzdXBwbGllcikgJyIgY3VycmVuY3k9IicgYXR0cihjdXJyZW5jeSkgJyI+J30KIGNhdGFsb2c6OmFmdGVyIHtjb250ZW50Oic8L2NhdGFsb2c+J30KIG9mZmVyOjpiZWZvcmUge2NvbnRlbnQ6JzxvZmZlciBpZD0iJyBhdHRyKGlkKSAnIiBjYXRlZ29yeT0iJyBhdHRyKGNhdGVnb3J5KSAnIiBjaGVja2VkPSInIGF0dHIoY2hlY2tlZCkgJyI+J30KIG9mZmVyOjphZnRlciB7Y29udGVudDonPC9vZmZlcj4nfQogdmFyaWFudDo6YmVmb3JlIHtjb250ZW50Oic8dmFyaWFudCBjb2RlPSInIGF0dHIoY29kZSkgJyIgbmFtZT0iJyBhdHRyKG5hbWUpICciPid9CiB2YXJpYW50OjphZnRlciB7Y29udGVudDonPC92YXJpYW50Pid9CiBuYW1lLHByaWNlLHByaWNlRnJvbSB7Zm9udC13ZWlnaHQ6NzAwfQogdXJsLHNpdGVVcmwscGljdHVyZSxwbGFuIHtjb2xvcjojMTE1YTljfQogcHJpY2VPblJlcXVlc3Q6OmJlZm9yZSB7Y29udGVudDonPHByaWNlT25SZXF1ZXN0Lz4nO2NvbG9yOiM5NjUwMGN9CiBsaXN0aW5nT25seTo6YmVmb3JlIHtjb250ZW50Oic8bGlzdGluZ09ubHkvPid9CiBuYW1lOjpiZWZvcmV7Y29udGVudDoiPG5hbWU+In1uYW1lOjphZnRlcntjb250ZW50OiI8L25hbWU+In1zb3VyY2VOYW1lOjpiZWZvcmV7Y29udGVudDoiPHNvdXJjZU5hbWU+In1zb3VyY2VOYW1lOjphZnRlcntjb250ZW50OiI8L3NvdXJjZU5hbWU+In11cmw6OmJlZm9yZXtjb250ZW50OiI8dXJsPiJ9dXJsOjphZnRlcntjb250ZW50OiI8L3VybD4ifXNpdGVVcmw6OmJlZm9yZXtjb250ZW50OiI8c2l0ZVVybD4ifXNpdGVVcmw6OmFmdGVye2NvbnRlbnQ6Ijwvc2l0ZVVybD4ifXBpY3R1cmU6OmJlZm9yZXtjb250ZW50OiI8cGljdHVyZT4ifXBpY3R1cmU6OmFmdGVye2NvbnRlbnQ6IjwvcGljdHVyZT4ifWRlc2NyaXB0aW9uOjpiZWZvcmV7Y29udGVudDoiPGRlc2NyaXB0aW9uPiJ9ZGVzY3JpcHRpb246OmFmdGVye2NvbnRlbnQ6IjwvZGVzY3JpcHRpb24+In1hcmVhOjpiZWZvcmV7Y29udGVudDoiPGFyZWE+In1hcmVhOjphZnRlcntjb250ZW50OiI8L2FyZWE+In10YWc6OmJlZm9yZXtjb250ZW50OiI8dGFnPiJ9dGFnOjphZnRlcntjb250ZW50OiI8L3RhZz4ifXBsYW46OmJlZm9yZXtjb250ZW50OiI8cGxhbj4ifXBsYW46OmFmdGVye2NvbnRlbnQ6IjwvcGxhbj4ifXByaWNlRnJvbTo6YmVmb3Jle2NvbnRlbnQ6IjxwcmljZUZyb20+In1wcmljZUZyb206OmFmdGVye2NvbnRlbnQ6IjwvcHJpY2VGcm9tPiJ9c291cmNlUHJpY2U6OmJlZm9yZXtjb250ZW50OiI8c291cmNlUHJpY2U+In1zb3VyY2VQcmljZTo6YWZ0ZXJ7Y29udGVudDoiPC9zb3VyY2VQcmljZT4ifXByaWNlOjpiZWZvcmV7Y29udGVudDoiPHByaWNlPiJ9cHJpY2U6OmFmdGVye2NvbnRlbnQ6IjwvcHJpY2U+In1pbmNsdWRlZDo6YmVmb3Jle2NvbnRlbnQ6IjxpbmNsdWRlZD4ifWluY2x1ZGVkOjphZnRlcntjb250ZW50OiI8L2luY2x1ZGVkPiJ9ZXhjbHVkZWQ6OmJlZm9yZXtjb250ZW50OiI8ZXhjbHVkZWQ+In1leGNsdWRlZDo6YWZ0ZXJ7Y29udGVudDoiPC9leGNsdWRlZD4ifXBhY2thZ2VOb3RlOjpiZWZvcmV7Y29udGVudDoiPHBhY2thZ2VOb3RlPiJ9cGFja2FnZU5vdGU6OmFmdGVye2NvbnRlbnQ6IjwvcGFja2FnZU5vdGU+In0KIEBtZWRpYShtYXgtd2lkdGg6NjUwcHgpe2NhdGFsb2d7Zm9udC1zaXplOjEycHg7cGFkZGluZzowIDhweH1vZmZlcix2YXJpYW50e3BhZGRpbmctbGVmdDo2cHh9b2ZmZXI+Kix2YXJpYW50Pip7bWFyZ2luLWxlZnQ6NnB4fX0="?>
 <catalog supplier="lenkarkas" currency="RUB">
   <offer id="lk-273" category="house" checked="2027-01-02">
     <name>Каркасный дом «Линдулово» 54 м²</name>
@@ -16,12 +16,28 @@
     <priceOnRequest/>
     <variant code="Я54" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="Я54" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="Я54" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
     </variant>
   </offer>
   <offer id="lk-274" category="house" checked="2027-01-02">
@@ -38,12 +54,28 @@
     <priceOnRequest/>
     <variant code="Я77" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="Я77" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="Я77" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
     </variant>
   </offer>
   <offer id="lk-275" category="house" checked="2027-01-02">
@@ -60,12 +92,28 @@
     <priceOnRequest/>
     <variant code="Я92" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="Я92" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="Я92" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
     </variant>
   </offer>
   <offer id="lk-282" category="house" checked="2027-01-02">
@@ -83,12 +131,28 @@
     <priceOnRequest/>
     <variant code="Ч57" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="Ч57" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="Ч57" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
     </variant>
   </offer>
   <offer id="lk-283" category="house" checked="2027-01-02">
@@ -105,12 +169,28 @@
     <priceOnRequest/>
     <variant code="Ч78" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="Ч78" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="Ч78" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
     </variant>
   </offer>
   <offer id="lk-284" category="house" checked="2027-01-02">
@@ -127,12 +207,28 @@
     <priceOnRequest/>
     <variant code="Ч102" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="Ч102" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="Ч102" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
     </variant>
   </offer>
   <offer id="lk-214" category="house" checked="2027-01-02">
@@ -152,21 +248,53 @@
     <priceOnRequest/>
     <variant code="Ян74-Т" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="Ян74-Т" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="Ян74-Т" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 250 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
     </variant>
     <variant code="Ян84-Т" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="Ян84-Т" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="Ян84-Т" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 250 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
     </variant>
   </offer>
   <offer id="lk-222" category="house" checked="2027-01-02">
@@ -183,12 +311,28 @@
     <priceOnRequest/>
     <variant code="А83" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="А83" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="А83" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
     </variant>
   </offer>
   <offer id="lk-254" category="house" checked="2027-01-02">
@@ -206,12 +350,28 @@
     <priceOnRequest/>
     <variant code="М65" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="М65" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="М65" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
     </variant>
   </offer>
   <offer id="lk-260" category="guest" checked="2027-01-02">
@@ -228,12 +388,26 @@
     <priceOnRequest/>
     <variant code="А35" name="Теплый контур">
       <priceOnRequest/>
+      <included>Винтовые сваи и деревянный каркас</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="А35" name="Под ключ">
       <priceOnRequest/>
+      <included>Винтовые сваи</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="А35" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Утеплённая плита с водяным тёплым полом</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
     </variant>
   </offer>
   <offer id="lk-263" category="guest" checked="2027-01-02">
@@ -253,12 +427,26 @@
     <priceOnRequest/>
     <variant code="АF43-54" name="Теплый контур">
       <priceOnRequest/>
+      <included>Винтовые сваи и деревянный каркас</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="АF43-54" name="Под ключ">
       <priceOnRequest/>
+      <included>Винтовые сваи</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="АF43-54" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Утеплённая плита с водяным тёплым полом</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
     </variant>
   </offer>
   <offer id="lk-87" category="guest" checked="2027-01-02">
@@ -276,12 +464,28 @@
     <priceOnRequest/>
     <variant code="ЯК33-69" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="ЯК33-69" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="ЯК33-69" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 250 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
     </variant>
   </offer>
   <offer id="lk-261" category="guest" checked="2027-01-02">
@@ -298,12 +502,26 @@
     <priceOnRequest/>
     <variant code="А35" name="Теплый контур">
       <priceOnRequest/>
+      <included>Винтовые сваи и деревянный каркас</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="А35" name="Под ключ">
       <priceOnRequest/>
+      <included>Винтовые сваи</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="А35" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Утеплённая плита с водяным тёплым полом</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
     </variant>
   </offer>
   <offer id="lk-259" category="guest" checked="2027-01-02">
@@ -320,12 +538,26 @@
     <priceOnRequest/>
     <variant code="А35" name="Теплый контур">
       <priceOnRequest/>
+      <included>Винтовые сваи и деревянный каркас</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="А35" name="Под ключ">
       <priceOnRequest/>
+      <included>Винтовые сваи</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="А35" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Утеплённая плита с водяным тёплым полом</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
     </variant>
   </offer>
   <offer id="lk-262" category="guest" checked="2027-01-02">
@@ -342,12 +574,28 @@
     <priceOnRequest/>
     <variant code="А35" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, межкомнатные двери и электрика</excluded>
     </variant>
     <variant code="А35" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="А35" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 250 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Сантехника по планировке</included>
     </variant>
   </offer>
   <offer id="lk-215" category="stationary" checked="2027-01-02">
@@ -367,12 +615,28 @@
     <priceOnRequest/>
     <variant code="Ян47Б" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, электрика, печь и полки</excluded>
     </variant>
     <variant code="Ян47Б" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="Ян47Б" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 250 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-268" category="stationary" checked="2027-01-02">
@@ -388,12 +652,28 @@
     <priceOnRequest/>
     <variant code="А35" name="Теплый контур">
       <priceOnRequest/>
+      <included>Винтовые сваи и деревянный каркас</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, электрика, печь и полки</excluded>
     </variant>
     <variant code="А35" name="Под ключ">
       <priceOnRequest/>
+      <included>Винтовые сваи</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="А35" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Утеплённая плита с водяным тёплым полом</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-266" category="stationary" checked="2027-01-02">
@@ -407,21 +687,53 @@
     <priceOnRequest/>
     <variant code="С400В" name="Теплый контур">
       <priceOnRequest/>
+      <included>Винтовые сваи и деревянный каркас</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, электрика, печь и полки</excluded>
     </variant>
     <variant code="С400В" name="Под ключ">
       <priceOnRequest/>
+      <included>Винтовые сваи</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="С400В" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Утеплённая плита с водяным тёплым полом</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
     </variant>
     <variant code="С400В2" name="Теплый контур">
       <priceOnRequest/>
+      <included>Винтовые сваи и деревянный каркас</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, электрика, печь и полки</excluded>
     </variant>
     <variant code="С400В2" name="Под ключ">
       <priceOnRequest/>
+      <included>Винтовые сваи</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="С400В2" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Утеплённая плита с водяным тёплым полом</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-267" category="stationary" checked="2027-01-02">
@@ -438,12 +750,28 @@
     <priceOnRequest/>
     <variant code="А45" name="Теплый контур">
       <priceOnRequest/>
+      <included>Винтовые сваи и деревянный каркас</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, электрика, печь и полки</excluded>
     </variant>
     <variant code="А45" name="Под ключ">
       <priceOnRequest/>
+      <included>Винтовые сваи</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="А45" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Утеплённая плита с водяным тёплым полом</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-269" category="stationary" checked="2027-01-02">
@@ -464,30 +792,78 @@
     <priceOnRequest/>
     <variant code="С500" name="Теплый контур">
       <priceOnRequest/>
+      <included>Винтовые сваи и деревянный каркас</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, электрика, печь и полки</excluded>
     </variant>
     <variant code="С500" name="Под ключ">
       <priceOnRequest/>
+      <included>Винтовые сваи</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="С500" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Утеплённая плита с водяным тёплым полом</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
     </variant>
     <variant code="С5002" name="Теплый контур">
       <priceOnRequest/>
+      <included>Винтовые сваи и деревянный каркас</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, электрика, печь и полки</excluded>
     </variant>
     <variant code="С5002" name="Под ключ">
       <priceOnRequest/>
+      <included>Винтовые сваи</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="С5002" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Утеплённая плита с водяным тёплым полом</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
     </variant>
     <variant code="С5003" name="Теплый контур">
       <priceOnRequest/>
+      <included>Винтовые сваи и деревянный каркас</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, электрика, печь и полки</excluded>
     </variant>
     <variant code="С5003" name="Под ключ">
       <priceOnRequest/>
+      <included>Винтовые сваи</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="С5003" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Утеплённая плита с водяным тёплым полом</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-270" category="stationary" checked="2027-01-02">
@@ -504,12 +880,28 @@
     <priceOnRequest/>
     <variant code="С650" name="Теплый контур">
       <priceOnRequest/>
+      <included>Винтовые сваи и деревянный каркас</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, электрика, печь и полки</excluded>
     </variant>
     <variant code="С650" name="Под ключ">
       <priceOnRequest/>
+      <included>Винтовые сваи</included>
+      <included>Утепление стен 150 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="С650" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Утеплённая плита с водяным тёплым полом</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-201" category="stationary" checked="2027-01-02">
@@ -526,12 +918,28 @@
     <priceOnRequest/>
     <variant code="Ян27Б" name="Теплый контур">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи и деревянный каркас</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Кровля, фасад, окна и входная дверь</included>
+      <included>Черновой пол и закладные под коммуникации</included>
+      <excluded>Чистовая отделка, электрика, печь и полки</excluded>
     </variant>
     <variant code="Ян27Б" name="Под ключ">
       <priceOnRequest/>
+      <included>Забивные железобетонные сваи</included>
+      <included>Утепление стен 200 мм, кровли и перекрытий 200 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="Ян27Б" name="Под ключ Плюс">
       <priceOnRequest/>
+      <included>Плита 250 мм с водяным тёплым полом</included>
+      <included>Утепление стен 250 мм, кровли и перекрытий 250 мм</included>
+      <included>Отделка стен и потолков, чистовые полы и двери</included>
+      <included>Электрика, водопровод, канализация и водонагреватель на 100 л</included>
+      <included>Парная с осиновыми полками и дровяной печью «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-271" category="stationary" checked="2027-01-02">
@@ -544,6 +952,7 @@
     <tag>terrace</tag>
     <listingOnly/>
     <priceOnRequest/>
+    <packageNote>В проекте есть веранда и терраса. Состав комплектации уточняется при расчёте.</packageNote>
   </offer>
   <offer id="lk-barnoptima" category="mobile" checked="2027-01-02">
     <name>Мобильная каркасная баня «Ладога» 6 м</name>
@@ -556,24 +965,56 @@
     <variant code="Б660" name="Стандарт">
       <sourcePrice>1462000</sourcePrice>
       <price>1462000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="Б660" name="Премиум">
       <sourcePrice>1923000</sourcePrice>
       <price>1923000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="Б660" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="Б760" name="Стандарт">
       <sourcePrice>1682000</sourcePrice>
       <price>1682000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="Б760" name="Премиум">
       <sourcePrice>2213000</sourcePrice>
       <price>2213000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="Б760" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-barnsmart" category="mobile" checked="2027-01-02">
@@ -587,13 +1028,29 @@
     <variant code="Б450" name="Стандарт">
       <sourcePrice>953000</sourcePrice>
       <price>953000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="Б450" name="Премиум">
       <sourcePrice>1253000</sourcePrice>
       <price>1253000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="Б450" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-korundsmart" category="mobile" checked="2027-01-02">
@@ -607,13 +1064,29 @@
     <variant code="К450" name="Базовая">
       <sourcePrice>984000</sourcePrice>
       <price>984000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="К450" name="Премиум">
       <sourcePrice>1290000</sourcePrice>
       <price>1290000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="К450" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-korundoptima" category="mobile" checked="2027-01-02">
@@ -627,24 +1100,56 @@
     <variant code="К630" name="Базовая">
       <sourcePrice>1407000</sourcePrice>
       <price>1407000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="К630" name="Премиум">
       <sourcePrice>1850000</sourcePrice>
       <price>1850000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="К630" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="К730" name="Базовая">
       <sourcePrice>1627000</sourcePrice>
       <price>1627000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="К730" name="Премиум">
       <sourcePrice>2140000</sourcePrice>
       <price>2140000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="К730" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-barnbasis" category="mobile" checked="2027-01-02">
@@ -658,13 +1163,29 @@
     <variant code="ББ800" name="Стандарт">
       <sourcePrice>2328000</sourcePrice>
       <price>2328000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="ББ800" name="Премиум">
       <sourcePrice>3062000</sourcePrice>
       <price>3062000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="ББ800" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-korundclassik" category="mobile" checked="2027-01-02">
@@ -678,24 +1199,56 @@
     <variant code="К450" name="Базовая">
       <sourcePrice>969000</sourcePrice>
       <price>969000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="К450" name="Премиум">
       <sourcePrice>1275000</sourcePrice>
       <price>1275000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="К450" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="К550" name="Базовая">
       <sourcePrice>1181000</sourcePrice>
       <price>1181000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="К550" name="Премиум">
       <sourcePrice>1553000</sourcePrice>
       <price>1553000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="К550" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-korundclassikplus" category="mobile" checked="2027-01-02">
@@ -709,24 +1262,56 @@
     <variant code="К620" name="Базовая">
       <sourcePrice>1329000</sourcePrice>
       <price>1329000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="К620" name="Премиум">
       <sourcePrice>1748000</sourcePrice>
       <price>1748000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="К620" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="К700" name="Базовая">
       <sourcePrice>1499000</sourcePrice>
       <price>1499000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="К700" name="Премиум">
       <sourcePrice>1971000</sourcePrice>
       <price>1971000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="К700" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-korundmodul" category="mobile" checked="2027-01-02">
@@ -740,24 +1325,56 @@
     <variant code="КБ01" name="Базовая">
       <sourcePrice>3397000</sourcePrice>
       <price>3397000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="КБ01" name="Премиум">
       <sourcePrice>4468000</sourcePrice>
       <price>4468000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="КБ01" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="КБ02" name="Базовая">
       <sourcePrice>4230000</sourcePrice>
       <price>4230000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="КБ02" name="Премиум">
       <sourcePrice>5563000</sourcePrice>
       <price>5563000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="КБ02" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-korundbasis" category="mobile" checked="2027-01-02">
@@ -771,35 +1388,83 @@
     <variant code="КБ01" name="Базовая">
       <sourcePrice>1857000</sourcePrice>
       <price>1857000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="КБ01" name="Премиум">
       <sourcePrice>2442000</sourcePrice>
       <price>2442000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="КБ01" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="КБ02" name="Базовая">
       <sourcePrice>1872000</sourcePrice>
       <price>1872000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="КБ02" name="Премиум">
       <sourcePrice>2457000</sourcePrice>
       <price>2457000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="КБ02" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="КБ03" name="Базовая">
       <sourcePrice>2206000</sourcePrice>
       <price>2206000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из ПВХ</included>
+      <included>Пол из хвойной доски и розетки для конвекторов</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
+      <excluded>Электрические конвекторы</excluded>
     </variant>
     <variant code="КБ03" name="Премиум">
       <sourcePrice>2902000</sourcePrice>
       <price>2902000</price>
+      <included>Каркас с утеплением 100 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
     <variant code="КБ03" name="Премиум +">
       <priceOnRequest/>
+      <included>Каркас с утеплением 150 мм</included>
+      <included>Окна и входная дверь из тёплого алюминия</included>
+      <included>Керамогранит и электрический тёплый пол</included>
+      <included>Скрытая проводка и стеклянные межкомнатные двери</included>
+      <included>Осиновые полки и дровяная печь «Везувий Легенда»</included>
     </variant>
   </offer>
   <offer id="lk-bochka2ko" category="barrel" checked="2027-01-02">
@@ -813,18 +1478,38 @@
     <variant code="Б250КО" name="Стандарт">
       <sourcePrice>229500</sourcePrice>
       <price>229500</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б250КО" name="Стандарт Плюс">
       <sourcePrice>235800</sourcePrice>
       <price>235800</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б300КО" name="Стандарт">
       <sourcePrice>254200</sourcePrice>
       <price>254200</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б300КО" name="Стандарт Плюс">
       <sourcePrice>260700</sourcePrice>
       <price>260700</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-bochka2k" category="barrel" checked="2027-01-02">
@@ -838,18 +1523,38 @@
     <variant code="Б250К" name="Стандарт">
       <sourcePrice>265600</sourcePrice>
       <price>265600</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б250К" name="Стандарт Плюс">
       <sourcePrice>269200</sourcePrice>
       <price>269200</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б300К" name="Стандарт">
       <sourcePrice>290700</sourcePrice>
       <price>290700</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б300К" name="Стандарт Плюс">
       <sourcePrice>294200</sourcePrice>
       <price>294200</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-bochka3ko" category="barrel" checked="2027-01-02">
@@ -863,30 +1568,70 @@
     <variant code="Б350КО" name="Стандарт">
       <sourcePrice>294800</sourcePrice>
       <price>294800</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б350КО" name="Стандарт Плюс">
       <sourcePrice>304200</sourcePrice>
       <price>304200</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б350КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б350КО2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б400КО" name="Стандарт">
       <sourcePrice>304900</sourcePrice>
       <price>304900</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б400КО" name="Стандарт Плюс">
       <sourcePrice>314600</sourcePrice>
       <price>314600</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б400КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б400КО2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-quadro3k" category="barrel" checked="2027-01-02">
@@ -900,30 +1645,70 @@
     <variant code="К350К" name="Стандарт">
       <sourcePrice>352900</sourcePrice>
       <price>352900</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К350К" name="Стандарт Плюс">
       <sourcePrice>358100</sourcePrice>
       <price>358100</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К350К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К350К2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К400К" name="Стандарт">
       <sourcePrice>363600</sourcePrice>
       <price>363600</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К400К" name="Стандарт Плюс">
       <sourcePrice>369100</sourcePrice>
       <price>369100</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К400К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К400К2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-quadro3ko" category="barrel" checked="2027-01-02">
@@ -937,30 +1722,70 @@
     <variant code="К350КО" name="Стандарт">
       <sourcePrice>313100</sourcePrice>
       <price>313100</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К350КО" name="Стандарт Плюс">
       <sourcePrice>323200</sourcePrice>
       <price>323200</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К350КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К350КО2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К400КО" name="Стандарт">
       <sourcePrice>324500</sourcePrice>
       <price>324500</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К400КО" name="Стандарт Плюс">
       <sourcePrice>334800</sourcePrice>
       <price>334800</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К400КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К400КО2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-quadrooval2ko" category="barrel" checked="2027-01-02">
@@ -974,15 +1799,35 @@
     <variant code="C250КО" name="Стандарт">
       <sourcePrice>383400</sourcePrice>
       <price>383400</price>
+      <included>Корпус из хвойной доски, ширина и высота 400 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Г-образные полки и два окна 60 × 60 см</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="C250КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 400 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Г-образные полки и два окна 60 × 60 см</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="C300КО" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 400 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Г-образные полки и два окна 60 × 60 см</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="C300КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 400 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Г-образные полки и два окна 60 × 60 см</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-quadro4ko" category="barrel" checked="2027-01-02">
@@ -996,44 +1841,104 @@
     <variant code="К450КО" name="Стандарт">
       <sourcePrice>341500</sourcePrice>
       <price>341500</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К450КО" name="Стандарт Плюс">
       <sourcePrice>352400</sourcePrice>
       <price>352400</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К450КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К450КО2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500КО" name="Стандарт">
       <sourcePrice>368800</sourcePrice>
       <price>368800</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500КО" name="Стандарт Плюс">
       <sourcePrice>380200</sourcePrice>
       <price>380200</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500КО2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500КО3" name="Стандарт">
       <sourcePrice>400200</sourcePrice>
       <price>400200</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500КО3" name="Стандарт Плюс">
       <sourcePrice>413100</sourcePrice>
       <price>413100</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500КО4" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500КО4" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-bochka3k" category="barrel" checked="2027-01-02">
@@ -1047,30 +1952,70 @@
     <variant code="Б350К" name="Стандарт">
       <sourcePrice>332900</sourcePrice>
       <price>332900</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б350К" name="Стандарт Плюс">
       <sourcePrice>337700</sourcePrice>
       <price>337700</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б350К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б350К2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б400К" name="Стандарт">
       <sourcePrice>342200</sourcePrice>
       <price>342200</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б400К" name="Стандарт Плюс">
       <sourcePrice>347400</sourcePrice>
       <price>347400</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б400К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б400К2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-quadro4k" category="barrel" checked="2027-01-02">
@@ -1084,44 +2029,104 @@
     <variant code="К450К" name="Стандарт">
       <sourcePrice>381200</sourcePrice>
       <price>381200</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К450К" name="Стандарт Плюс">
       <sourcePrice>387100</sourcePrice>
       <price>387100</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К450К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К450К2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500К" name="Стандарт">
       <sourcePrice>408600</sourcePrice>
       <price>408600</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500К" name="Стандарт Плюс">
       <sourcePrice>415100</sourcePrice>
       <price>415100</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500К2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500К3" name="Стандарт">
       <sourcePrice>441500</sourcePrice>
       <price>441500</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500К3" name="Стандарт Плюс">
       <sourcePrice>448000</sourcePrice>
       <price>448000</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500К4" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500К4" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-quadro4b" category="barrel" checked="2027-01-02">
@@ -1135,30 +2140,70 @@
     <variant code="К400Б" name="Стандарт">
       <sourcePrice>418600</sourcePrice>
       <price>418600</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К400Б" name="Стандарт Плюс">
       <sourcePrice>424000</sourcePrice>
       <price>424000</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К400Б2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К400Б2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К450Б" name="Стандарт">
       <sourcePrice>435700</sourcePrice>
       <price>435700</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К450Б" name="Стандарт Плюс">
       <sourcePrice>441400</sourcePrice>
       <price>441400</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К450Б2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К450Б2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-bochka4ko" category="barrel" checked="2027-01-02">
@@ -1172,44 +2217,104 @@
     <variant code="Б450КО" name="Стандарт">
       <sourcePrice>320400</sourcePrice>
       <price>320400</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б450КО" name="Стандарт Плюс">
       <sourcePrice>330600</sourcePrice>
       <price>330600</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б450КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б450КО2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500КО" name="Стандарт">
       <sourcePrice>346000</sourcePrice>
       <price>346000</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500КО" name="Стандарт Плюс">
       <sourcePrice>356500</sourcePrice>
       <price>356500</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500КО2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500КО3" name="Стандарт">
       <sourcePrice>375800</sourcePrice>
       <price>375800</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500КО3" name="Стандарт Плюс">
       <sourcePrice>387900</sourcePrice>
       <price>387900</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500КО4" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500КО4" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-quadro5ko" category="barrel" checked="2027-01-02">
@@ -1223,30 +2328,70 @@
     <variant code="К550КО" name="Стандарт">
       <sourcePrice>412200</sourcePrice>
       <price>412200</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550КО" name="Стандарт Плюс">
       <sourcePrice>425500</sourcePrice>
       <price>425500</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550КО2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К600КО" name="Стандарт">
       <sourcePrice>424300</sourcePrice>
       <price>424300</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К600КО" name="Стандарт Плюс">
       <sourcePrice>438000</sourcePrice>
       <price>438000</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К600КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К600КО2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-quadro5b" category="barrel" checked="2027-01-02">
@@ -1260,44 +2405,104 @@
     <variant code="К500Б" name="Стандарт">
       <sourcePrice>463700</sourcePrice>
       <price>463700</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500Б" name="Стандарт Плюс">
       <sourcePrice>469800</sourcePrice>
       <price>469800</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500Б2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К500Б2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550Б" name="Стандарт">
       <sourcePrice>494200</sourcePrice>
       <price>494200</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550Б" name="Стандарт Плюс">
       <sourcePrice>499700</sourcePrice>
       <price>499700</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550Б2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550Б2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550Б3" name="Стандарт">
       <sourcePrice>506000</sourcePrice>
       <price>506000</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550Б3" name="Стандарт Плюс">
       <sourcePrice>512600</sourcePrice>
       <price>512600</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550Б4" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550Б4" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-bochka4k" category="barrel" checked="2027-01-02">
@@ -1311,44 +2516,104 @@
     <variant code="Б450К" name="Стандарт">
       <sourcePrice>358600</sourcePrice>
       <price>358600</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б450К" name="Стандарт Плюс">
       <sourcePrice>364000</sourcePrice>
       <price>364000</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б450К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б450К2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500К" name="Стандарт">
       <sourcePrice>384100</sourcePrice>
       <price>384100</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500К" name="Стандарт Плюс">
       <sourcePrice>389800</sourcePrice>
       <price>389800</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500К2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500К3" name="Стандарт">
       <sourcePrice>415500</sourcePrice>
       <price>415500</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500К3" name="Стандарт Плюс">
       <sourcePrice>421400</sourcePrice>
       <price>421400</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500К4" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б500К4" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-quadro5k" category="barrel" checked="2027-01-02">
@@ -1362,30 +2627,70 @@
     <variant code="К550К" name="Стандарт">
       <sourcePrice>453700</sourcePrice>
       <price>453700</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550К" name="Стандарт Плюс">
       <sourcePrice>460500</sourcePrice>
       <price>460500</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К550К2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К600К" name="Стандарт">
       <sourcePrice>465700</sourcePrice>
       <price>465700</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К600К" name="Стандарт Плюс">
       <sourcePrice>472700</sourcePrice>
       <price>472700</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К600К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К600К2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-bochka5ko" category="barrel" checked="2027-01-02">
@@ -1399,30 +2704,70 @@
     <variant code="Б550КО" name="Стандарт">
       <sourcePrice>386900</sourcePrice>
       <price>386900</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б550КО" name="Стандарт Плюс">
       <sourcePrice>399100</sourcePrice>
       <price>399100</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б550КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б550КО2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б600КО" name="Стандарт">
       <sourcePrice>397900</sourcePrice>
       <price>397900</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б600КО" name="Стандарт Плюс">
       <sourcePrice>410700</sourcePrice>
       <price>410700</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б600КО2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б600КО2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-bochka5k" category="barrel" checked="2027-01-02">
@@ -1436,30 +2781,70 @@
     <variant code="Б550К" name="Стандарт">
       <sourcePrice>426300</sourcePrice>
       <price>426300</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б550К" name="Стандарт Плюс">
       <sourcePrice>432600</sourcePrice>
       <price>432600</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б550К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б550К2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б600К" name="Стандарт">
       <sourcePrice>437500</sourcePrice>
       <price>437500</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б600К" name="Стандарт Плюс">
       <sourcePrice>444000</sourcePrice>
       <price>444000</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б600К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="Б600К2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-quadro6b" category="barrel" checked="2027-01-02">
@@ -1473,16 +2858,36 @@
     <variant code="К600Б" name="Стандарт">
       <sourcePrice>517800</sourcePrice>
       <price>517800</price>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К600Б" name="Стандарт Плюс">
       <sourcePrice>524800</sourcePrice>
       <price>524800</price>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К600Б2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 210 × 210 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="К600Б2" name="Стандарт Плюс">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 230 × 230 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-140" category="barrel" checked="2027-01-02">
@@ -1499,15 +2904,35 @@
     <priceOnRequest/>
     <variant code="В350К" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В350К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В400К" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В400К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-142" category="barrel" checked="2027-01-02">
@@ -1526,21 +2951,51 @@
     <priceOnRequest/>
     <variant code="В450К" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В450К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В500К" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В500К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В500К3" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В500К4" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-145" category="barrel" checked="2027-01-02">
@@ -1557,15 +3012,35 @@
     <priceOnRequest/>
     <variant code="В400Б" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В400Б2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В450Б" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В450Б2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-146" category="barrel" checked="2027-01-02">
@@ -1584,21 +3059,51 @@
     <priceOnRequest/>
     <variant code="В500Б" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В500Б2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В550Б" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В550Б2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В550Б3" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В550Б4" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-144" category="barrel" checked="2027-01-02">
@@ -1615,15 +3120,35 @@
     <priceOnRequest/>
     <variant code="В550К" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В550К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В600К" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В600К2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
   <offer id="lk-147" category="barrel" checked="2027-01-02">
@@ -1638,9 +3163,19 @@
     <priceOnRequest/>
     <variant code="В600Б" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
     <variant code="В600Б2" name="Стандарт">
       <priceOnRequest/>
+      <included>Корпус из хвойной доски, ширина и высота 240 × 260 см</included>
+      <included>Гибкая черепица и окраска в два слоя</included>
+      <included>Дровяная печь «Везувий», 40 кг камней и бак на 55 л</included>
+      <included>Два полка и окно в парной</included>
+      <included>Электропроводка и влагозащищённые светильники</included>
     </variant>
   </offer>
 </catalog>
