@@ -1,59 +1,1646 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="data:text/css;charset=utf-8;base64,Y2F0YWxvZyB7ZGlzcGxheTpibG9jazttYXJnaW46MjBweCBhdXRvO3BhZGRpbmc6MCAxNnB4O21heC13aWR0aDoxMTgwcHg7YmFja2dyb3VuZDojZmZmO2NvbG9yOiMxNzJmMjg7Zm9udDoxNHB4LzEuNiB1aS1tb25vc3BhY2UsTWVubG8sbW9ub3NwYWNlO292ZXJmbG93LXdyYXA6YW55d2hlcmU7LXdlYmtpdC10ZXh0LXNpemUtYWRqdXN0OjEwMCV9CiBvZmZlcix2YXJpYW50LG9mZmVyPiosdmFyaWFudD4qIHtkaXNwbGF5OmJsb2NrfQogb2ZmZXIge2JvcmRlci1sZWZ0OjJweCBzb2xpZCAjZDZlMmRjO3BhZGRpbmctbGVmdDoxNnB4O21hcmdpbjoxOHB4IDB9CiB2YXJpYW50IHtib3JkZXItbGVmdDoxcHggc29saWQgI2Q2ZTJkYztwYWRkaW5nLWxlZnQ6MTZweDttYXJnaW46NnB4IDB9CiBvZmZlcj4qLHZhcmlhbnQ+KiB7bWFyZ2luLWxlZnQ6MThweH0KIDo6YmVmb3JlLDo6YWZ0ZXIge2NvbG9yOiM3NTU0OGM7Zm9udC13ZWlnaHQ6NDAwfQogY2F0YWxvZzo6YmVmb3JlLG9mZmVyOjpiZWZvcmUsdmFyaWFudDo6YmVmb3JlLGNhdGFsb2c6OmFmdGVyLG9mZmVyOjphZnRlcix2YXJpYW50OjphZnRlciB7ZGlzcGxheTpibG9jaztjb2xvcjojMTc1YjQ5O2ZvbnQtd2VpZ2h0OjYwMH0KIGNhdGFsb2c6OmJlZm9yZSB7Y29udGVudDonPGNhdGFsb2cgc3VwcGxpZXI9IicgYXR0cihzdXBwbGllcikgJyIgY3VycmVuY3k9IicgYXR0cihjdXJyZW5jeSkgJyI+J30KIGNhdGFsb2c6OmFmdGVyIHtjb250ZW50Oic8L2NhdGFsb2c+J30KIG9mZmVyOjpiZWZvcmUge2NvbnRlbnQ6JzxvZmZlciBpZD0iJyBhdHRyKGlkKSAnIiBjYXRlZ29yeT0iJyBhdHRyKGNhdGVnb3J5KSAnIiBjaGVja2VkPSInIGF0dHIoY2hlY2tlZCkgJyI+J30KIG9mZmVyOjphZnRlciB7Y29udGVudDonPC9vZmZlcj4nfQogdmFyaWFudDo6YmVmb3JlIHtjb250ZW50Oic8dmFyaWFudCBjb2RlPSInIGF0dHIoY29kZSkgJyIgbmFtZT0iJyBhdHRyKG5hbWUpICciPid9CiB2YXJpYW50OjphZnRlciB7Y29udGVudDonPC92YXJpYW50Pid9CiBuYW1lLHByaWNlLHByaWNlRnJvbSB7Zm9udC13ZWlnaHQ6NzAwfQogdXJsLHNpdGVVcmwscGljdHVyZSxwbGFuIHtjb2xvcjojMTE1YTljfQogcHJpY2VPblJlcXVlc3Q6OmJlZm9yZSB7Y29udGVudDonPHByaWNlT25SZXF1ZXN0Lz4nO2NvbG9yOiM5NjUwMGN9CiBsaXN0aW5nT25seTo6YmVmb3JlIHtjb250ZW50Oic8bGlzdGluZ09ubHkvPid9CiBuYW1lOjpiZWZvcmV7Y29udGVudDoiPG5hbWU+In1uYW1lOjphZnRlcntjb250ZW50OiI8L25hbWU+In1zb3VyY2VOYW1lOjpiZWZvcmV7Y29udGVudDoiPHNvdXJjZU5hbWU+In1zb3VyY2VOYW1lOjphZnRlcntjb250ZW50OiI8L3NvdXJjZU5hbWU+In11cmw6OmJlZm9yZXtjb250ZW50OiI8dXJsPiJ9dXJsOjphZnRlcntjb250ZW50OiI8L3VybD4ifXNpdGVVcmw6OmJlZm9yZXtjb250ZW50OiI8c2l0ZVVybD4ifXNpdGVVcmw6OmFmdGVye2NvbnRlbnQ6Ijwvc2l0ZVVybD4ifXBpY3R1cmU6OmJlZm9yZXtjb250ZW50OiI8cGljdHVyZT4ifXBpY3R1cmU6OmFmdGVye2NvbnRlbnQ6IjwvcGljdHVyZT4ifWRlc2NyaXB0aW9uOjpiZWZvcmV7Y29udGVudDoiPGRlc2NyaXB0aW9uPiJ9ZGVzY3JpcHRpb246OmFmdGVye2NvbnRlbnQ6IjwvZGVzY3JpcHRpb24+In1hcmVhOjpiZWZvcmV7Y29udGVudDoiPGFyZWE+In1hcmVhOjphZnRlcntjb250ZW50OiI8L2FyZWE+In10YWc6OmJlZm9yZXtjb250ZW50OiI8dGFnPiJ9dGFnOjphZnRlcntjb250ZW50OiI8L3RhZz4ifXBsYW46OmJlZm9yZXtjb250ZW50OiI8cGxhbj4ifXBsYW46OmFmdGVye2NvbnRlbnQ6IjwvcGxhbj4ifXByaWNlRnJvbTo6YmVmb3Jle2NvbnRlbnQ6IjxwcmljZUZyb20+In1wcmljZUZyb206OmFmdGVye2NvbnRlbnQ6IjwvcHJpY2VGcm9tPiJ9c291cmNlUHJpY2U6OmJlZm9yZXtjb250ZW50OiI8c291cmNlUHJpY2U+In1zb3VyY2VQcmljZTo6YWZ0ZXJ7Y29udGVudDoiPC9zb3VyY2VQcmljZT4ifXByaWNlOjpiZWZvcmV7Y29udGVudDoiPHByaWNlPiJ9cHJpY2U6OmFmdGVye2NvbnRlbnQ6IjwvcHJpY2U+In0KIEBtZWRpYShtYXgtd2lkdGg6NjUwcHgpe2NhdGFsb2d7Zm9udC1zaXplOjEycHg7cGFkZGluZzowIDhweH1vZmZlcix2YXJpYW50e3BhZGRpbmctbGVmdDo2cHh9b2ZmZXI+Kix2YXJpYW50Pip7bWFyZ2luLWxlZnQ6NnB4fX0="?>
 <catalog supplier="lenkarkas" currency="RUB">
-<offer id="lk-273" category="house" checked="2027-01-02"><name>Каркасный дом «Линдулово» 54 м²</name><sourceName>Дом Ясень 54</sourceName><url>https://lenkarkas.ru/catalog/seriya-yasen/dom-yasen-54.html</url><siteUrl>https://drevo.spb.ru/project/lk-273/</siteUrl><picture>https://lenkarkas.ru/img/yasen01/1_sm.jpg</picture><description>размеры застройки 11 × 12 м, тёплая площадь 54 м²</description><area>54</area><tag>winter</tag><tag>guest</tag><plan>https://lenkarkas.ru/img/yasen01/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/yasen01/p1-2_sm.jpg</plan><priceOnRequest/><variant code="Я54" name="Теплый контур"><priceOnRequest/></variant><variant code="Я54" name="Под ключ"><priceOnRequest/></variant><variant code="Я54" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-274" category="house" checked="2027-01-02"><name>Каркасный дом «Рощино» 77 м²</name><sourceName>Дом Ясень 77</sourceName><url>https://lenkarkas.ru/catalog/seriya-yasen/dom-yasen-77.html</url><siteUrl>https://drevo.spb.ru/project/lk-274/</siteUrl><picture>https://lenkarkas.ru/img/yasen02/1_sm.jpg</picture><description>размеры застройки 12 × 14 м, тёплая площадь 77 м²</description><area>77</area><tag>winter</tag><plan>https://lenkarkas.ru/img/yasen02/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/yasen02/p1-2_sm.jpg</plan><priceOnRequest/><variant code="Я77" name="Теплый контур"><priceOnRequest/></variant><variant code="Я77" name="Под ключ"><priceOnRequest/></variant><variant code="Я77" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-275" category="house" checked="2027-01-02"><name>Каркасный дом «Каменка» 92 м²</name><sourceName>Дом Ясень 92</sourceName><url>https://lenkarkas.ru/catalog/seriya-yasen/dom-yasen-92.html</url><siteUrl>https://drevo.spb.ru/project/lk-275/</siteUrl><picture>https://lenkarkas.ru/img/yasen03/1_sm.jpg</picture><description>размеры застройки 12 × 16 м, тёплая площадь 92 м²</description><area>92</area><tag>winter</tag><plan>https://lenkarkas.ru/img/yasen03/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/yasen03/p1-2_sm.jpg</plan><priceOnRequest/><variant code="Я92" name="Теплый контур"><priceOnRequest/></variant><variant code="Я92" name="Под ключ"><priceOnRequest/></variant><variant code="Я92" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-282" category="house" checked="2027-01-02"><name>Каркасный дом «Лосево» 57 м²</name><sourceName>Дом Чехов 57</sourceName><url>https://lenkarkas.ru/catalog/seriya-chexov/dom-chexov-57.html</url><siteUrl>https://drevo.spb.ru/project/lk-282/</siteUrl><picture>https://lenkarkas.ru/img/chehov01/1_sm.jpg</picture><description>размеры застройки 11 × 12 м, тёплая площадь 57 м²</description><area>57</area><tag>winter</tag><tag>guest</tag><plan>https://lenkarkas.ru/img/chehov01/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/chehov01/p1-2_sm.jpg</plan><priceOnRequest/><variant code="Ч57" name="Теплый контур"><priceOnRequest/></variant><variant code="Ч57" name="Под ключ"><priceOnRequest/></variant><variant code="Ч57" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-283" category="house" checked="2027-01-02"><name>Каркасный дом «Коробицыно» 78 м²</name><sourceName>Дом Чехов 78</sourceName><url>https://lenkarkas.ru/catalog/seriya-chexov/dom-chexov-78.html</url><siteUrl>https://drevo.spb.ru/project/lk-283/</siteUrl><picture>https://lenkarkas.ru/img/chehov02/1_sm.jpg</picture><description>размеры застройки 13 × 12 м, тёплая площадь 78 м²</description><area>78</area><tag>winter</tag><plan>https://lenkarkas.ru/img/chehov02/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/chehov02/p1-2_sm.jpg</plan><priceOnRequest/><variant code="Ч78" name="Теплый контур"><priceOnRequest/></variant><variant code="Ч78" name="Под ключ"><priceOnRequest/></variant><variant code="Ч78" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-284" category="house" checked="2027-01-02"><name>Каркасный дом «Приозерск» 102 м²</name><sourceName>Дом Чехов 102</sourceName><url>https://lenkarkas.ru/catalog/seriya-chexov/dom-chexov-102.html</url><siteUrl>https://drevo.spb.ru/project/lk-284/</siteUrl><picture>https://lenkarkas.ru/img/chehov03/1_sm.jpg</picture><description>размеры застройки 13 × 16 м, тёплая площадь 102 м²</description><area>102</area><tag>winter</tag><plan>https://lenkarkas.ru/img/chehov03/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/chehov03/p1-2_sm.jpg</plan><priceOnRequest/><variant code="Ч102" name="Теплый контур"><priceOnRequest/></variant><variant code="Ч102" name="Под ключ"><priceOnRequest/></variant><variant code="Ч102" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-214" category="house" checked="2027-01-02"><name>Барнхаус «Мыс» 74 или 84 м²</name><sourceName>Янтарный 74-Т</sourceName><url>https://lenkarkas.ru/catalog/seriya-yantarnyij/yantarnyij-74-t.html</url><siteUrl>https://drevo.spb.ru/project/lk-214/</siteUrl><picture>https://lenkarkas.ru/img/yantarniy74t/1_sm.jpg</picture><description>размеры 10 × 12 м, тёплая площадь 74 или 84 м²</description><area>74</area><tag>winter</tag><tag>barn</tag><plan>https://lenkarkas.ru/img/yantarniy74t/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/yantarniy74t/p1-2_sm.jpg</plan><plan>https://lenkarkas.ru/img/yantarniy74t/p2-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/yantarniy74t/p2-2_sm.jpg</plan><priceOnRequest/><variant code="Ян74-Т" name="Теплый контур"><priceOnRequest/></variant><variant code="Ян74-Т" name="Под ключ"><priceOnRequest/></variant><variant code="Ян74-Т" name="Под ключ Плюс"><priceOnRequest/></variant><variant code="Ян84-Т" name="Теплый контур"><priceOnRequest/></variant><variant code="Ян84-Т" name="Под ключ"><priceOnRequest/></variant><variant code="Ян84-Т" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-222" category="house" checked="2027-01-02"><name>Каркасный дом «Суходолье» 83 м²</name><sourceName>Дом Август 83</sourceName><url>https://lenkarkas.ru/catalog/seriya-avgust/dom-avgust-83.html</url><siteUrl>https://drevo.spb.ru/project/lk-222/</siteUrl><picture>https://lenkarkas.ru/img/august83/1_sm.jpg</picture><description>размеры застройки 13 × 12 м, тёплая площадь 83 м²</description><area>83</area><tag>winter</tag><plan>https://lenkarkas.ru/img/august83/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/august83/p1-2_sm.jpg</plan><priceOnRequest/><variant code="А83" name="Теплый контур"><priceOnRequest/></variant><variant code="А83" name="Под ключ"><priceOnRequest/></variant><variant code="А83" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-254" category="house" checked="2027-01-02"><name>Каркасный дом «Токсово» 65 м²</name><sourceName>Дом Март 65</sourceName><url>https://lenkarkas.ru/catalog/seriya-mart/dom-mart-65.html</url><siteUrl>https://drevo.spb.ru/project/lk-254/</siteUrl><picture>https://lenkarkas.ru/img/mart65/1_sm.jpg</picture><description>размеры 9 × 11 м, тёплая площадь 65 м²</description><area>65</area><tag>winter</tag><tag>guest</tag><plan>https://lenkarkas.ru/img/mart65/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/mart65/p1-2_sm.jpg</plan><priceOnRequest/><variant code="М65" name="Теплый контур"><priceOnRequest/></variant><variant code="М65" name="Под ключ"><priceOnRequest/></variant><variant code="М65" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-260" category="guest" checked="2027-01-02"><name>Дачный каркасный дом «Орехово» 35 м²</name><sourceName>Дачный дом Август 35-0</sourceName><url>https://lenkarkas.ru/catalog/dachnyij-dom-avgust-35-0.html</url><siteUrl>https://drevo.spb.ru/project/lk-260/</siteUrl><picture>https://lenkarkas.ru/img/august35-0/1_sm.jpg</picture><description>мини-дом, жилая площадь 35 м²</description><area>35</area><tag>guest</tag><plan>https://lenkarkas.ru/img/august35-0/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/august35-0/p1-2_sm.jpg</plan><priceOnRequest/><variant code="А35" name="Теплый контур"><priceOnRequest/></variant><variant code="А35" name="Под ключ"><priceOnRequest/></variant><variant code="А35" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-263" category="guest" checked="2027-01-02"><name>Двухэтажный А-фрейм «Склон» 43 м²</name><sourceName>А-фрейм 43-54</sourceName><url>https://lenkarkas.ru/catalog/a-frejm-43-54.html</url><siteUrl>https://drevo.spb.ru/project/lk-263/</siteUrl><picture>https://lenkarkas.ru/img/aframe43-54/1_sm.jpg</picture><description>размеры застройки 6 × 9 м, тёплая площадь 43 м²</description><area>43</area><tag>guest</tag><tag>aframe</tag><plan>https://lenkarkas.ru/img/aframe43-54/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/aframe43-54/p1-2_sm.jpg</plan><plan>https://lenkarkas.ru/img/aframe43-54/p1-3_sm.jpg</plan><plan>https://lenkarkas.ru/img/aframe43-54/p1-4_sm.jpg</plan><priceOnRequest/><variant code="АF43-54" name="Теплый контур"><priceOnRequest/></variant><variant code="АF43-54" name="Под ключ"><priceOnRequest/></variant><variant code="АF43-54" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-87" category="guest" checked="2027-01-02"><name>Дачный барнхаус «Сиверский» 33 м²</name><sourceName>Барнхаус Янтарный 33</sourceName><url>https://lenkarkas.ru/catalog/seriya-yantarnyij/barnxaus-yantarnyij-6x9.html</url><siteUrl>https://drevo.spb.ru/project/lk-87/</siteUrl><picture>https://lenkarkas.ru/img/yantarniy33-49/1_sm.jpg</picture><description>размер 6 × 9 м, тёплая площадь 33 м²</description><area>33</area><tag>guest</tag><tag>barn</tag><plan>https://lenkarkas.ru/img/yantarniy33-49/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/yantarniy33-49/p1-2_sm.jpg</plan><priceOnRequest/><variant code="ЯК33-69" name="Теплый контур"><priceOnRequest/></variant><variant code="ЯК33-69" name="Под ключ"><priceOnRequest/></variant><variant code="ЯК33-69" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-261" category="guest" checked="2027-01-02"><name>Гостевой каркасный дом «Курорт» 42 м²</name><sourceName>Дачный дом Август 42-57</sourceName><url>https://lenkarkas.ru/catalog/dachnyij-dom-avgust-42-57.html</url><siteUrl>https://drevo.spb.ru/project/lk-261/</siteUrl><picture>https://lenkarkas.ru/img/august42-57/1_sm.jpg</picture><description>мини-дом, жилая площадь 42 м²</description><area>42</area><tag>guest</tag><plan>https://lenkarkas.ru/img/august42-57/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/august42-57/p1-2_sm.jpg</plan><priceOnRequest/><variant code="А35" name="Теплый контур"><priceOnRequest/></variant><variant code="А35" name="Под ключ"><priceOnRequest/></variant><variant code="А35" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-259" category="guest" checked="2027-01-02"><name>Дачный мини-дом «Брусника» 26 м²</name><sourceName>Дачный дом Август 26-0</sourceName><url>https://lenkarkas.ru/catalog/dachnyij-dom-avgust-26-0.html</url><siteUrl>https://drevo.spb.ru/project/lk-259/</siteUrl><picture>https://lenkarkas.ru/img/august26-0/1_sm.jpg</picture><description>мини-дом, жилая площадь 26 м²</description><area>26</area><tag>guest</tag><plan>https://lenkarkas.ru/img/august26-0/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/august26-0/p1-2_sm.jpg</plan><priceOnRequest/><variant code="А35" name="Теплый контур"><priceOnRequest/></variant><variant code="А35" name="Под ключ"><priceOnRequest/></variant><variant code="А35" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-262" category="guest" checked="2027-01-02"><name>Каркасный мини-дом «Черника» 12 м²</name><sourceName>Дачный мини-дом Ятарный 12-0</sourceName><url>https://lenkarkas.ru/catalog/seriya-yantarnyij/dachnyij-mini-dom-barn-12-0.html</url><siteUrl>https://drevo.spb.ru/project/lk-262/</siteUrl><picture>https://lenkarkas.ru/img/yantarniy12-0/1_sm.jpg</picture><description>мини-дом, жилая площадь 12 м²</description><area>12</area><tag>guest</tag><plan>https://lenkarkas.ru/img/yantarniy12-0/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/yantarniy12-0/p1-2_sm.jpg</plan><priceOnRequest/><variant code="А35" name="Теплый контур"><priceOnRequest/></variant><variant code="А35" name="Под ключ"><priceOnRequest/></variant><variant code="А35" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-215" category="stationary" checked="2027-01-02"><name>Дом-баня «Кедровый» 47 м² с антресолью</name><sourceName>Янтарный 47 - Баня-дом</sourceName><url>https://lenkarkas.ru/catalog/seriya-yantarnyij/yantarnyij-47-banya-dom.html</url><siteUrl>https://drevo.spb.ru/project/lk-215/</siteUrl><picture>https://lenkarkas.ru/img/yantarniy47banya/1_sm.jpg</picture><description>размеры 6 × 9 м, тёплая площадь 47 м²</description><area>47</area><tag>guest</tag><tag>barn</tag><plan>https://lenkarkas.ru/img/yantarniy47banya/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/yantarniy47banya/p1-2_sm.jpg</plan><plan>https://lenkarkas.ru/img/yantarniy47banya/p1-3_sm.jpg</plan><plan>https://lenkarkas.ru/img/yantarniy47banya/p1-4_sm.jpg</plan><priceOnRequest/><variant code="Ян47Б" name="Теплый контур"><priceOnRequest/></variant><variant code="Ян47Б" name="Под ключ"><priceOnRequest/></variant><variant code="Ян47Б" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-268" category="stationary" checked="2027-01-02"><name>Каркасная баня «Плесо» 19 м² с крыльцом</name><sourceName>Баня Соната 400</sourceName><url>https://lenkarkas.ru/catalog/banya-sonata-400.html</url><siteUrl>https://drevo.spb.ru/project/lk-268/</siteUrl><picture>https://lenkarkas.ru/img/sonata400/1_sm.jpg</picture><description>с крыльцом площадью 6 м², тёплая площадь 19 м2</description><area>19</area><plan>https://lenkarkas.ru/img/sonata400/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/sonata400/p1-2_sm.jpg</plan><priceOnRequest/><variant code="А35" name="Теплый контур"><priceOnRequest/></variant><variant code="А35" name="Под ключ"><priceOnRequest/></variant><variant code="А35" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-266" category="stationary" checked="2027-01-02"><name>Каркасная баня «Плесо» 19 м² с верандой</name><sourceName>Баня Соната 400+</sourceName><url>https://lenkarkas.ru/catalog/banya-sonata-400-plus.html</url><siteUrl>https://drevo.spb.ru/project/lk-266/</siteUrl><picture>https://lenkarkas.ru/img/sonata400v/1_sm.jpg</picture><description>с верандой 11 м², тёплая площадь 19 м2</description><area>19</area><priceOnRequest/><variant code="С400В" name="Теплый контур"><priceOnRequest/></variant><variant code="С400В" name="Под ключ"><priceOnRequest/></variant><variant code="С400В" name="Под ключ Плюс"><priceOnRequest/></variant><variant code="С400В2" name="Теплый контур"><priceOnRequest/></variant><variant code="С400В2" name="Под ключ"><priceOnRequest/></variant><variant code="С400В2" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-267" category="stationary" checked="2027-01-02"><name>Каркасная баня «Запрудье» 23 м² с крыльцом и террасой</name><sourceName>Баня Соната 500</sourceName><url>https://lenkarkas.ru/catalog/banya-sonata-500.html</url><siteUrl>https://drevo.spb.ru/project/lk-267/</siteUrl><picture>https://lenkarkas.ru/img/sonata500/1_sm.jpg</picture><description>с крыльцом и террасой, тёплая площадь 23 м²</description><area>23</area><tag>terrace</tag><plan>https://lenkarkas.ru/img/sonata500/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/sonata500/p1-2_sm.jpg</plan><priceOnRequest/><variant code="А45" name="Теплый контур"><priceOnRequest/></variant><variant code="А45" name="Под ключ"><priceOnRequest/></variant><variant code="А45" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-269" category="stationary" checked="2027-01-02"><name>Каркасная баня «Запрудье» 23 м² с верандой и террасой</name><sourceName>Баня Соната 500+</sourceName><url>https://lenkarkas.ru/catalog/banya-sonata-500-plus.html</url><siteUrl>https://drevo.spb.ru/project/lk-269/</siteUrl><picture>https://lenkarkas.ru/img/sonata500v/1_sm.jpg</picture><description>с верандой и террасой, тёплая площадь 23 м²</description><area>23</area><tag>terrace</tag><plan>https://lenkarkas.ru/img/sonata500v/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/sonata500v/p1-2_sm.jpg</plan><plan>https://lenkarkas.ru/img/sonata500v/p2-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/sonata500v/p2-2_sm.jpg</plan><plan>https://lenkarkas.ru/img/sonata500v/p3-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/sonata500v/p3-2_sm.jpg</plan><priceOnRequest/><variant code="С500" name="Теплый контур"><priceOnRequest/></variant><variant code="С500" name="Под ключ"><priceOnRequest/></variant><variant code="С500" name="Под ключ Плюс"><priceOnRequest/></variant><variant code="С5002" name="Теплый контур"><priceOnRequest/></variant><variant code="С5002" name="Под ключ"><priceOnRequest/></variant><variant code="С5002" name="Под ключ Плюс"><priceOnRequest/></variant><variant code="С5003" name="Теплый контур"><priceOnRequest/></variant><variant code="С5003" name="Под ключ"><priceOnRequest/></variant><variant code="С5003" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-270" category="stationary" checked="2027-01-02"><name>Каркасная баня «Кивиниеми» 43 м² с террасой</name><sourceName>Баня Соната 650</sourceName><url>https://lenkarkas.ru/catalog/banya-sonata-650.html</url><siteUrl>https://drevo.spb.ru/project/lk-270/</siteUrl><picture>https://lenkarkas.ru/img/sonata650/1_sm.jpg</picture><description>с крыльцом и террасой, тёплая площадь 43 м²</description><area>43</area><tag>terrace</tag><plan>https://lenkarkas.ru/img/sonata650/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/sonata650/p1-2_sm.jpg</plan><priceOnRequest/><variant code="С650" name="Теплый контур"><priceOnRequest/></variant><variant code="С650" name="Под ключ"><priceOnRequest/></variant><variant code="С650" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-201" category="stationary" checked="2027-01-02"><name>Баня-барнхаус «Остров» 27 м²</name><sourceName>Янтарный 27 - Баня</sourceName><url>https://lenkarkas.ru/catalog/seriya-yantarnyij/banya-yantarnaya-5x9.html</url><siteUrl>https://drevo.spb.ru/project/lk-201/</siteUrl><picture>https://lenkarkas.ru/img/yantarniy27banya/1_sm.jpg</picture><description>размеры 5 × 9 м, тёплая площадь 27 м²</description><area>27</area><tag>barn</tag><plan>https://lenkarkas.ru/img/yantarniy27banya/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/yantarniy27banya/p1-2_sm.jpg</plan><priceOnRequest/><variant code="Ян27Б" name="Теплый контур"><priceOnRequest/></variant><variant code="Ян27Б" name="Под ключ"><priceOnRequest/></variant><variant code="Ян27Б" name="Под ключ Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-271" category="stationary" checked="2027-01-02"><name>Каркасная баня «Шхеры» с верандой и террасой</name><sourceName>Баня Соната 650+</sourceName><url>https://lenkarkas.ru/catalog/karkasnie-bani/</url><siteUrl>https://drevo.spb.ru/project/lk-271/</siteUrl><picture>https://lenkarkas.ru/img/sonata500v/1_sm.jpg</picture><description>веранда и терраса</description><tag>terrace</tag><listingOnly/><priceOnRequest/></offer>
-<offer id="lk-barnoptima" category="mobile" checked="2027-01-02"><name>Мобильная каркасная баня «Ладога» 6 м</name><sourceName>Мобильная баня Барн Оптима</sourceName><url>https://lenkarkas.ru/catalog/mobilnaya-banya-barn-optima.html</url><siteUrl>https://drevo.spb.ru/project/lk-barnoptima/</siteUrl><picture>https://lenkarkas.ru/img/barnoptima/1_sm.jpg</picture><description>длина 6 метров, три секции</description><priceFrom>1462000</priceFrom><variant code="Б660" name="Стандарт"><sourcePrice>1462000</sourcePrice><price>1462000</price></variant><variant code="Б660" name="Премиум"><sourcePrice>1923000</sourcePrice><price>1923000</price></variant><variant code="Б660" name="Премиум +"><priceOnRequest/></variant><variant code="Б760" name="Стандарт"><sourcePrice>1682000</sourcePrice><price>1682000</price></variant><variant code="Б760" name="Премиум"><sourcePrice>2213000</sourcePrice><price>2213000</price></variant><variant code="Б760" name="Премиум +"><priceOnRequest/></variant></offer>
-<offer id="lk-barnsmart" category="mobile" checked="2027-01-02"><name>Мобильная каркасная баня «Сосна» 4,5 м</name><sourceName>Мобильная баня Барн Смарт</sourceName><url>https://lenkarkas.ru/catalog/mobilnaya-banya-barn-smart.html</url><siteUrl>https://drevo.spb.ru/project/lk-barnsmart/</siteUrl><picture>https://lenkarkas.ru/img/barnsmart/1_sm.jpg</picture><description>длина 4,5 метров, две секции</description><priceFrom>953000</priceFrom><variant code="Б450" name="Стандарт"><sourcePrice>953000</sourcePrice><price>953000</price></variant><variant code="Б450" name="Премиум"><sourcePrice>1253000</sourcePrice><price>1253000</price></variant><variant code="Б450" name="Премиум +"><priceOnRequest/></variant></offer>
-<offer id="lk-korundsmart" category="mobile" checked="2027-01-02"><name>Мобильная каркасная баня «Роща» 4,5 м</name><sourceName>Мобильная баня Корунд Смарт</sourceName><url>https://lenkarkas.ru/catalog/mobilnaya-banya-korund-smart.html</url><siteUrl>https://drevo.spb.ru/project/lk-korundsmart/</siteUrl><picture>https://lenkarkas.ru/img/korundsmart/1_sm.jpg</picture><description>длина 4,5 метра, две секции</description><priceFrom>984000</priceFrom><variant code="К450" name="Базовая"><sourcePrice>984000</sourcePrice><price>984000</price></variant><variant code="К450" name="Премиум"><sourcePrice>1290000</sourcePrice><price>1290000</price></variant><variant code="К450" name="Премиум +"><priceOnRequest/></variant></offer>
-<offer id="lk-korundoptima" category="mobile" checked="2027-01-02"><name>Мобильная каркасная баня «Свирь» 6,3–7,3 м</name><sourceName>Мобильная баня Корунд Оптима</sourceName><url>https://lenkarkas.ru/catalog/mobilnaya-banya-korund-optima.html</url><siteUrl>https://drevo.spb.ru/project/lk-korundoptima/</siteUrl><picture>https://lenkarkas.ru/img/korundoptima/1_sm.jpg</picture><description>длина от 6,3 до 7,3 метров, три или четыре секции</description><priceFrom>1407000</priceFrom><variant code="К630" name="Базовая"><sourcePrice>1407000</sourcePrice><price>1407000</price></variant><variant code="К630" name="Премиум"><sourcePrice>1850000</sourcePrice><price>1850000</price></variant><variant code="К630" name="Премиум +"><priceOnRequest/></variant><variant code="К730" name="Базовая"><sourcePrice>1627000</sourcePrice><price>1627000</price></variant><variant code="К730" name="Премиум"><sourcePrice>2140000</sourcePrice><price>2140000</price></variant><variant code="К730" name="Премиум +"><priceOnRequest/></variant></offer>
-<offer id="lk-barnbasis" category="mobile" checked="2027-01-02"><name>Мобильная каркасная баня «Вуокса» 8 м</name><sourceName>Мобильная баня Барн Базис</sourceName><url>https://lenkarkas.ru/catalog/mobilnaya-banya-barn-bazis.html</url><siteUrl>https://drevo.spb.ru/project/lk-barnbasis/</siteUrl><picture>https://lenkarkas.ru/img/barnbasis/1_sm.jpg</picture><description>длина 8 метров, четыре секции</description><priceFrom>2328000</priceFrom><variant code="ББ800" name="Стандарт"><sourcePrice>2328000</sourcePrice><price>2328000</price></variant><variant code="ББ800" name="Премиум"><sourcePrice>3062000</sourcePrice><price>3062000</price></variant><variant code="ББ800" name="Премиум +"><priceOnRequest/></variant></offer>
-<offer id="lk-korundclassik" category="mobile" checked="2027-01-02"><name>Мобильная каркасная баня «Ольха» с предбанником</name><sourceName>Мобильная баня Корунд Классик</sourceName><url>https://lenkarkas.ru/catalog/mobilnaya-banya-korund-klassik.html</url><siteUrl>https://drevo.spb.ru/project/lk-korundclassik/</siteUrl><picture>https://lenkarkas.ru/img/korundclassik/1_sm.jpg</picture><description>две секции - парная и предбанник</description><priceFrom>969000</priceFrom><variant code="К450" name="Базовая"><sourcePrice>969000</sourcePrice><price>969000</price></variant><variant code="К450" name="Премиум"><sourcePrice>1275000</sourcePrice><price>1275000</price></variant><variant code="К450" name="Премиум +"><priceOnRequest/></variant><variant code="К550" name="Базовая"><sourcePrice>1181000</sourcePrice><price>1181000</price></variant><variant code="К550" name="Премиум"><sourcePrice>1553000</sourcePrice><price>1553000</price></variant><variant code="К550" name="Премиум +"><priceOnRequest/></variant></offer>
-<offer id="lk-korundclassikplus" category="mobile" checked="2027-01-02"><name>Мобильная каркасная баня «Липа» с моечной</name><sourceName>Мобильная баня Корунд Классик Плюс</sourceName><url>https://lenkarkas.ru/catalog/mobilnaya-banya-korund-klassik-plyus.html</url><siteUrl>https://drevo.spb.ru/project/lk-korundclassikplus/</siteUrl><picture>https://lenkarkas.ru/img/korundclassikplus/1_sm.jpg</picture><description>три секции - парная, помывочная и комната отдыха</description><priceFrom>1329000</priceFrom><variant code="К620" name="Базовая"><sourcePrice>1329000</sourcePrice><price>1329000</price></variant><variant code="К620" name="Премиум"><sourcePrice>1748000</sourcePrice><price>1748000</price></variant><variant code="К620" name="Премиум +"><priceOnRequest/></variant><variant code="К700" name="Базовая"><sourcePrice>1499000</sourcePrice><price>1499000</price></variant><variant code="К700" name="Премиум"><sourcePrice>1971000</sourcePrice><price>1971000</price></variant><variant code="К700" name="Премиум +"><priceOnRequest/></variant></offer>
-<offer id="lk-korundmodul" category="mobile" checked="2027-01-02"><name>Модульная баня «Онега» с крытой верандой</name><sourceName>Модульная баня Корунд Модуль</sourceName><url>https://lenkarkas.ru/catalog/modulnaya-banya-korund-modul.html</url><siteUrl>https://drevo.spb.ru/project/lk-korundmodul/</siteUrl><picture>https://lenkarkas.ru/img/korundmodul/1_sm.jpg</picture><description>просторное решение с крытой верандой</description><priceFrom>3397000</priceFrom><variant code="КБ01" name="Базовая"><sourcePrice>3397000</sourcePrice><price>3397000</price></variant><variant code="КБ01" name="Премиум"><sourcePrice>4468000</sourcePrice><price>4468000</price></variant><variant code="КБ01" name="Премиум +"><priceOnRequest/></variant><variant code="КБ02" name="Базовая"><sourcePrice>4230000</sourcePrice><price>4230000</price></variant><variant code="КБ02" name="Премиум"><sourcePrice>5563000</sourcePrice><price>5563000</price></variant><variant code="КБ02" name="Премиум +"><priceOnRequest/></variant></offer>
-<offer id="lk-korundbasis" category="mobile" checked="2027-01-02"><name>Мобильная каркасная баня «Валаам» с панорамным остеклением</name><sourceName>Мобильная баня Корунд Базис</sourceName><url>https://lenkarkas.ru/catalog/mobilnaya-banya-korund-bazis.html</url><siteUrl>https://drevo.spb.ru/project/lk-korundbasis/</siteUrl><picture>https://lenkarkas.ru/img/korundbasis/1_sm.jpg</picture><description>две или три секции с панорамным остеклением</description><priceFrom>1857000</priceFrom><variant code="КБ01" name="Базовая"><sourcePrice>1857000</sourcePrice><price>1857000</price></variant><variant code="КБ01" name="Премиум"><sourcePrice>2442000</sourcePrice><price>2442000</price></variant><variant code="КБ01" name="Премиум +"><priceOnRequest/></variant><variant code="КБ02" name="Базовая"><sourcePrice>1872000</sourcePrice><price>1872000</price></variant><variant code="КБ02" name="Премиум"><sourcePrice>2457000</sourcePrice><price>2457000</price></variant><variant code="КБ02" name="Премиум +"><priceOnRequest/></variant><variant code="КБ03" name="Базовая"><sourcePrice>2206000</sourcePrice><price>2206000</price></variant><variant code="КБ03" name="Премиум"><sourcePrice>2902000</sourcePrice><price>2902000</price></variant><variant code="КБ03" name="Премиум +"><priceOnRequest/></variant></offer>
-<offer id="lk-bochka2ko" category="barrel" checked="2027-01-02"><name>Баня-бочка «Капля» 2,5 или 3 м с козырьком</name><sourceName>Баня-бочка 2+ с козырьком</sourceName><url>https://lenkarkas.ru/catalog/banya-bochka-2-plus-s-kozirkom.html</url><siteUrl>https://drevo.spb.ru/project/lk-bochka2ko/</siteUrl><picture>https://lenkarkas.ru/img/bochka2ko/1_sm.jpg</picture><description>длина 2,5 или 3 м, одна секция</description><priceFrom>229500</priceFrom><variant code="Б250КО" name="Стандарт"><sourcePrice>229500</sourcePrice><price>229500</price></variant><variant code="Б250КО" name="Стандарт Плюс"><sourcePrice>235800</sourcePrice><price>235800</price></variant><variant code="Б300КО" name="Стандарт"><sourcePrice>254200</sourcePrice><price>254200</price></variant><variant code="Б300КО" name="Стандарт Плюс"><sourcePrice>260700</sourcePrice><price>260700</price></variant></offer>
-<offer id="lk-bochka2k" category="barrel" checked="2027-01-02"><name>Баня-бочка «Иней» 2,5 или 3 м с крыльцом</name><sourceName>Баня-бочка 2+ с крыльцом</sourceName><url>https://lenkarkas.ru/catalog/banya-bochka-2-s-kryilczom.html</url><siteUrl>https://drevo.spb.ru/project/lk-bochka2k/</siteUrl><picture>https://lenkarkas.ru/img/bochka2k/1_sm.jpg</picture><description>длина 2,5 или 3 м, одна секция</description><priceFrom>265600</priceFrom><variant code="Б250К" name="Стандарт"><sourcePrice>265600</sourcePrice><price>265600</price></variant><variant code="Б250К" name="Стандарт Плюс"><sourcePrice>269200</sourcePrice><price>269200</price></variant><variant code="Б300К" name="Стандарт"><sourcePrice>290700</sourcePrice><price>290700</price></variant><variant code="Б300К" name="Стандарт Плюс"><sourcePrice>294200</sourcePrice><price>294200</price></variant></offer>
-<offer id="lk-bochka3ko" category="barrel" checked="2027-01-02"><name>Баня-бочка «Луч» 3,5 или 4 м с козырьком</name><sourceName>Баня-бочка 3+ с козырьком</sourceName><url>https://lenkarkas.ru/catalog/banya-bochka-3-s-kozyirkom.html</url><siteUrl>https://drevo.spb.ru/project/lk-bochka3ko/</siteUrl><picture>https://lenkarkas.ru/img/bochka3ko/1_sm.jpg</picture><description>длина 3,5 или 4 м, две секции</description><priceFrom>294800</priceFrom><variant code="Б350КО" name="Стандарт"><sourcePrice>294800</sourcePrice><price>294800</price></variant><variant code="Б350КО" name="Стандарт Плюс"><sourcePrice>304200</sourcePrice><price>304200</price></variant><variant code="Б350КО2" name="Стандарт"><priceOnRequest/></variant><variant code="Б350КО2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="Б400КО" name="Стандарт"><sourcePrice>304900</sourcePrice><price>304900</price></variant><variant code="Б400КО" name="Стандарт Плюс"><sourcePrice>314600</sourcePrice><price>314600</price></variant><variant code="Б400КО2" name="Стандарт"><priceOnRequest/></variant><variant code="Б400КО2" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-quadro3k" category="barrel" checked="2027-01-02"><name>Квадро-баня «Пихта» 3,5 или 4 м с крыльцом</name><sourceName>Квадро-баня 3+ с крыльцом</sourceName><url>https://lenkarkas.ru/catalog/kvadro-banya-3-s-kryilczom.html</url><siteUrl>https://drevo.spb.ru/project/lk-quadro3k/</siteUrl><picture>https://lenkarkas.ru/img/quadro3k/1_sm.jpg</picture><description>длина 3,5 или 4 м, две секции</description><priceFrom>352900</priceFrom><variant code="К350К" name="Стандарт"><sourcePrice>352900</sourcePrice><price>352900</price></variant><variant code="К350К" name="Стандарт Плюс"><sourcePrice>358100</sourcePrice><price>358100</price></variant><variant code="К350К2" name="Стандарт"><priceOnRequest/></variant><variant code="К350К2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="К400К" name="Стандарт"><sourcePrice>363600</sourcePrice><price>363600</price></variant><variant code="К400К" name="Стандарт Плюс"><sourcePrice>369100</sourcePrice><price>369100</price></variant><variant code="К400К2" name="Стандарт"><priceOnRequest/></variant><variant code="К400К2" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-quadro3ko" category="barrel" checked="2027-01-02"><name>Квадро-баня «Грань» 3,5 или 4 м с козырьком</name><sourceName>Квадро-баня 3+ с козырьком</sourceName><url>https://lenkarkas.ru/catalog/kvadro-banya-3-s-kozyirkom.html</url><siteUrl>https://drevo.spb.ru/project/lk-quadro3ko/</siteUrl><picture>https://lenkarkas.ru/img/quadro3ko/1_sm.jpg</picture><description>длина 3,5 или 4 м, две секции</description><priceFrom>313100</priceFrom><variant code="К350КО" name="Стандарт"><sourcePrice>313100</sourcePrice><price>313100</price></variant><variant code="К350КО" name="Стандарт Плюс"><sourcePrice>323200</sourcePrice><price>323200</price></variant><variant code="К350КО2" name="Стандарт"><priceOnRequest/></variant><variant code="К350КО2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="К400КО" name="Стандарт"><sourcePrice>324500</sourcePrice><price>324500</price></variant><variant code="К400КО" name="Стандарт Плюс"><sourcePrice>334800</sourcePrice><price>334800</price></variant><variant code="К400КО2" name="Стандарт"><priceOnRequest/></variant><variant code="К400КО2" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-quadrooval2ko" category="barrel" checked="2027-01-02"><name>Баня-бочка квадро-овал «Простор» 2,5 или 3 м с козырьком</name><sourceName>Баня-бочка Квадро-Овал 2+ с козырьком</sourceName><url>https://lenkarkas.ru/catalog/banya-bochka-quadro-oval-2-s-kozyirkom.html</url><siteUrl>https://drevo.spb.ru/project/lk-quadrooval2ko/</siteUrl><picture>https://lenkarkas.ru/img/quadrooval2ko/1_sm.jpg</picture><description>ширина 4 м, длина 2,5 или 3 м, две секции</description><priceFrom>383400</priceFrom><variant code="C250КО" name="Стандарт"><sourcePrice>383400</sourcePrice><price>383400</price></variant><variant code="C250КО2" name="Стандарт"><priceOnRequest/></variant><variant code="C300КО" name="Стандарт"><priceOnRequest/></variant><variant code="C300КО2" name="Стандарт"><priceOnRequest/></variant></offer>
-<offer id="lk-quadro4ko" category="barrel" checked="2027-01-02"><name>Квадро-баня «Мох» 4,5 или 5 м с козырьком</name><sourceName>Квадро-баня 4+ с козырьком</sourceName><url>https://lenkarkas.ru/catalog/kvadro-banya-4-s-kozyirkom.html</url><siteUrl>https://drevo.spb.ru/project/lk-quadro4ko/</siteUrl><picture>https://lenkarkas.ru/img/quadro4ko/1_sm.jpg</picture><description>длина 4,5 или 5 м, две и три секции</description><priceFrom>341500</priceFrom><variant code="К450КО" name="Стандарт"><sourcePrice>341500</sourcePrice><price>341500</price></variant><variant code="К450КО" name="Стандарт Плюс"><sourcePrice>352400</sourcePrice><price>352400</price></variant><variant code="К450КО2" name="Стандарт"><priceOnRequest/></variant><variant code="К450КО2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="К500КО" name="Стандарт"><sourcePrice>368800</sourcePrice><price>368800</price></variant><variant code="К500КО" name="Стандарт Плюс"><sourcePrice>380200</sourcePrice><price>380200</price></variant><variant code="К500КО2" name="Стандарт"><priceOnRequest/></variant><variant code="К500КО2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="К500КО3" name="Стандарт"><sourcePrice>400200</sourcePrice><price>400200</price></variant><variant code="К500КО3" name="Стандарт Плюс"><sourcePrice>413100</sourcePrice><price>413100</price></variant><variant code="К500КО4" name="Стандарт"><priceOnRequest/></variant><variant code="К500КО4" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-bochka3k" category="barrel" checked="2027-01-02"><name>Баня-бочка «Заря» 3,5 или 4 м с крыльцом</name><sourceName>Баня-бочка 3+ с крыльцом</sourceName><url>https://lenkarkas.ru/catalog/banya-bochka-3-s-kryilczom.html</url><siteUrl>https://drevo.spb.ru/project/lk-bochka3k/</siteUrl><picture>https://lenkarkas.ru/img/bochka3k/1_sm.jpg</picture><description>длина 3,5 или 4 м, две секции</description><priceFrom>332900</priceFrom><variant code="Б350К" name="Стандарт"><sourcePrice>332900</sourcePrice><price>332900</price></variant><variant code="Б350К" name="Стандарт Плюс"><sourcePrice>337700</sourcePrice><price>337700</price></variant><variant code="Б350К2" name="Стандарт"><priceOnRequest/></variant><variant code="Б350К2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="Б400К" name="Стандарт"><sourcePrice>342200</sourcePrice><price>342200</price></variant><variant code="Б400К" name="Стандарт Плюс"><sourcePrice>347400</sourcePrice><price>347400</price></variant><variant code="Б400К2" name="Стандарт"><priceOnRequest/></variant><variant code="Б400К2" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-quadro4k" category="barrel" checked="2027-01-02"><name>Квадро-баня «Ветла» 4,5 или 5 м с крыльцом</name><sourceName>Квадро-баня 4+ с крыльцом</sourceName><url>https://lenkarkas.ru/catalog/kvadro-banya-4-s-kryilczom.html</url><siteUrl>https://drevo.spb.ru/project/lk-quadro4k/</siteUrl><picture>https://lenkarkas.ru/img/quadro4k/1_sm.jpg</picture><description>длина 4,5 или 5 м, две и три секции</description><priceFrom>381200</priceFrom><variant code="К450К" name="Стандарт"><sourcePrice>381200</sourcePrice><price>381200</price></variant><variant code="К450К" name="Стандарт Плюс"><sourcePrice>387100</sourcePrice><price>387100</price></variant><variant code="К450К2" name="Стандарт"><priceOnRequest/></variant><variant code="К450К2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="К500К" name="Стандарт"><sourcePrice>408600</sourcePrice><price>408600</price></variant><variant code="К500К" name="Стандарт Плюс"><sourcePrice>415100</sourcePrice><price>415100</price></variant><variant code="К500К2" name="Стандарт"><priceOnRequest/></variant><variant code="К500К2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="К500К3" name="Стандарт"><sourcePrice>441500</sourcePrice><price>441500</price></variant><variant code="К500К3" name="Стандарт Плюс"><sourcePrice>448000</sourcePrice><price>448000</price></variant><variant code="К500К4" name="Стандарт"><priceOnRequest/></variant><variant code="К500К4" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-quadro4b" category="barrel" checked="2027-01-02"><name>Квадро-баня «Орешек» 4 или 4,5 м с боковым входом</name><sourceName>Квадро-баня 4+ с боковым входом</sourceName><url>https://lenkarkas.ru/catalog/kvadro-banya-4-s-bokovyim-vxodom.html</url><siteUrl>https://drevo.spb.ru/project/lk-quadro4b/</siteUrl><picture>https://lenkarkas.ru/img/quadro4b/1_sm.jpg</picture><description>длина 4 или 4,5 м, две секции</description><priceFrom>418600</priceFrom><variant code="К400Б" name="Стандарт"><sourcePrice>418600</sourcePrice><price>418600</price></variant><variant code="К400Б" name="Стандарт Плюс"><sourcePrice>424000</sourcePrice><price>424000</price></variant><variant code="К400Б2" name="Стандарт"><priceOnRequest/></variant><variant code="К400Б2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="К450Б" name="Стандарт"><sourcePrice>435700</sourcePrice><price>435700</price></variant><variant code="К450Б" name="Стандарт Плюс"><sourcePrice>441400</sourcePrice><price>441400</price></variant><variant code="К450Б2" name="Стандарт"><priceOnRequest/></variant><variant code="К450Б2" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-bochka4ko" category="barrel" checked="2027-01-02"><name>Баня-бочка «Ручей» 4,5 или 5 м с козырьком</name><sourceName>Баня-бочка 4+ с козырьком</sourceName><url>https://lenkarkas.ru/catalog/banya-bochka-4-s-kozyirkom.html</url><siteUrl>https://drevo.spb.ru/project/lk-bochka4ko/</siteUrl><picture>https://lenkarkas.ru/img/bochka4ko/1_sm.jpg</picture><description>длина 4,5 или 5 м, две и три секции</description><priceFrom>320400</priceFrom><variant code="Б450КО" name="Стандарт"><sourcePrice>320400</sourcePrice><price>320400</price></variant><variant code="Б450КО" name="Стандарт Плюс"><sourcePrice>330600</sourcePrice><price>330600</price></variant><variant code="Б450КО2" name="Стандарт"><priceOnRequest/></variant><variant code="Б450КО2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="Б500КО" name="Стандарт"><sourcePrice>346000</sourcePrice><price>346000</price></variant><variant code="Б500КО" name="Стандарт Плюс"><sourcePrice>356500</sourcePrice><price>356500</price></variant><variant code="Б500КО2" name="Стандарт"><priceOnRequest/></variant><variant code="Б500КО2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="Б500КО3" name="Стандарт"><sourcePrice>375800</sourcePrice><price>375800</price></variant><variant code="Б500КО3" name="Стандарт Плюс"><sourcePrice>387900</sourcePrice><price>387900</price></variant><variant code="Б500КО4" name="Стандарт"><priceOnRequest/></variant><variant code="Б500КО4" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-quadro5ko" category="barrel" checked="2027-01-02"><name>Квадро-баня «Берег» 5,5 или 6 м с козырьком</name><sourceName>Квадро-баня 5+ с козырьком</sourceName><url>https://lenkarkas.ru/catalog/kvadro-banya-5-s-kozyirkom.html</url><siteUrl>https://drevo.spb.ru/project/lk-quadro5ko/</siteUrl><picture>https://lenkarkas.ru/img/quadro5ko/1_sm.jpg</picture><description>длина 5,5 или 6 м, три секции</description><priceFrom>412200</priceFrom><variant code="К550КО" name="Стандарт"><sourcePrice>412200</sourcePrice><price>412200</price></variant><variant code="К550КО" name="Стандарт Плюс"><sourcePrice>425500</sourcePrice><price>425500</price></variant><variant code="К550КО2" name="Стандарт"><priceOnRequest/></variant><variant code="К550КО2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="К600КО" name="Стандарт"><sourcePrice>424300</sourcePrice><price>424300</price></variant><variant code="К600КО" name="Стандарт Плюс"><sourcePrice>438000</sourcePrice><price>438000</price></variant><variant code="К600КО2" name="Стандарт"><priceOnRequest/></variant><variant code="К600КО2" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-quadro5b" category="barrel" checked="2027-01-02"><name>Квадро-баня «Луга» 5 или 5,5 м с боковым входом</name><sourceName>Квадро-баня 5+ с боковым входом</sourceName><url>https://lenkarkas.ru/catalog/kvadro-banya-5-s-bokovyim-vxodom.html</url><siteUrl>https://drevo.spb.ru/project/lk-quadro5b/</siteUrl><picture>https://lenkarkas.ru/img/quadro5b/1_sm.jpg</picture><description>длина 5 или 5,5 м, две и три секции</description><priceFrom>463700</priceFrom><variant code="К500Б" name="Стандарт"><sourcePrice>463700</sourcePrice><price>463700</price></variant><variant code="К500Б" name="Стандарт Плюс"><sourcePrice>469800</sourcePrice><price>469800</price></variant><variant code="К500Б2" name="Стандарт"><priceOnRequest/></variant><variant code="К500Б2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="К550Б" name="Стандарт"><sourcePrice>494200</sourcePrice><price>494200</price></variant><variant code="К550Б" name="Стандарт Плюс"><sourcePrice>499700</sourcePrice><price>499700</price></variant><variant code="К550Б2" name="Стандарт"><priceOnRequest/></variant><variant code="К550Б2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="К550Б3" name="Стандарт"><sourcePrice>506000</sourcePrice><price>506000</price></variant><variant code="К550Б3" name="Стандарт Плюс"><sourcePrice>512600</sourcePrice><price>512600</price></variant><variant code="К550Б4" name="Стандарт"><priceOnRequest/></variant><variant code="К550Б4" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-bochka4k" category="barrel" checked="2027-01-02"><name>Баня-бочка «Вереск» 4,5 или 5 м с крыльцом</name><sourceName>Баня-бочка 4+ с крыльцом</sourceName><url>https://lenkarkas.ru/catalog/banya-bochka-4-s-kryilczom.html</url><siteUrl>https://drevo.spb.ru/project/lk-bochka4k/</siteUrl><picture>https://lenkarkas.ru/img/bochka4k/1_sm.jpg</picture><description>длина 4,5 или 5 м, две и три секции</description><priceFrom>358600</priceFrom><variant code="Б450К" name="Стандарт"><sourcePrice>358600</sourcePrice><price>358600</price></variant><variant code="Б450К" name="Стандарт Плюс"><sourcePrice>364000</sourcePrice><price>364000</price></variant><variant code="Б450К2" name="Стандарт"><priceOnRequest/></variant><variant code="Б450К2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="Б500К" name="Стандарт"><sourcePrice>384100</sourcePrice><price>384100</price></variant><variant code="Б500К" name="Стандарт Плюс"><sourcePrice>389800</sourcePrice><price>389800</price></variant><variant code="Б500К2" name="Стандарт"><priceOnRequest/></variant><variant code="Б500К2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="Б500К3" name="Стандарт"><sourcePrice>415500</sourcePrice><price>415500</price></variant><variant code="Б500К3" name="Стандарт Плюс"><sourcePrice>421400</sourcePrice><price>421400</price></variant><variant code="Б500К4" name="Стандарт"><priceOnRequest/></variant><variant code="Б500К4" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-quadro5k" category="barrel" checked="2027-01-02"><name>Квадро-баня «Поляна» 5,5 или 6 м с крыльцом</name><sourceName>Квадро-баня 5+ с крыльцом</sourceName><url>https://lenkarkas.ru/catalog/kvadro-banya-5-s-kryilczom.html</url><siteUrl>https://drevo.spb.ru/project/lk-quadro5k/</siteUrl><picture>https://lenkarkas.ru/img/quadro5k/1_sm.jpg</picture><description>длина 5,5 или 6 м, три секции</description><priceFrom>453700</priceFrom><variant code="К550К" name="Стандарт"><sourcePrice>453700</sourcePrice><price>453700</price></variant><variant code="К550К" name="Стандарт Плюс"><sourcePrice>460500</sourcePrice><price>460500</price></variant><variant code="К550К2" name="Стандарт"><priceOnRequest/></variant><variant code="К550К2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="К600К" name="Стандарт"><sourcePrice>465700</sourcePrice><price>465700</price></variant><variant code="К600К" name="Стандарт Плюс"><sourcePrice>472700</sourcePrice><price>472700</price></variant><variant code="К600К2" name="Стандарт"><priceOnRequest/></variant><variant code="К600К2" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-bochka5ko" category="barrel" checked="2027-01-02"><name>Баня-бочка «Сосновка» 5,5 или 6 м с козырьком</name><sourceName>Баня-бочка 5+ с козырьком</sourceName><url>https://lenkarkas.ru/catalog/banya-bochka-5-s-kozyirkom.html</url><siteUrl>https://drevo.spb.ru/project/lk-bochka5ko/</siteUrl><picture>https://lenkarkas.ru/img/bochka5ko/1_sm.jpg</picture><description>длина 5,5 или 6 м, три секции</description><priceFrom>386900</priceFrom><variant code="Б550КО" name="Стандарт"><sourcePrice>386900</sourcePrice><price>386900</price></variant><variant code="Б550КО" name="Стандарт Плюс"><sourcePrice>399100</sourcePrice><price>399100</price></variant><variant code="Б550КО2" name="Стандарт"><priceOnRequest/></variant><variant code="Б550КО2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="Б600КО" name="Стандарт"><sourcePrice>397900</sourcePrice><price>397900</price></variant><variant code="Б600КО" name="Стандарт Плюс"><sourcePrice>410700</sourcePrice><price>410700</price></variant><variant code="Б600КО2" name="Стандарт"><priceOnRequest/></variant><variant code="Б600КО2" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-bochka5k" category="barrel" checked="2027-01-02"><name>Баня-бочка «Осина» 5,5 или 6 м с крыльцом</name><sourceName>Баня-бочка 5+ с крыльцом</sourceName><url>https://lenkarkas.ru/catalog/banya-bochka-5-s-kryilczom.html</url><siteUrl>https://drevo.spb.ru/project/lk-bochka5k/</siteUrl><picture>https://lenkarkas.ru/img/bochka5k/1_sm.jpg</picture><description>длина 5,5 или 6 м, три секции</description><priceFrom>426300</priceFrom><variant code="Б550К" name="Стандарт"><sourcePrice>426300</sourcePrice><price>426300</price></variant><variant code="Б550К" name="Стандарт Плюс"><sourcePrice>432600</sourcePrice><price>432600</price></variant><variant code="Б550К2" name="Стандарт"><priceOnRequest/></variant><variant code="Б550К2" name="Стандарт Плюс"><priceOnRequest/></variant><variant code="Б600К" name="Стандарт"><sourcePrice>437500</sourcePrice><price>437500</price></variant><variant code="Б600К" name="Стандарт Плюс"><sourcePrice>444000</sourcePrice><price>444000</price></variant><variant code="Б600К2" name="Стандарт"><priceOnRequest/></variant><variant code="Б600К2" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-quadro6b" category="barrel" checked="2027-01-02"><name>Квадро-баня «Карелия» 6 м с боковым входом</name><sourceName>Квадро-баня 6 с боковым входом</sourceName><url>https://lenkarkas.ru/catalog/kvadro-banya-6-s-bokovyim-vxodom.html</url><siteUrl>https://drevo.spb.ru/project/lk-quadro6b/</siteUrl><picture>https://lenkarkas.ru/img/quadro6b/1_sm.jpg</picture><description>длина 6 метров, три секции</description><priceFrom>517800</priceFrom><variant code="К600Б" name="Стандарт"><sourcePrice>517800</sourcePrice><price>517800</price></variant><variant code="К600Б" name="Стандарт Плюс"><sourcePrice>524800</sourcePrice><price>524800</price></variant><variant code="К600Б2" name="Стандарт"><priceOnRequest/></variant><variant code="К600Б2" name="Стандарт Плюс"><priceOnRequest/></variant></offer>
-<offer id="lk-140" category="barrel" checked="2027-01-02"><name>Баня-бочка «Ладья» 3,5 или 4 м с крыльцом</name><sourceName>Баня Викинг 3+ с крыльцом</sourceName><url>https://lenkarkas.ru/catalog/banya-viking-3-s-kryilczom.html</url><siteUrl>https://drevo.spb.ru/project/lk-140/</siteUrl><picture>https://lenkarkas.ru/img/viking3k/1_sm.jpg</picture><description>длина 3,5 или 4 м, две секции</description><plan>https://lenkarkas.ru/img/viking3k/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking3k/p2-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking3k/p3-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking3k/p4-1_sm.jpg</plan><priceOnRequest/><variant code="В350К" name="Стандарт"><priceOnRequest/></variant><variant code="В350К2" name="Стандарт"><priceOnRequest/></variant><variant code="В400К" name="Стандарт"><priceOnRequest/></variant><variant code="В400К2" name="Стандарт"><priceOnRequest/></variant></offer>
-<offer id="lk-142" category="barrel" checked="2027-01-02"><name>Баня-бочка «Ладья» 4,5 или 5 м с крыльцом</name><sourceName>Баня Викинг 4+ с крыльцом</sourceName><url>https://lenkarkas.ru/catalog/banya-viking-4-s-kryilczom.html</url><siteUrl>https://drevo.spb.ru/project/lk-142/</siteUrl><picture>https://lenkarkas.ru/img/viking4k/1_sm.jpg</picture><description>длина 4,5 или 5 м, две и три секции</description><plan>https://lenkarkas.ru/img/viking4k/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking4k/p2-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking4k/p3-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking4k/p4-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking4k/p5-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking4k/p6-1_sm.jpg</plan><priceOnRequest/><variant code="В450К" name="Стандарт"><priceOnRequest/></variant><variant code="В450К2" name="Стандарт"><priceOnRequest/></variant><variant code="В500К" name="Стандарт"><priceOnRequest/></variant><variant code="В500К2" name="Стандарт"><priceOnRequest/></variant><variant code="В500К3" name="Стандарт"><priceOnRequest/></variant><variant code="В500К4" name="Стандарт"><priceOnRequest/></variant></offer>
-<offer id="lk-145" category="barrel" checked="2027-01-02"><name>Баня-бочка «Ладья» 4 или 4,5 м с боковым входом</name><sourceName>Баня Викинг 4+ с боковым входом</sourceName><url>https://lenkarkas.ru/catalog/banya-viking-4-s-bokovyim-vxodom.html</url><siteUrl>https://drevo.spb.ru/project/lk-145/</siteUrl><picture>https://lenkarkas.ru/img/viking4b/1_sm.jpg</picture><description>длина 4 или 4,5 м, две секции</description><plan>https://lenkarkas.ru/img/viking4b/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking4b/p2-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking4b/p3-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking4b/p4-1_sm.jpg</plan><priceOnRequest/><variant code="В400Б" name="Стандарт"><priceOnRequest/></variant><variant code="В400Б2" name="Стандарт"><priceOnRequest/></variant><variant code="В450Б" name="Стандарт"><priceOnRequest/></variant><variant code="В450Б2" name="Стандарт"><priceOnRequest/></variant></offer>
-<offer id="lk-146" category="barrel" checked="2027-01-02"><name>Баня-бочка «Ладья» 5 или 5,5 м с боковым входом</name><sourceName>Баня Викинг 5+ с боковым входом</sourceName><url>https://lenkarkas.ru/catalog/banya-viking-5-s-bokovyim-vxodom.html</url><siteUrl>https://drevo.spb.ru/project/lk-146/</siteUrl><picture>https://lenkarkas.ru/img/viking5b/1_sm.jpg</picture><description>длина 5 или 5,5 м, две и три секции</description><plan>https://lenkarkas.ru/img/viking5b/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking5b/p2-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking5b/p3-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking5b/p4-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking5b/p5-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking5b/p6-1_sm.jpg</plan><priceOnRequest/><variant code="В500Б" name="Стандарт"><priceOnRequest/></variant><variant code="В500Б2" name="Стандарт"><priceOnRequest/></variant><variant code="В550Б" name="Стандарт"><priceOnRequest/></variant><variant code="В550Б2" name="Стандарт"><priceOnRequest/></variant><variant code="В550Б3" name="Стандарт"><priceOnRequest/></variant><variant code="В550Б4" name="Стандарт"><priceOnRequest/></variant></offer>
-<offer id="lk-144" category="barrel" checked="2027-01-02"><name>Баня-бочка «Ладья» 5,5 или 6 м с крыльцом</name><sourceName>Баня Викинг 5+ с крыльцом</sourceName><url>https://lenkarkas.ru/catalog/banya-viking-5-s-kryilczom.html</url><siteUrl>https://drevo.spb.ru/project/lk-144/</siteUrl><picture>https://lenkarkas.ru/img/viking5k/1_sm.jpg</picture><description>длина 5,5 или 6 м, три секции</description><plan>https://lenkarkas.ru/img/viking5k/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking5k/p2-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking5k/p3-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking5k/p4-1_sm.jpg</plan><priceOnRequest/><variant code="В550К" name="Стандарт"><priceOnRequest/></variant><variant code="В550К2" name="Стандарт"><priceOnRequest/></variant><variant code="В600К" name="Стандарт"><priceOnRequest/></variant><variant code="В600К2" name="Стандарт"><priceOnRequest/></variant></offer>
-<offer id="lk-147" category="barrel" checked="2027-01-02"><name>Баня-бочка «Ладья» 6 м с боковым входом</name><sourceName>Баня Викинг 6 с боковым входом</sourceName><url>https://lenkarkas.ru/catalog/banya-viking-6-s-bokovyim-vxodom.html</url><siteUrl>https://drevo.spb.ru/project/lk-147/</siteUrl><picture>https://lenkarkas.ru/img/viking6b/1_sm.jpg</picture><description>длина 6 метров, три секции</description><plan>https://lenkarkas.ru/img/viking6b/p1-1_sm.jpg</plan><plan>https://lenkarkas.ru/img/viking6b/p2-1_sm.jpg</plan><priceOnRequest/><variant code="В600Б" name="Стандарт"><priceOnRequest/></variant><variant code="В600Б2" name="Стандарт"><priceOnRequest/></variant></offer>
+  <offer id="lk-273" category="house" checked="2027-01-02">
+    <name>Каркасный дом «Линдулово» 54 м²</name>
+    <sourceName>Дом Ясень 54</sourceName>
+    <url>https://lenkarkas.ru/catalog/seriya-yasen/dom-yasen-54.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-273/</siteUrl>
+    <picture>https://lenkarkas.ru/img/yasen01/1_sm.jpg</picture>
+    <description>размеры застройки 11 × 12 м, тёплая площадь 54 м²</description>
+    <area>54</area>
+    <tag>winter</tag>
+    <tag>guest</tag>
+    <plan>https://lenkarkas.ru/img/yasen01/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/yasen01/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="Я54" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Я54" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Я54" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-274" category="house" checked="2027-01-02">
+    <name>Каркасный дом «Рощино» 77 м²</name>
+    <sourceName>Дом Ясень 77</sourceName>
+    <url>https://lenkarkas.ru/catalog/seriya-yasen/dom-yasen-77.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-274/</siteUrl>
+    <picture>https://lenkarkas.ru/img/yasen02/1_sm.jpg</picture>
+    <description>размеры застройки 12 × 14 м, тёплая площадь 77 м²</description>
+    <area>77</area>
+    <tag>winter</tag>
+    <plan>https://lenkarkas.ru/img/yasen02/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/yasen02/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="Я77" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Я77" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Я77" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-275" category="house" checked="2027-01-02">
+    <name>Каркасный дом «Каменка» 92 м²</name>
+    <sourceName>Дом Ясень 92</sourceName>
+    <url>https://lenkarkas.ru/catalog/seriya-yasen/dom-yasen-92.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-275/</siteUrl>
+    <picture>https://lenkarkas.ru/img/yasen03/1_sm.jpg</picture>
+    <description>размеры застройки 12 × 16 м, тёплая площадь 92 м²</description>
+    <area>92</area>
+    <tag>winter</tag>
+    <plan>https://lenkarkas.ru/img/yasen03/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/yasen03/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="Я92" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Я92" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Я92" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-282" category="house" checked="2027-01-02">
+    <name>Каркасный дом «Лосево» 57 м²</name>
+    <sourceName>Дом Чехов 57</sourceName>
+    <url>https://lenkarkas.ru/catalog/seriya-chexov/dom-chexov-57.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-282/</siteUrl>
+    <picture>https://lenkarkas.ru/img/chehov01/1_sm.jpg</picture>
+    <description>размеры застройки 11 × 12 м, тёплая площадь 57 м²</description>
+    <area>57</area>
+    <tag>winter</tag>
+    <tag>guest</tag>
+    <plan>https://lenkarkas.ru/img/chehov01/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/chehov01/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="Ч57" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ч57" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ч57" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-283" category="house" checked="2027-01-02">
+    <name>Каркасный дом «Коробицыно» 78 м²</name>
+    <sourceName>Дом Чехов 78</sourceName>
+    <url>https://lenkarkas.ru/catalog/seriya-chexov/dom-chexov-78.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-283/</siteUrl>
+    <picture>https://lenkarkas.ru/img/chehov02/1_sm.jpg</picture>
+    <description>размеры застройки 13 × 12 м, тёплая площадь 78 м²</description>
+    <area>78</area>
+    <tag>winter</tag>
+    <plan>https://lenkarkas.ru/img/chehov02/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/chehov02/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="Ч78" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ч78" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ч78" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-284" category="house" checked="2027-01-02">
+    <name>Каркасный дом «Приозерск» 102 м²</name>
+    <sourceName>Дом Чехов 102</sourceName>
+    <url>https://lenkarkas.ru/catalog/seriya-chexov/dom-chexov-102.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-284/</siteUrl>
+    <picture>https://lenkarkas.ru/img/chehov03/1_sm.jpg</picture>
+    <description>размеры застройки 13 × 16 м, тёплая площадь 102 м²</description>
+    <area>102</area>
+    <tag>winter</tag>
+    <plan>https://lenkarkas.ru/img/chehov03/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/chehov03/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="Ч102" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ч102" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ч102" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-214" category="house" checked="2027-01-02">
+    <name>Барнхаус «Мыс» 74 или 84 м²</name>
+    <sourceName>Янтарный 74-Т</sourceName>
+    <url>https://lenkarkas.ru/catalog/seriya-yantarnyij/yantarnyij-74-t.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-214/</siteUrl>
+    <picture>https://lenkarkas.ru/img/yantarniy74t/1_sm.jpg</picture>
+    <description>размеры 10 × 12 м, тёплая площадь 74 или 84 м²</description>
+    <area>74</area>
+    <tag>winter</tag>
+    <tag>barn</tag>
+    <plan>https://lenkarkas.ru/img/yantarniy74t/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/yantarniy74t/p1-2_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/yantarniy74t/p2-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/yantarniy74t/p2-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="Ян74-Т" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ян74-Т" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ян74-Т" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ян84-Т" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ян84-Т" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ян84-Т" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-222" category="house" checked="2027-01-02">
+    <name>Каркасный дом «Суходолье» 83 м²</name>
+    <sourceName>Дом Август 83</sourceName>
+    <url>https://lenkarkas.ru/catalog/seriya-avgust/dom-avgust-83.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-222/</siteUrl>
+    <picture>https://lenkarkas.ru/img/august83/1_sm.jpg</picture>
+    <description>размеры застройки 13 × 12 м, тёплая площадь 83 м²</description>
+    <area>83</area>
+    <tag>winter</tag>
+    <plan>https://lenkarkas.ru/img/august83/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/august83/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="А83" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А83" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А83" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-254" category="house" checked="2027-01-02">
+    <name>Каркасный дом «Токсово» 65 м²</name>
+    <sourceName>Дом Март 65</sourceName>
+    <url>https://lenkarkas.ru/catalog/seriya-mart/dom-mart-65.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-254/</siteUrl>
+    <picture>https://lenkarkas.ru/img/mart65/1_sm.jpg</picture>
+    <description>размеры 9 × 11 м, тёплая площадь 65 м²</description>
+    <area>65</area>
+    <tag>winter</tag>
+    <tag>guest</tag>
+    <plan>https://lenkarkas.ru/img/mart65/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/mart65/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="М65" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="М65" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="М65" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-260" category="guest" checked="2027-01-02">
+    <name>Дачный каркасный дом «Орехово» 35 м²</name>
+    <sourceName>Дачный дом Август 35-0</sourceName>
+    <url>https://lenkarkas.ru/catalog/dachnyij-dom-avgust-35-0.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-260/</siteUrl>
+    <picture>https://lenkarkas.ru/img/august35-0/1_sm.jpg</picture>
+    <description>мини-дом, жилая площадь 35 м²</description>
+    <area>35</area>
+    <tag>guest</tag>
+    <plan>https://lenkarkas.ru/img/august35-0/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/august35-0/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="А35" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А35" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А35" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-263" category="guest" checked="2027-01-02">
+    <name>Двухэтажный А-фрейм «Склон» 43 м²</name>
+    <sourceName>А-фрейм 43-54</sourceName>
+    <url>https://lenkarkas.ru/catalog/a-frejm-43-54.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-263/</siteUrl>
+    <picture>https://lenkarkas.ru/img/aframe43-54/1_sm.jpg</picture>
+    <description>размеры застройки 6 × 9 м, тёплая площадь 43 м²</description>
+    <area>43</area>
+    <tag>guest</tag>
+    <tag>aframe</tag>
+    <plan>https://lenkarkas.ru/img/aframe43-54/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/aframe43-54/p1-2_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/aframe43-54/p1-3_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/aframe43-54/p1-4_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="АF43-54" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="АF43-54" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="АF43-54" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-87" category="guest" checked="2027-01-02">
+    <name>Дачный барнхаус «Сиверский» 33 м²</name>
+    <sourceName>Барнхаус Янтарный 33</sourceName>
+    <url>https://lenkarkas.ru/catalog/seriya-yantarnyij/barnxaus-yantarnyij-6x9.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-87/</siteUrl>
+    <picture>https://lenkarkas.ru/img/yantarniy33-49/1_sm.jpg</picture>
+    <description>размер 6 × 9 м, тёплая площадь 33 м²</description>
+    <area>33</area>
+    <tag>guest</tag>
+    <tag>barn</tag>
+    <plan>https://lenkarkas.ru/img/yantarniy33-49/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/yantarniy33-49/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="ЯК33-69" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="ЯК33-69" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="ЯК33-69" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-261" category="guest" checked="2027-01-02">
+    <name>Гостевой каркасный дом «Курорт» 42 м²</name>
+    <sourceName>Дачный дом Август 42-57</sourceName>
+    <url>https://lenkarkas.ru/catalog/dachnyij-dom-avgust-42-57.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-261/</siteUrl>
+    <picture>https://lenkarkas.ru/img/august42-57/1_sm.jpg</picture>
+    <description>мини-дом, жилая площадь 42 м²</description>
+    <area>42</area>
+    <tag>guest</tag>
+    <plan>https://lenkarkas.ru/img/august42-57/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/august42-57/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="А35" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А35" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А35" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-259" category="guest" checked="2027-01-02">
+    <name>Дачный мини-дом «Брусника» 26 м²</name>
+    <sourceName>Дачный дом Август 26-0</sourceName>
+    <url>https://lenkarkas.ru/catalog/dachnyij-dom-avgust-26-0.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-259/</siteUrl>
+    <picture>https://lenkarkas.ru/img/august26-0/1_sm.jpg</picture>
+    <description>мини-дом, жилая площадь 26 м²</description>
+    <area>26</area>
+    <tag>guest</tag>
+    <plan>https://lenkarkas.ru/img/august26-0/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/august26-0/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="А35" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А35" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А35" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-262" category="guest" checked="2027-01-02">
+    <name>Каркасный мини-дом «Черника» 12 м²</name>
+    <sourceName>Дачный мини-дом Ятарный 12-0</sourceName>
+    <url>https://lenkarkas.ru/catalog/seriya-yantarnyij/dachnyij-mini-dom-barn-12-0.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-262/</siteUrl>
+    <picture>https://lenkarkas.ru/img/yantarniy12-0/1_sm.jpg</picture>
+    <description>мини-дом, жилая площадь 12 м²</description>
+    <area>12</area>
+    <tag>guest</tag>
+    <plan>https://lenkarkas.ru/img/yantarniy12-0/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/yantarniy12-0/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="А35" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А35" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А35" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-215" category="stationary" checked="2027-01-02">
+    <name>Дом-баня «Кедровый» 47 м² с антресолью</name>
+    <sourceName>Янтарный 47 - Баня-дом</sourceName>
+    <url>https://lenkarkas.ru/catalog/seriya-yantarnyij/yantarnyij-47-banya-dom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-215/</siteUrl>
+    <picture>https://lenkarkas.ru/img/yantarniy47banya/1_sm.jpg</picture>
+    <description>размеры 6 × 9 м, тёплая площадь 47 м²</description>
+    <area>47</area>
+    <tag>guest</tag>
+    <tag>barn</tag>
+    <plan>https://lenkarkas.ru/img/yantarniy47banya/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/yantarniy47banya/p1-2_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/yantarniy47banya/p1-3_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/yantarniy47banya/p1-4_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="Ян47Б" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ян47Б" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ян47Б" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-268" category="stationary" checked="2027-01-02">
+    <name>Каркасная баня «Плесо» 19 м² с крыльцом</name>
+    <sourceName>Баня Соната 400</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-sonata-400.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-268/</siteUrl>
+    <picture>https://lenkarkas.ru/img/sonata400/1_sm.jpg</picture>
+    <description>с крыльцом площадью 6 м², тёплая площадь 19 м2</description>
+    <area>19</area>
+    <plan>https://lenkarkas.ru/img/sonata400/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/sonata400/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="А35" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А35" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А35" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-266" category="stationary" checked="2027-01-02">
+    <name>Каркасная баня «Плесо» 19 м² с верандой</name>
+    <sourceName>Баня Соната 400+</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-sonata-400-plus.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-266/</siteUrl>
+    <picture>https://lenkarkas.ru/img/sonata400v/1_sm.jpg</picture>
+    <description>с верандой 11 м², тёплая площадь 19 м2</description>
+    <area>19</area>
+    <priceOnRequest/>
+    <variant code="С400В" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С400В" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С400В" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С400В2" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С400В2" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С400В2" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-267" category="stationary" checked="2027-01-02">
+    <name>Каркасная баня «Запрудье» 23 м² с крыльцом и террасой</name>
+    <sourceName>Баня Соната 500</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-sonata-500.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-267/</siteUrl>
+    <picture>https://lenkarkas.ru/img/sonata500/1_sm.jpg</picture>
+    <description>с крыльцом и террасой, тёплая площадь 23 м²</description>
+    <area>23</area>
+    <tag>terrace</tag>
+    <plan>https://lenkarkas.ru/img/sonata500/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/sonata500/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="А45" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А45" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="А45" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-269" category="stationary" checked="2027-01-02">
+    <name>Каркасная баня «Запрудье» 23 м² с верандой и террасой</name>
+    <sourceName>Баня Соната 500+</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-sonata-500-plus.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-269/</siteUrl>
+    <picture>https://lenkarkas.ru/img/sonata500v/1_sm.jpg</picture>
+    <description>с верандой и террасой, тёплая площадь 23 м²</description>
+    <area>23</area>
+    <tag>terrace</tag>
+    <plan>https://lenkarkas.ru/img/sonata500v/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/sonata500v/p1-2_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/sonata500v/p2-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/sonata500v/p2-2_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/sonata500v/p3-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/sonata500v/p3-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="С500" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С500" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С500" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С5002" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С5002" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С5002" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С5003" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С5003" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С5003" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-270" category="stationary" checked="2027-01-02">
+    <name>Каркасная баня «Кивиниеми» 43 м² с террасой</name>
+    <sourceName>Баня Соната 650</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-sonata-650.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-270/</siteUrl>
+    <picture>https://lenkarkas.ru/img/sonata650/1_sm.jpg</picture>
+    <description>с крыльцом и террасой, тёплая площадь 43 м²</description>
+    <area>43</area>
+    <tag>terrace</tag>
+    <plan>https://lenkarkas.ru/img/sonata650/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/sonata650/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="С650" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С650" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="С650" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-201" category="stationary" checked="2027-01-02">
+    <name>Баня-барнхаус «Остров» 27 м²</name>
+    <sourceName>Янтарный 27 - Баня</sourceName>
+    <url>https://lenkarkas.ru/catalog/seriya-yantarnyij/banya-yantarnaya-5x9.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-201/</siteUrl>
+    <picture>https://lenkarkas.ru/img/yantarniy27banya/1_sm.jpg</picture>
+    <description>размеры 5 × 9 м, тёплая площадь 27 м²</description>
+    <area>27</area>
+    <tag>barn</tag>
+    <plan>https://lenkarkas.ru/img/yantarniy27banya/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/yantarniy27banya/p1-2_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="Ян27Б" name="Теплый контур">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ян27Б" name="Под ключ">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Ян27Б" name="Под ключ Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-271" category="stationary" checked="2027-01-02">
+    <name>Каркасная баня «Шхеры» с верандой и террасой</name>
+    <sourceName>Баня Соната 650+</sourceName>
+    <url>https://lenkarkas.ru/catalog/karkasnie-bani/</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-271/</siteUrl>
+    <picture>https://lenkarkas.ru/img/sonata500v/1_sm.jpg</picture>
+    <description>веранда и терраса</description>
+    <tag>terrace</tag>
+    <listingOnly/>
+    <priceOnRequest/>
+  </offer>
+  <offer id="lk-barnoptima" category="mobile" checked="2027-01-02">
+    <name>Мобильная каркасная баня «Ладога» 6 м</name>
+    <sourceName>Мобильная баня Барн Оптима</sourceName>
+    <url>https://lenkarkas.ru/catalog/mobilnaya-banya-barn-optima.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-barnoptima/</siteUrl>
+    <picture>https://lenkarkas.ru/img/barnoptima/1_sm.jpg</picture>
+    <description>длина 6 метров, три секции</description>
+    <priceFrom>1462000</priceFrom>
+    <variant code="Б660" name="Стандарт">
+      <sourcePrice>1462000</sourcePrice>
+      <price>1462000</price>
+    </variant>
+    <variant code="Б660" name="Премиум">
+      <sourcePrice>1923000</sourcePrice>
+      <price>1923000</price>
+    </variant>
+    <variant code="Б660" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б760" name="Стандарт">
+      <sourcePrice>1682000</sourcePrice>
+      <price>1682000</price>
+    </variant>
+    <variant code="Б760" name="Премиум">
+      <sourcePrice>2213000</sourcePrice>
+      <price>2213000</price>
+    </variant>
+    <variant code="Б760" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-barnsmart" category="mobile" checked="2027-01-02">
+    <name>Мобильная каркасная баня «Сосна» 4,5 м</name>
+    <sourceName>Мобильная баня Барн Смарт</sourceName>
+    <url>https://lenkarkas.ru/catalog/mobilnaya-banya-barn-smart.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-barnsmart/</siteUrl>
+    <picture>https://lenkarkas.ru/img/barnsmart/1_sm.jpg</picture>
+    <description>длина 4,5 метров, две секции</description>
+    <priceFrom>953000</priceFrom>
+    <variant code="Б450" name="Стандарт">
+      <sourcePrice>953000</sourcePrice>
+      <price>953000</price>
+    </variant>
+    <variant code="Б450" name="Премиум">
+      <sourcePrice>1253000</sourcePrice>
+      <price>1253000</price>
+    </variant>
+    <variant code="Б450" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-korundsmart" category="mobile" checked="2027-01-02">
+    <name>Мобильная каркасная баня «Роща» 4,5 м</name>
+    <sourceName>Мобильная баня Корунд Смарт</sourceName>
+    <url>https://lenkarkas.ru/catalog/mobilnaya-banya-korund-smart.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-korundsmart/</siteUrl>
+    <picture>https://lenkarkas.ru/img/korundsmart/1_sm.jpg</picture>
+    <description>длина 4,5 метра, две секции</description>
+    <priceFrom>984000</priceFrom>
+    <variant code="К450" name="Базовая">
+      <sourcePrice>984000</sourcePrice>
+      <price>984000</price>
+    </variant>
+    <variant code="К450" name="Премиум">
+      <sourcePrice>1290000</sourcePrice>
+      <price>1290000</price>
+    </variant>
+    <variant code="К450" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-korundoptima" category="mobile" checked="2027-01-02">
+    <name>Мобильная каркасная баня «Свирь» 6,3–7,3 м</name>
+    <sourceName>Мобильная баня Корунд Оптима</sourceName>
+    <url>https://lenkarkas.ru/catalog/mobilnaya-banya-korund-optima.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-korundoptima/</siteUrl>
+    <picture>https://lenkarkas.ru/img/korundoptima/1_sm.jpg</picture>
+    <description>длина от 6,3 до 7,3 метров, три или четыре секции</description>
+    <priceFrom>1407000</priceFrom>
+    <variant code="К630" name="Базовая">
+      <sourcePrice>1407000</sourcePrice>
+      <price>1407000</price>
+    </variant>
+    <variant code="К630" name="Премиум">
+      <sourcePrice>1850000</sourcePrice>
+      <price>1850000</price>
+    </variant>
+    <variant code="К630" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К730" name="Базовая">
+      <sourcePrice>1627000</sourcePrice>
+      <price>1627000</price>
+    </variant>
+    <variant code="К730" name="Премиум">
+      <sourcePrice>2140000</sourcePrice>
+      <price>2140000</price>
+    </variant>
+    <variant code="К730" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-barnbasis" category="mobile" checked="2027-01-02">
+    <name>Мобильная каркасная баня «Вуокса» 8 м</name>
+    <sourceName>Мобильная баня Барн Базис</sourceName>
+    <url>https://lenkarkas.ru/catalog/mobilnaya-banya-barn-bazis.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-barnbasis/</siteUrl>
+    <picture>https://lenkarkas.ru/img/barnbasis/1_sm.jpg</picture>
+    <description>длина 8 метров, четыре секции</description>
+    <priceFrom>2328000</priceFrom>
+    <variant code="ББ800" name="Стандарт">
+      <sourcePrice>2328000</sourcePrice>
+      <price>2328000</price>
+    </variant>
+    <variant code="ББ800" name="Премиум">
+      <sourcePrice>3062000</sourcePrice>
+      <price>3062000</price>
+    </variant>
+    <variant code="ББ800" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-korundclassik" category="mobile" checked="2027-01-02">
+    <name>Мобильная каркасная баня «Ольха» с предбанником</name>
+    <sourceName>Мобильная баня Корунд Классик</sourceName>
+    <url>https://lenkarkas.ru/catalog/mobilnaya-banya-korund-klassik.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-korundclassik/</siteUrl>
+    <picture>https://lenkarkas.ru/img/korundclassik/1_sm.jpg</picture>
+    <description>две секции - парная и предбанник</description>
+    <priceFrom>969000</priceFrom>
+    <variant code="К450" name="Базовая">
+      <sourcePrice>969000</sourcePrice>
+      <price>969000</price>
+    </variant>
+    <variant code="К450" name="Премиум">
+      <sourcePrice>1275000</sourcePrice>
+      <price>1275000</price>
+    </variant>
+    <variant code="К450" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К550" name="Базовая">
+      <sourcePrice>1181000</sourcePrice>
+      <price>1181000</price>
+    </variant>
+    <variant code="К550" name="Премиум">
+      <sourcePrice>1553000</sourcePrice>
+      <price>1553000</price>
+    </variant>
+    <variant code="К550" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-korundclassikplus" category="mobile" checked="2027-01-02">
+    <name>Мобильная каркасная баня «Липа» с моечной</name>
+    <sourceName>Мобильная баня Корунд Классик Плюс</sourceName>
+    <url>https://lenkarkas.ru/catalog/mobilnaya-banya-korund-klassik-plyus.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-korundclassikplus/</siteUrl>
+    <picture>https://lenkarkas.ru/img/korundclassikplus/1_sm.jpg</picture>
+    <description>три секции - парная, помывочная и комната отдыха</description>
+    <priceFrom>1329000</priceFrom>
+    <variant code="К620" name="Базовая">
+      <sourcePrice>1329000</sourcePrice>
+      <price>1329000</price>
+    </variant>
+    <variant code="К620" name="Премиум">
+      <sourcePrice>1748000</sourcePrice>
+      <price>1748000</price>
+    </variant>
+    <variant code="К620" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К700" name="Базовая">
+      <sourcePrice>1499000</sourcePrice>
+      <price>1499000</price>
+    </variant>
+    <variant code="К700" name="Премиум">
+      <sourcePrice>1971000</sourcePrice>
+      <price>1971000</price>
+    </variant>
+    <variant code="К700" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-korundmodul" category="mobile" checked="2027-01-02">
+    <name>Модульная баня «Онега» с крытой верандой</name>
+    <sourceName>Модульная баня Корунд Модуль</sourceName>
+    <url>https://lenkarkas.ru/catalog/modulnaya-banya-korund-modul.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-korundmodul/</siteUrl>
+    <picture>https://lenkarkas.ru/img/korundmodul/1_sm.jpg</picture>
+    <description>просторное решение с крытой верандой</description>
+    <priceFrom>3397000</priceFrom>
+    <variant code="КБ01" name="Базовая">
+      <sourcePrice>3397000</sourcePrice>
+      <price>3397000</price>
+    </variant>
+    <variant code="КБ01" name="Премиум">
+      <sourcePrice>4468000</sourcePrice>
+      <price>4468000</price>
+    </variant>
+    <variant code="КБ01" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+    <variant code="КБ02" name="Базовая">
+      <sourcePrice>4230000</sourcePrice>
+      <price>4230000</price>
+    </variant>
+    <variant code="КБ02" name="Премиум">
+      <sourcePrice>5563000</sourcePrice>
+      <price>5563000</price>
+    </variant>
+    <variant code="КБ02" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-korundbasis" category="mobile" checked="2027-01-02">
+    <name>Мобильная каркасная баня «Валаам» с панорамным остеклением</name>
+    <sourceName>Мобильная баня Корунд Базис</sourceName>
+    <url>https://lenkarkas.ru/catalog/mobilnaya-banya-korund-bazis.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-korundbasis/</siteUrl>
+    <picture>https://lenkarkas.ru/img/korundbasis/1_sm.jpg</picture>
+    <description>две или три секции с панорамным остеклением</description>
+    <priceFrom>1857000</priceFrom>
+    <variant code="КБ01" name="Базовая">
+      <sourcePrice>1857000</sourcePrice>
+      <price>1857000</price>
+    </variant>
+    <variant code="КБ01" name="Премиум">
+      <sourcePrice>2442000</sourcePrice>
+      <price>2442000</price>
+    </variant>
+    <variant code="КБ01" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+    <variant code="КБ02" name="Базовая">
+      <sourcePrice>1872000</sourcePrice>
+      <price>1872000</price>
+    </variant>
+    <variant code="КБ02" name="Премиум">
+      <sourcePrice>2457000</sourcePrice>
+      <price>2457000</price>
+    </variant>
+    <variant code="КБ02" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+    <variant code="КБ03" name="Базовая">
+      <sourcePrice>2206000</sourcePrice>
+      <price>2206000</price>
+    </variant>
+    <variant code="КБ03" name="Премиум">
+      <sourcePrice>2902000</sourcePrice>
+      <price>2902000</price>
+    </variant>
+    <variant code="КБ03" name="Премиум +">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-bochka2ko" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Капля» 2,5 или 3 м с козырьком</name>
+    <sourceName>Баня-бочка 2+ с козырьком</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-bochka-2-plus-s-kozirkom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-bochka2ko/</siteUrl>
+    <picture>https://lenkarkas.ru/img/bochka2ko/1_sm.jpg</picture>
+    <description>длина 2,5 или 3 м, одна секция</description>
+    <priceFrom>229500</priceFrom>
+    <variant code="Б250КО" name="Стандарт">
+      <sourcePrice>229500</sourcePrice>
+      <price>229500</price>
+    </variant>
+    <variant code="Б250КО" name="Стандарт Плюс">
+      <sourcePrice>235800</sourcePrice>
+      <price>235800</price>
+    </variant>
+    <variant code="Б300КО" name="Стандарт">
+      <sourcePrice>254200</sourcePrice>
+      <price>254200</price>
+    </variant>
+    <variant code="Б300КО" name="Стандарт Плюс">
+      <sourcePrice>260700</sourcePrice>
+      <price>260700</price>
+    </variant>
+  </offer>
+  <offer id="lk-bochka2k" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Иней» 2,5 или 3 м с крыльцом</name>
+    <sourceName>Баня-бочка 2+ с крыльцом</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-bochka-2-s-kryilczom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-bochka2k/</siteUrl>
+    <picture>https://lenkarkas.ru/img/bochka2k/1_sm.jpg</picture>
+    <description>длина 2,5 или 3 м, одна секция</description>
+    <priceFrom>265600</priceFrom>
+    <variant code="Б250К" name="Стандарт">
+      <sourcePrice>265600</sourcePrice>
+      <price>265600</price>
+    </variant>
+    <variant code="Б250К" name="Стандарт Плюс">
+      <sourcePrice>269200</sourcePrice>
+      <price>269200</price>
+    </variant>
+    <variant code="Б300К" name="Стандарт">
+      <sourcePrice>290700</sourcePrice>
+      <price>290700</price>
+    </variant>
+    <variant code="Б300К" name="Стандарт Плюс">
+      <sourcePrice>294200</sourcePrice>
+      <price>294200</price>
+    </variant>
+  </offer>
+  <offer id="lk-bochka3ko" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Луч» 3,5 или 4 м с козырьком</name>
+    <sourceName>Баня-бочка 3+ с козырьком</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-bochka-3-s-kozyirkom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-bochka3ko/</siteUrl>
+    <picture>https://lenkarkas.ru/img/bochka3ko/1_sm.jpg</picture>
+    <description>длина 3,5 или 4 м, две секции</description>
+    <priceFrom>294800</priceFrom>
+    <variant code="Б350КО" name="Стандарт">
+      <sourcePrice>294800</sourcePrice>
+      <price>294800</price>
+    </variant>
+    <variant code="Б350КО" name="Стандарт Плюс">
+      <sourcePrice>304200</sourcePrice>
+      <price>304200</price>
+    </variant>
+    <variant code="Б350КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б350КО2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б400КО" name="Стандарт">
+      <sourcePrice>304900</sourcePrice>
+      <price>304900</price>
+    </variant>
+    <variant code="Б400КО" name="Стандарт Плюс">
+      <sourcePrice>314600</sourcePrice>
+      <price>314600</price>
+    </variant>
+    <variant code="Б400КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б400КО2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-quadro3k" category="barrel" checked="2027-01-02">
+    <name>Квадро-баня «Пихта» 3,5 или 4 м с крыльцом</name>
+    <sourceName>Квадро-баня 3+ с крыльцом</sourceName>
+    <url>https://lenkarkas.ru/catalog/kvadro-banya-3-s-kryilczom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-quadro3k/</siteUrl>
+    <picture>https://lenkarkas.ru/img/quadro3k/1_sm.jpg</picture>
+    <description>длина 3,5 или 4 м, две секции</description>
+    <priceFrom>352900</priceFrom>
+    <variant code="К350К" name="Стандарт">
+      <sourcePrice>352900</sourcePrice>
+      <price>352900</price>
+    </variant>
+    <variant code="К350К" name="Стандарт Плюс">
+      <sourcePrice>358100</sourcePrice>
+      <price>358100</price>
+    </variant>
+    <variant code="К350К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К350К2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К400К" name="Стандарт">
+      <sourcePrice>363600</sourcePrice>
+      <price>363600</price>
+    </variant>
+    <variant code="К400К" name="Стандарт Плюс">
+      <sourcePrice>369100</sourcePrice>
+      <price>369100</price>
+    </variant>
+    <variant code="К400К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К400К2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-quadro3ko" category="barrel" checked="2027-01-02">
+    <name>Квадро-баня «Грань» 3,5 или 4 м с козырьком</name>
+    <sourceName>Квадро-баня 3+ с козырьком</sourceName>
+    <url>https://lenkarkas.ru/catalog/kvadro-banya-3-s-kozyirkom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-quadro3ko/</siteUrl>
+    <picture>https://lenkarkas.ru/img/quadro3ko/1_sm.jpg</picture>
+    <description>длина 3,5 или 4 м, две секции</description>
+    <priceFrom>313100</priceFrom>
+    <variant code="К350КО" name="Стандарт">
+      <sourcePrice>313100</sourcePrice>
+      <price>313100</price>
+    </variant>
+    <variant code="К350КО" name="Стандарт Плюс">
+      <sourcePrice>323200</sourcePrice>
+      <price>323200</price>
+    </variant>
+    <variant code="К350КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К350КО2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К400КО" name="Стандарт">
+      <sourcePrice>324500</sourcePrice>
+      <price>324500</price>
+    </variant>
+    <variant code="К400КО" name="Стандарт Плюс">
+      <sourcePrice>334800</sourcePrice>
+      <price>334800</price>
+    </variant>
+    <variant code="К400КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К400КО2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-quadrooval2ko" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка квадро-овал «Простор» 2,5 или 3 м с козырьком</name>
+    <sourceName>Баня-бочка Квадро-Овал 2+ с козырьком</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-bochka-quadro-oval-2-s-kozyirkom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-quadrooval2ko/</siteUrl>
+    <picture>https://lenkarkas.ru/img/quadrooval2ko/1_sm.jpg</picture>
+    <description>ширина 4 м, длина 2,5 или 3 м, две секции</description>
+    <priceFrom>383400</priceFrom>
+    <variant code="C250КО" name="Стандарт">
+      <sourcePrice>383400</sourcePrice>
+      <price>383400</price>
+    </variant>
+    <variant code="C250КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="C300КО" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="C300КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-quadro4ko" category="barrel" checked="2027-01-02">
+    <name>Квадро-баня «Мох» 4,5 или 5 м с козырьком</name>
+    <sourceName>Квадро-баня 4+ с козырьком</sourceName>
+    <url>https://lenkarkas.ru/catalog/kvadro-banya-4-s-kozyirkom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-quadro4ko/</siteUrl>
+    <picture>https://lenkarkas.ru/img/quadro4ko/1_sm.jpg</picture>
+    <description>длина 4,5 или 5 м, две и три секции</description>
+    <priceFrom>341500</priceFrom>
+    <variant code="К450КО" name="Стандарт">
+      <sourcePrice>341500</sourcePrice>
+      <price>341500</price>
+    </variant>
+    <variant code="К450КО" name="Стандарт Плюс">
+      <sourcePrice>352400</sourcePrice>
+      <price>352400</price>
+    </variant>
+    <variant code="К450КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К450КО2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К500КО" name="Стандарт">
+      <sourcePrice>368800</sourcePrice>
+      <price>368800</price>
+    </variant>
+    <variant code="К500КО" name="Стандарт Плюс">
+      <sourcePrice>380200</sourcePrice>
+      <price>380200</price>
+    </variant>
+    <variant code="К500КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К500КО2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К500КО3" name="Стандарт">
+      <sourcePrice>400200</sourcePrice>
+      <price>400200</price>
+    </variant>
+    <variant code="К500КО3" name="Стандарт Плюс">
+      <sourcePrice>413100</sourcePrice>
+      <price>413100</price>
+    </variant>
+    <variant code="К500КО4" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К500КО4" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-bochka3k" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Заря» 3,5 или 4 м с крыльцом</name>
+    <sourceName>Баня-бочка 3+ с крыльцом</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-bochka-3-s-kryilczom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-bochka3k/</siteUrl>
+    <picture>https://lenkarkas.ru/img/bochka3k/1_sm.jpg</picture>
+    <description>длина 3,5 или 4 м, две секции</description>
+    <priceFrom>332900</priceFrom>
+    <variant code="Б350К" name="Стандарт">
+      <sourcePrice>332900</sourcePrice>
+      <price>332900</price>
+    </variant>
+    <variant code="Б350К" name="Стандарт Плюс">
+      <sourcePrice>337700</sourcePrice>
+      <price>337700</price>
+    </variant>
+    <variant code="Б350К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б350К2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б400К" name="Стандарт">
+      <sourcePrice>342200</sourcePrice>
+      <price>342200</price>
+    </variant>
+    <variant code="Б400К" name="Стандарт Плюс">
+      <sourcePrice>347400</sourcePrice>
+      <price>347400</price>
+    </variant>
+    <variant code="Б400К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б400К2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-quadro4k" category="barrel" checked="2027-01-02">
+    <name>Квадро-баня «Ветла» 4,5 или 5 м с крыльцом</name>
+    <sourceName>Квадро-баня 4+ с крыльцом</sourceName>
+    <url>https://lenkarkas.ru/catalog/kvadro-banya-4-s-kryilczom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-quadro4k/</siteUrl>
+    <picture>https://lenkarkas.ru/img/quadro4k/1_sm.jpg</picture>
+    <description>длина 4,5 или 5 м, две и три секции</description>
+    <priceFrom>381200</priceFrom>
+    <variant code="К450К" name="Стандарт">
+      <sourcePrice>381200</sourcePrice>
+      <price>381200</price>
+    </variant>
+    <variant code="К450К" name="Стандарт Плюс">
+      <sourcePrice>387100</sourcePrice>
+      <price>387100</price>
+    </variant>
+    <variant code="К450К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К450К2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К500К" name="Стандарт">
+      <sourcePrice>408600</sourcePrice>
+      <price>408600</price>
+    </variant>
+    <variant code="К500К" name="Стандарт Плюс">
+      <sourcePrice>415100</sourcePrice>
+      <price>415100</price>
+    </variant>
+    <variant code="К500К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К500К2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К500К3" name="Стандарт">
+      <sourcePrice>441500</sourcePrice>
+      <price>441500</price>
+    </variant>
+    <variant code="К500К3" name="Стандарт Плюс">
+      <sourcePrice>448000</sourcePrice>
+      <price>448000</price>
+    </variant>
+    <variant code="К500К4" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К500К4" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-quadro4b" category="barrel" checked="2027-01-02">
+    <name>Квадро-баня «Орешек» 4 или 4,5 м с боковым входом</name>
+    <sourceName>Квадро-баня 4+ с боковым входом</sourceName>
+    <url>https://lenkarkas.ru/catalog/kvadro-banya-4-s-bokovyim-vxodom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-quadro4b/</siteUrl>
+    <picture>https://lenkarkas.ru/img/quadro4b/1_sm.jpg</picture>
+    <description>длина 4 или 4,5 м, две секции</description>
+    <priceFrom>418600</priceFrom>
+    <variant code="К400Б" name="Стандарт">
+      <sourcePrice>418600</sourcePrice>
+      <price>418600</price>
+    </variant>
+    <variant code="К400Б" name="Стандарт Плюс">
+      <sourcePrice>424000</sourcePrice>
+      <price>424000</price>
+    </variant>
+    <variant code="К400Б2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К400Б2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К450Б" name="Стандарт">
+      <sourcePrice>435700</sourcePrice>
+      <price>435700</price>
+    </variant>
+    <variant code="К450Б" name="Стандарт Плюс">
+      <sourcePrice>441400</sourcePrice>
+      <price>441400</price>
+    </variant>
+    <variant code="К450Б2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К450Б2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-bochka4ko" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Ручей» 4,5 или 5 м с козырьком</name>
+    <sourceName>Баня-бочка 4+ с козырьком</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-bochka-4-s-kozyirkom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-bochka4ko/</siteUrl>
+    <picture>https://lenkarkas.ru/img/bochka4ko/1_sm.jpg</picture>
+    <description>длина 4,5 или 5 м, две и три секции</description>
+    <priceFrom>320400</priceFrom>
+    <variant code="Б450КО" name="Стандарт">
+      <sourcePrice>320400</sourcePrice>
+      <price>320400</price>
+    </variant>
+    <variant code="Б450КО" name="Стандарт Плюс">
+      <sourcePrice>330600</sourcePrice>
+      <price>330600</price>
+    </variant>
+    <variant code="Б450КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б450КО2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б500КО" name="Стандарт">
+      <sourcePrice>346000</sourcePrice>
+      <price>346000</price>
+    </variant>
+    <variant code="Б500КО" name="Стандарт Плюс">
+      <sourcePrice>356500</sourcePrice>
+      <price>356500</price>
+    </variant>
+    <variant code="Б500КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б500КО2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б500КО3" name="Стандарт">
+      <sourcePrice>375800</sourcePrice>
+      <price>375800</price>
+    </variant>
+    <variant code="Б500КО3" name="Стандарт Плюс">
+      <sourcePrice>387900</sourcePrice>
+      <price>387900</price>
+    </variant>
+    <variant code="Б500КО4" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б500КО4" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-quadro5ko" category="barrel" checked="2027-01-02">
+    <name>Квадро-баня «Берег» 5,5 или 6 м с козырьком</name>
+    <sourceName>Квадро-баня 5+ с козырьком</sourceName>
+    <url>https://lenkarkas.ru/catalog/kvadro-banya-5-s-kozyirkom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-quadro5ko/</siteUrl>
+    <picture>https://lenkarkas.ru/img/quadro5ko/1_sm.jpg</picture>
+    <description>длина 5,5 или 6 м, три секции</description>
+    <priceFrom>412200</priceFrom>
+    <variant code="К550КО" name="Стандарт">
+      <sourcePrice>412200</sourcePrice>
+      <price>412200</price>
+    </variant>
+    <variant code="К550КО" name="Стандарт Плюс">
+      <sourcePrice>425500</sourcePrice>
+      <price>425500</price>
+    </variant>
+    <variant code="К550КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К550КО2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К600КО" name="Стандарт">
+      <sourcePrice>424300</sourcePrice>
+      <price>424300</price>
+    </variant>
+    <variant code="К600КО" name="Стандарт Плюс">
+      <sourcePrice>438000</sourcePrice>
+      <price>438000</price>
+    </variant>
+    <variant code="К600КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К600КО2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-quadro5b" category="barrel" checked="2027-01-02">
+    <name>Квадро-баня «Луга» 5 или 5,5 м с боковым входом</name>
+    <sourceName>Квадро-баня 5+ с боковым входом</sourceName>
+    <url>https://lenkarkas.ru/catalog/kvadro-banya-5-s-bokovyim-vxodom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-quadro5b/</siteUrl>
+    <picture>https://lenkarkas.ru/img/quadro5b/1_sm.jpg</picture>
+    <description>длина 5 или 5,5 м, две и три секции</description>
+    <priceFrom>463700</priceFrom>
+    <variant code="К500Б" name="Стандарт">
+      <sourcePrice>463700</sourcePrice>
+      <price>463700</price>
+    </variant>
+    <variant code="К500Б" name="Стандарт Плюс">
+      <sourcePrice>469800</sourcePrice>
+      <price>469800</price>
+    </variant>
+    <variant code="К500Б2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К500Б2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К550Б" name="Стандарт">
+      <sourcePrice>494200</sourcePrice>
+      <price>494200</price>
+    </variant>
+    <variant code="К550Б" name="Стандарт Плюс">
+      <sourcePrice>499700</sourcePrice>
+      <price>499700</price>
+    </variant>
+    <variant code="К550Б2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К550Б2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К550Б3" name="Стандарт">
+      <sourcePrice>506000</sourcePrice>
+      <price>506000</price>
+    </variant>
+    <variant code="К550Б3" name="Стандарт Плюс">
+      <sourcePrice>512600</sourcePrice>
+      <price>512600</price>
+    </variant>
+    <variant code="К550Б4" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К550Б4" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-bochka4k" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Вереск» 4,5 или 5 м с крыльцом</name>
+    <sourceName>Баня-бочка 4+ с крыльцом</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-bochka-4-s-kryilczom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-bochka4k/</siteUrl>
+    <picture>https://lenkarkas.ru/img/bochka4k/1_sm.jpg</picture>
+    <description>длина 4,5 или 5 м, две и три секции</description>
+    <priceFrom>358600</priceFrom>
+    <variant code="Б450К" name="Стандарт">
+      <sourcePrice>358600</sourcePrice>
+      <price>358600</price>
+    </variant>
+    <variant code="Б450К" name="Стандарт Плюс">
+      <sourcePrice>364000</sourcePrice>
+      <price>364000</price>
+    </variant>
+    <variant code="Б450К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б450К2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б500К" name="Стандарт">
+      <sourcePrice>384100</sourcePrice>
+      <price>384100</price>
+    </variant>
+    <variant code="Б500К" name="Стандарт Плюс">
+      <sourcePrice>389800</sourcePrice>
+      <price>389800</price>
+    </variant>
+    <variant code="Б500К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б500К2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б500К3" name="Стандарт">
+      <sourcePrice>415500</sourcePrice>
+      <price>415500</price>
+    </variant>
+    <variant code="Б500К3" name="Стандарт Плюс">
+      <sourcePrice>421400</sourcePrice>
+      <price>421400</price>
+    </variant>
+    <variant code="Б500К4" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б500К4" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-quadro5k" category="barrel" checked="2027-01-02">
+    <name>Квадро-баня «Поляна» 5,5 или 6 м с крыльцом</name>
+    <sourceName>Квадро-баня 5+ с крыльцом</sourceName>
+    <url>https://lenkarkas.ru/catalog/kvadro-banya-5-s-kryilczom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-quadro5k/</siteUrl>
+    <picture>https://lenkarkas.ru/img/quadro5k/1_sm.jpg</picture>
+    <description>длина 5,5 или 6 м, три секции</description>
+    <priceFrom>453700</priceFrom>
+    <variant code="К550К" name="Стандарт">
+      <sourcePrice>453700</sourcePrice>
+      <price>453700</price>
+    </variant>
+    <variant code="К550К" name="Стандарт Плюс">
+      <sourcePrice>460500</sourcePrice>
+      <price>460500</price>
+    </variant>
+    <variant code="К550К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К550К2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К600К" name="Стандарт">
+      <sourcePrice>465700</sourcePrice>
+      <price>465700</price>
+    </variant>
+    <variant code="К600К" name="Стандарт Плюс">
+      <sourcePrice>472700</sourcePrice>
+      <price>472700</price>
+    </variant>
+    <variant code="К600К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К600К2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-bochka5ko" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Сосновка» 5,5 или 6 м с козырьком</name>
+    <sourceName>Баня-бочка 5+ с козырьком</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-bochka-5-s-kozyirkom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-bochka5ko/</siteUrl>
+    <picture>https://lenkarkas.ru/img/bochka5ko/1_sm.jpg</picture>
+    <description>длина 5,5 или 6 м, три секции</description>
+    <priceFrom>386900</priceFrom>
+    <variant code="Б550КО" name="Стандарт">
+      <sourcePrice>386900</sourcePrice>
+      <price>386900</price>
+    </variant>
+    <variant code="Б550КО" name="Стандарт Плюс">
+      <sourcePrice>399100</sourcePrice>
+      <price>399100</price>
+    </variant>
+    <variant code="Б550КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б550КО2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б600КО" name="Стандарт">
+      <sourcePrice>397900</sourcePrice>
+      <price>397900</price>
+    </variant>
+    <variant code="Б600КО" name="Стандарт Плюс">
+      <sourcePrice>410700</sourcePrice>
+      <price>410700</price>
+    </variant>
+    <variant code="Б600КО2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б600КО2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-bochka5k" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Осина» 5,5 или 6 м с крыльцом</name>
+    <sourceName>Баня-бочка 5+ с крыльцом</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-bochka-5-s-kryilczom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-bochka5k/</siteUrl>
+    <picture>https://lenkarkas.ru/img/bochka5k/1_sm.jpg</picture>
+    <description>длина 5,5 или 6 м, три секции</description>
+    <priceFrom>426300</priceFrom>
+    <variant code="Б550К" name="Стандарт">
+      <sourcePrice>426300</sourcePrice>
+      <price>426300</price>
+    </variant>
+    <variant code="Б550К" name="Стандарт Плюс">
+      <sourcePrice>432600</sourcePrice>
+      <price>432600</price>
+    </variant>
+    <variant code="Б550К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б550К2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б600К" name="Стандарт">
+      <sourcePrice>437500</sourcePrice>
+      <price>437500</price>
+    </variant>
+    <variant code="Б600К" name="Стандарт Плюс">
+      <sourcePrice>444000</sourcePrice>
+      <price>444000</price>
+    </variant>
+    <variant code="Б600К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="Б600К2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-quadro6b" category="barrel" checked="2027-01-02">
+    <name>Квадро-баня «Карелия» 6 м с боковым входом</name>
+    <sourceName>Квадро-баня 6 с боковым входом</sourceName>
+    <url>https://lenkarkas.ru/catalog/kvadro-banya-6-s-bokovyim-vxodom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-quadro6b/</siteUrl>
+    <picture>https://lenkarkas.ru/img/quadro6b/1_sm.jpg</picture>
+    <description>длина 6 метров, три секции</description>
+    <priceFrom>517800</priceFrom>
+    <variant code="К600Б" name="Стандарт">
+      <sourcePrice>517800</sourcePrice>
+      <price>517800</price>
+    </variant>
+    <variant code="К600Б" name="Стандарт Плюс">
+      <sourcePrice>524800</sourcePrice>
+      <price>524800</price>
+    </variant>
+    <variant code="К600Б2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="К600Б2" name="Стандарт Плюс">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-140" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Ладья» 3,5 или 4 м с крыльцом</name>
+    <sourceName>Баня Викинг 3+ с крыльцом</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-viking-3-s-kryilczom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-140/</siteUrl>
+    <picture>https://lenkarkas.ru/img/viking3k/1_sm.jpg</picture>
+    <description>длина 3,5 или 4 м, две секции</description>
+    <plan>https://lenkarkas.ru/img/viking3k/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking3k/p2-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking3k/p3-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking3k/p4-1_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="В350К" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В350К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В400К" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В400К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-142" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Ладья» 4,5 или 5 м с крыльцом</name>
+    <sourceName>Баня Викинг 4+ с крыльцом</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-viking-4-s-kryilczom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-142/</siteUrl>
+    <picture>https://lenkarkas.ru/img/viking4k/1_sm.jpg</picture>
+    <description>длина 4,5 или 5 м, две и три секции</description>
+    <plan>https://lenkarkas.ru/img/viking4k/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking4k/p2-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking4k/p3-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking4k/p4-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking4k/p5-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking4k/p6-1_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="В450К" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В450К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В500К" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В500К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В500К3" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В500К4" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-145" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Ладья» 4 или 4,5 м с боковым входом</name>
+    <sourceName>Баня Викинг 4+ с боковым входом</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-viking-4-s-bokovyim-vxodom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-145/</siteUrl>
+    <picture>https://lenkarkas.ru/img/viking4b/1_sm.jpg</picture>
+    <description>длина 4 или 4,5 м, две секции</description>
+    <plan>https://lenkarkas.ru/img/viking4b/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking4b/p2-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking4b/p3-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking4b/p4-1_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="В400Б" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В400Б2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В450Б" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В450Б2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-146" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Ладья» 5 или 5,5 м с боковым входом</name>
+    <sourceName>Баня Викинг 5+ с боковым входом</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-viking-5-s-bokovyim-vxodom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-146/</siteUrl>
+    <picture>https://lenkarkas.ru/img/viking5b/1_sm.jpg</picture>
+    <description>длина 5 или 5,5 м, две и три секции</description>
+    <plan>https://lenkarkas.ru/img/viking5b/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking5b/p2-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking5b/p3-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking5b/p4-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking5b/p5-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking5b/p6-1_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="В500Б" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В500Б2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В550Б" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В550Б2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В550Б3" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В550Б4" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-144" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Ладья» 5,5 или 6 м с крыльцом</name>
+    <sourceName>Баня Викинг 5+ с крыльцом</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-viking-5-s-kryilczom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-144/</siteUrl>
+    <picture>https://lenkarkas.ru/img/viking5k/1_sm.jpg</picture>
+    <description>длина 5,5 или 6 м, три секции</description>
+    <plan>https://lenkarkas.ru/img/viking5k/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking5k/p2-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking5k/p3-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking5k/p4-1_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="В550К" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В550К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В600К" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В600К2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+  </offer>
+  <offer id="lk-147" category="barrel" checked="2027-01-02">
+    <name>Баня-бочка «Ладья» 6 м с боковым входом</name>
+    <sourceName>Баня Викинг 6 с боковым входом</sourceName>
+    <url>https://lenkarkas.ru/catalog/banya-viking-6-s-bokovyim-vxodom.html</url>
+    <siteUrl>https://drevo.spb.ru/project/lk-147/</siteUrl>
+    <picture>https://lenkarkas.ru/img/viking6b/1_sm.jpg</picture>
+    <description>длина 6 метров, три секции</description>
+    <plan>https://lenkarkas.ru/img/viking6b/p1-1_sm.jpg</plan>
+    <plan>https://lenkarkas.ru/img/viking6b/p2-1_sm.jpg</plan>
+    <priceOnRequest/>
+    <variant code="В600Б" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+    <variant code="В600Б2" name="Стандарт">
+      <priceOnRequest/>
+    </variant>
+  </offer>
 </catalog>
