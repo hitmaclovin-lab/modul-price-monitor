@@ -38,6 +38,39 @@ export function parse(html,item){
  }
  return [...rows.values()]
 }
+const sections=['karkasnie-doma','gostevyie-i-dachnie-doma','karkasnie-bani','karkasnyie-mobilnyie-bani','bani-bochki']
+const today=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Moscow'})
+async function readSource(url){
+ const res=await fetch(url,{signal:AbortSignal.timeout(18000),headers:{'User-Agent':'DrevoCatalog/1.0'},redirect:'error'})
+ if(!res.ok)throw Error('HTTP '+res.status)
+ return res.text()
+}
+async function scanCatalog(items){
+ const discovered=new Map()
+ for(const slug of sections){
+  const link='https://lenkarkas.ru/catalog/'+slug+'/'
+  const html=await readSource(link)
+  const rows=[...html.matchAll(/class="title"><a href="([^"]*)"[^>]*>([^<]*)<\/a> \/ /g)]
+  if(rows.length===0)throw Error(slug)
+  for(const [,path,name] of rows){
+   const url=new URL(path||link,'https://lenkarkas.ru/').href
+   if(!url.startsWith('https://lenkarkas.ru/catalog/'))throw Error('Некорректная ссылка')
+   const key=path?url:name.trim()
+   discovered.set(key,{name:name.trim(),url})
+  }
+  await delay(1100)
+ }
+ const key=m=>m.listingOnly?m.source:m.url
+ const known=new Set(items.map(key))
+ const added=Array.from(discovered).filter(([k])=>!known.has(k)).map(([,entry])=>entry)
+ const missing=items.filter(m=>!discovered.has(key(m))).map(m=>({name:m.source,url:m.url}))
+ return {date:today(),added,missing}
+}
+function report(db){
+ const section=(title,rows)=>rows?.length?'<h2>'+title+'</h2><ul>'+rows.map(r=>'<li>'+(r.url?.startsWith('https://lenkarkas.ru/catalog/')?'<a href="'+esc(r.url)+'">'+esc(r.name)+'</a>':esc(r.name))+'</li>').join('')+'</ul>':''
+ return (db.scan?'<p>Сверка 5 разделов поставщика · '+esc(db.scan.date)+'</p>'+section('Новые у поставщика, ещё не опубликованы',db.scan.added)+section('Нет в каталоге поставщика, проверьте наличие',db.scan.missing):'')+
+ (db.scanFailed?'<p>Не удалось сверить весь каталог. Сохранены результаты предыдущей проверки.</p>':'')+section('Не удалось обновить, сохранены предыдущие цены',db.failed)
+}
 const suppliers={lenkarkas:{name:'Ленкаркас',markup:0,parse}}
 const css='body{margin:auto;padding:30px 5%;max-width:1180px;background:#faf9f5;color:#1b332b;font:16px/1.5 system-ui}a{color:inherit;text-underline-offset:4px}nav,header{display:flex;align-items:center;gap:20px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #ccd3cb;padding-bottom:20px}strong{font-size:25px;letter-spacing:.13em}h1{font-size:clamp(30px,4vw,48px);letter-spacing:-.04em;line-height:1.1}h2{font-size:19px;line-height:1.3;margin:10px 0}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:36px 22px;margin:26px 0}main a{text-decoration:none}img{width:100%;aspect-ratio:3/2;object-fit:cover;background:#e4e6df;border-radius:14px}small,p{color:#53675d}b{font-size:21px}table{width:100%;border-collapse:collapse;font-size:clamp(13px,2vw,16px)}td{border-bottom:1px solid #d5dad3;padding:12px 4px}td:last-child{text-align:right;white-space:nowrap}main a:hover h2{text-decoration:underline}'
 const page=(title,body,desc=title)=>'<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>'+esc(title)+' | ДРЕВО</title><meta name="description" content="'+esc(desc)+'"><style>'+css+'</style><body>'+body+'</body></html>'
@@ -52,22 +85,27 @@ for(const [id,s] of Object.entries(suppliers)){
  const groups={house:'Дома для круглогодичного проживания',guest:'Гостевые и дачные дома',stationary:'Стационарные бани и дома-бани',mobile:'Мобильные бани',barrel:'Бани-бочки'}
  if(process.argv.includes('--refresh')){
    let ok=0,index=0
+   try{
+    db.scan=await scanCatalog(items)
+    delete db.scanFailed
+    console.log('Сверка разделов, новых:',db.scan.added.length,'снято:',db.scan.missing.length)
+   }catch(e){db.scanFailed=true;console.warn('::warning::Проверка новых лотов: '+e.message)}
+   db.failed=[]
    async function refresh(){
     while(index<items.length){
      const m=items[index++]
      try{
-       const res=await fetch(m.url,{signal:AbortSignal.timeout(14000),headers:{'User-Agent':'DrevoCatalog/1.0'},redirect:'error'})
-       if(!res.ok)throw Error('HTTP '+res.status)
-       m.variants=s.parse(await res.text(),m)
+       m.variants=s.parse(await readSource(m.url),m)
        m.price=minimum(m.variants)
-       m.checked=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Moscow'})
+       m.checked=today()
        ok++
-     }catch(e){console.warn('::warning::'+m.id+' '+e.message+' — сохранены предыдущие цены')}
+     }catch(e){db.failed.push({name:m.source,url:m.url});console.warn('::warning::'+m.id+' '+e.message+' — сохранены предыдущие цены')}
      await delay(1100)
     }
    }
    await Promise.all([refresh(),refresh()])
    console.log('Обновлено',ok,'из',items.length)
+   db.failed.sort((a,b)=>a.url.localeCompare(b.url))
    if(ok===items.length)db.checked=items[0].checked
    write(id+'.json',JSON.stringify(db,null,2)+'\n')
  }
@@ -107,7 +145,7 @@ for(const [id,s] of Object.entries(suppliers)){
  write(id+'.xml',xml)
  write(dir+id+'.xml',xml)
  const priced=items.filter(m=>m.price).length
- write(dir+'index.html',page(link,'<a href="../../">Цены конкурентов</a> · <a href="../">Фиды</a><h1>'+link+'</h1><nav><a href="'+id+'.xml">Открыть XML-фид</a><a href="'+id+'.xml" download>Скачать XML</a></nav><p>Всего '+items.length+' · С ценой '+priced+' · По запросу '+(items.length-priced)+'</p><p>Под названием — оригинал и дата проверки.</p><nav>'+nav+'</nav><table>'+rows+'</table>'))
+ write(dir+'index.html',page(link,'<a href="../../">Цены конкурентов</a> · <a href="../">Фиды</a><h1>'+link+'</h1><nav><a href="'+id+'.xml">Открыть XML-фид</a><a href="'+id+'.xml" download>Скачать XML</a></nav><p>Всего '+items.length+' · С ценой '+priced+' · По запросу '+(items.length-priced)+'</p><p>Название открывает карточку ДРЕВО. Под ним — оригинал и дата проверки.</p>'+report(db)+'<nav>'+nav+'</nav><table>'+rows+'</table>'))
 }
 write('_site/feeds/index.html',page('Фиды','<a href="../">Мониторинг цен</a><h1>Фиды</h1>'+links))
 if(fs.existsSync('publish.py'))execFileSync('python3',['publish.py'],{stdio:'inherit'})

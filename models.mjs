@@ -76,7 +76,7 @@ for(const r of supplier.items){
  const tags=r.tags||[]
  if(r.id==='lk-korundclassikplus')tags.push('rest')
  const size=r.description.match(/(\d+) × (\d+)/)
- const fact=r.description.replace(/^./,x=>x.toUpperCase())
+ const fact=r.description.replace(/^./,x=>x.toUpperCase()).replaceAll('м2','м²')
  const length=r.description.match(/длина [^м]+м/)?.[0]||''
  const labels=[...new Set(r.variants.map(v=>v[1]))]
  const codes=[...new Set(r.variants.map(v=>v[0]))]

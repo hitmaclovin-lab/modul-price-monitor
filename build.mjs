@@ -48,11 +48,11 @@ const getPath=(cat,slug)=>'/catalog/'+cat+'/'+slug+'/'
 // Короткие подписи в меню и уточнения на поисковых страницах.
 const searchCopy={
  'aksessuary':['Аксессуары для бани','Аксессуары для бани в Санкт-Петербурге','Подберите купель для участка по вместимости, цене и способу нагрева. Размеры и комплектация каждой модели.'],
- 'doma/karkasnye':['Каркасные дома','Каркасные дома в СПб — проекты и цены','Выберите каркасный дом по площади и сезону. Сравните классические проекты, барнхаусы и А-фреймы с расчётом монтажа на участке в Ленобласти.'],
+ 'doma/karkasnye':['Каркасные дома','Каркасные дома в СПб — проекты и планировки','Каркасные дома для дачи и постоянного проживания в Ленобласти. Сравните планировки, площадь и варианты отделки. Запросите расчёт для своего участка.'],
  'doma/iz-brusa':['Дачные дома из бруса','Дома из бруса для дачи в СПб — проекты и цены','Проекты летних домов из бруса с одной комнатой, отдельной прихожей или мансардой. Сравните комплектации и цены с учётом доставки по Ленобласти.'],
- 'doma/a-frame':['Дома А-фрейм (A-frame)','Дома А-фрейм в СПб — проекты и цены','Треугольные дома-шалаши с антресолью. Выберите летний A-frame или утеплённый дом с террасой и панорамным остеклением. Доставка по Ленобласти.'],
+ 'doma/a-frame':['Дома А-фрейм (A-frame)','Дома А-фрейм в СПб — планировки и комплектации','Проект двухэтажного А-фрейма «Склон» с тёплой площадью 43 м². Посмотрите планировки и сравните варианты комплектации для участка в Ленинградской области.'],
  'doma/fahverk':['Фахверковые дома','Фахверковые дома в СПб — проекты и цены','Дома в стиле фахверк с открытыми балками и панорамными окнами. Сравните летний и утеплённый проекты, размеры и стоимость монтажа в Ленобласти.'],
- 'doma/barnhaus':['Дома в стиле барнхаус','Барнхаусы в СПб — проекты домов и цены','Барнхаусы для дачи и зимних поездок. Сравните планировки с террасой, отдельной спальней и панорамными окнами. Стоимость доставки уточнит отдел продаж.'],
+ 'doma/barnhaus':['Дома в стиле барнхаус','Барнхаусы в СПб — проекты и планировки','Сравните дачный барнхаус «Сиверский» на 33 м² и дом «Мыс» на 74 или 84 м² для круглогодичного проживания. Планировки и комплектации для строительства в Ленобласти.'],
  'doma/uteplennye':['Утеплённые дома для дачи','Утеплённые дачные дома в СПб — проекты и цены','Каркасные и модульные дома с утеплением. Посмотрите, что входит в комплект, и оцените стоимость монтажа и доставки по Санкт-Петербургу и области.'],
  'doma/letnie-domiki':['Летние дома для дачи','Летние дома для дачи в СПб — проекты и цены','Дачные домики для тёплого сезона, от компактных студий до домов с террасой. Сравните размеры и стоимость сборки на участке в Ленинградской области.'],
  'terrasy/osteklennye':['Веранды к дому и остеклённые террасы','Веранды к дому с остеклением в СПб','Террасы с раздвижным и панорамным остеклением для дачи. Сравните варианты кровли, размеры и цены с монтажом в Санкт-Петербурге и Ленобласти.'],
@@ -92,7 +92,7 @@ const popular={
 }
 const focusLinks={
  'doma/modulnye':['modulnye-s-montazhom','uteplennye-modulnye','modulnye-s-terrasoy'],
- 'doma/karkasnye':['karkasnye-s-montazhom','karkasnye-6x6','uteplennye-karkasnye'],
+ 'doma/karkasnye':['uteplennye-karkasnye','dachnye-domiki','a-frame','barnhaus'],
  'bani/modulnye':['modulnye-pod-klyuch','modulnye-6x3','modulnye-s-terrasoy'],
  'bani/karkasnye':['karkasnye-pod-klyuch','karkasnye-na-svayah'],
  'hozbloki/bytovki':['bytovki-s-ustanovkoy','bytovki-6x3'],
@@ -236,6 +236,10 @@ function render(e){
   const isRoot=e.path===lookup(e.cat).path
   const topics=focusLinks[slug]||popular[e.cat]
   const topicLinks=topics.map(key=>findPage(getPath(e.cat,key))).filter(p=>p&&p.path!==e.path)
+  if(slug==='doma/dachnye-domiki'){
+   const guestBath=models.find(m=>m.id==='lk-215')
+   if(guestBath)topicLinks.unshift({path:guestBath.path,label:'Дом-баня с антресолью'})
+  }
   const shortcuts=row(topicLinks,'chips topics')
   const pool=slug==='terrasy'?e.slice.filter(m=>['floor','glazed'].includes(m.type)):e.slice
   const prices=[...pool].sort((a,b)=>a.price-b.price)
@@ -271,7 +275,7 @@ function render(e){
   <div class="bar" id="results">
   ${markup?`<button type="button" id="filterToggle" aria-controls="filterPanel" aria-expanded="false">${icon('filter')}Фильтры<span id="filterCount" hidden></span>${icon('down')}</button>`:''}
   <span id="amount" aria-live="polite">${count(e.total)}</span>
-  <label class="sorting">${icon('sort')}<select id="sort" aria-label="Сортировка"><option value="">По умолчанию</option><option value="cheap">Сначала дешевле</option><option value="expensive">Сначала дороже</option><option value="small">По площади</option></select></label></div>
+  <label class="sorting">${icon('sort')}<select id="sort" aria-label="Сортировка"><option value="">По умолчанию</option>${e.slice.some(m=>m.price>0)?'<option value="cheap">Сначала дешевле</option><option value="expensive">Сначала дороже</option>':''}<option value="small">По площади</option></select></label></div>
   <button type="button" id="queryChip" hidden></button>
   <section id="filterPanel" aria-label="Подбор проектов" hidden>
    <div id="facets">${markup}</div>
